@@ -66,11 +66,15 @@ God Slash!". The kana line of MOV99999 repeats the English logo above it (decisi
 
 ### Speech
 
-`script/movies.tsv` holds the 59 spoken lines of 21 movies: start and end in seconds, speaker (read off the frames), how
-sure the hearing is, Japanese, English. Source: `tools/transcribe.py` (two speech models over the whole movies, one again on
+`movies.tsv` (this folder) lists all 61 movies: discs, speech, number of spoken lines, and every place a scene plays them,
+read from the code by `tools/movies.py`. `script/movies.tsv` holds the 60 spoken lines of the 21 voiced ones: id, start and
+end in seconds, speaker (read off the frames), how sure the hearing is, Japanese, English, and the evidence where it was
+in doubt. The story-pass chapters show each line where its movie plays. Source: `tools/transcribe.py` (two speech models over the whole movies, one again on
 10 s windows), then short crops of every doubtful spot. All 61 movies were transcribed; the others hold music, effects
-and wordless shouts only. "ご視聴ありがとうございました", "お疲れ様でした" and "ごめん" are the models' inventions in silence. Rows marked
-"likely" were heard clearly by one model only, or completed from the picture and the script's spelling of an attack.
+and wordless shouts only. "ご視聴ありがとうございました", "お疲れ様でした" and "ごめん" are the models' inventions in silence. The nine
+doubtful lines were heard again on five crops each by both models (`tools/transcribe.py cues`): eight are sure now
+("Mutsumi!" in MOV00103 had been placed 12 s early). Two rows are "likely", with their evidence: "Boson Charge!", an attack
+name the script never spells, and a garbled shout of "Daichi!" at 18 s in MOV00103, which had been marked sure.
 Putting the subtitles on screen is phase 7 (`docs/status.md`).
 
 The executable holds no TIM images.

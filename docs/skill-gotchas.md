@@ -14,4 +14,7 @@
 - translation.md (Voiced FMV): faster-whisper with a current PyAV fails on its own file reader; pass it a numpy array read with `wave`. large-v3 ran out of memory, large-v3-turbo and kotoba-whisper fit. A 30 s window drops lines after a silence (use overlapping 10 s pieces), and an initial prompt of names makes the model print those names in silence: confirm on short crops without a prompt.
 - batches.py: a glossary row for a word that starts with an honorific's kana (ヘキサムーンくんだり) must be cut to name + honorific (ヘキサムーンくん) to switch that rule off.
 - graphics.md (Parallel redraws): archives hold byte-identical copies of a picture under other ids; write each redraw under every copy's name (7 of 72 here).
+- translation.md (Review): `qa_gate.py` only proves a verdict exists. Nothing in it ties a `fixed` verdict to the findings, so about a dozen that deserved a fix were passed over here with nothing on record; keep a ledger with the corrected line or the reason per finding, and compare it with the script.
+- translation.md (Voiced FMV): movie subtitles live outside the script files, so `batches.py chapters` leaves them out of the story pass unless `story()` adds them; find the scenes from the code that calls the movie player.
+- translation.md (Voiced FMV): two faster-whisper models loaded one after the other in one process died without a message; use one process per model.
 - platform-ps1.md: check references even to long zero runs in the EXE. The 4 KiB candidate here has three live addresses at its start.

@@ -35,7 +35,7 @@
    "8B8+8BC"
   ],
   "jp": "アニメテスト",
-  "en": "Anime test",
+  "en": "Animation",
   "max": 12,
   "fixed": false,
   "box": "debug",
@@ -48,7 +48,7 @@
    "8D0+8D4"
   ],
   "jp": "ＳＥテスト",
-  "en": "SE test",
+  "en": "Sound test",
   "max": 10,
   "fixed": false,
   "box": "debug",
@@ -61,7 +61,7 @@
    "8E8+8EC"
   ],
   "jp": "ＢＧＭテスト",
-  "en": "BGM test",
+  "en": "Music test",
   "max": 12,
   "fixed": false,
   "box": "debug",

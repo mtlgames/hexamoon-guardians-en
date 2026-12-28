@@ -15,7 +15,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `archive.md` | `HEXAMOON.BIN` index and the "ike" compression | verified |
 | `text.md` | text locations, overlays and pointers, control codes, font, drawing | argument lengths verified by disassembly, some effects still inferred |
 | `extraction.md` | JSON fields, coverage, embedded labels, reference sites, obsolete overlay 2004 | verified by roundtrip against both discs |
-| `graphics.md` | every text drawn as an image or in a movie | surveyed; movie speech not yet listed |
+| `graphics.md` | every text drawn as an image or in a movie | surveyed |
+| `movies.tsv` | every movie: discs, speech, spoken lines, where scenes play it (`tools/movies.py`) | places verified in code; speech by two speech models |
 | `debug.md` | scene warp and string viewer: how the game picks a scene, what the warp can't reach | verified |
 | `speakers.md` | who says each line, which lines share a window, name plates | verified, 610 lines unknown |
 | `marker.md` | English encoding, font, relocation, proof shots and box limits | verified by the phase 5 marker check |

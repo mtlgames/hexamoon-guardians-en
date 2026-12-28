@@ -1,0 +1,62 @@
+movie	discs	speech	cues	plays	note
+ADV/MOV00100	1+2	none	0	1478.108 1558.379	music, effects or wordless shouts only
+ADV/MOV00101	1	voiced	14	1478.108	spoken lines in script/movies.tsv
+ADV/MOV00102	1	voiced	1	1477.20	spoken lines in script/movies.tsv
+ADV/MOV00103	1	voiced	9	1477.47	spoken lines in script/movies.tsv
+ADV/MOV00104	1	none	0	1481.26	music, effects or wordless shouts only
+ADV/MOV00105	1	none	0	1477.63	music, effects or wordless shouts only
+ADV/MOV00200	1	voiced	8	1514.72	spoken lines in script/movies.tsv
+ADV/MOV00201	1+2	none	0	1475.67 1504.103 1514.73 1519.135	music, effects or wordless shouts only
+ADV/MOV00300	1	voiced	1	1514.66	spoken lines in script/movies.tsv
+ADV/MOV00301	1+2	voiced	3	1504.69 1519.134 1528.166 1539.88 1558.420	spoken lines in script/movies.tsv
+ADV/MOV00400	1+2	voiced	1	1475.10 1519.125 1539.89 1558.420	spoken lines in script/movies.tsv
+ADV/MOV00401	1+2	voiced	1	1475.10 1519.127 1539.90 1558.420	spoken lines in script/movies.tsv
+ADV/MOV00402	1+2	none	0	1519.153 1539.98 1558.422	music, effects or wordless shouts only
+ADV/MOV00403	1	none	0	1519.225	music, effects or wordless shouts only
+ADV/MOV00500	1+2	voiced	1	1475.10 1528.161 1539.91 1558.420	spoken lines in script/movies.tsv
+ADV/MOV00600	2	none	0	1539.234	music, effects or wordless shouts only
+ADV/MOV00700	2	voiced	1	1548.128	spoken lines in script/movies.tsv
+ADV/MOV00800	2	voiced	1	1475.10 1558.420	spoken lines in script/movies.tsv
+ADV/MOV00801	2	voiced	1	1475.10 1558.420	spoken lines in script/movies.tsv
+ADV/MOV00900	2	voiced	1	1502.58 1552.232 1556.68	spoken lines in script/movies.tsv
+ADV/MOV00901	2	none	0	1552.219	music, effects or wordless shouts only
+ADV/MOV00902	2	none	0	1552.253	music, effects or wordless shouts only
+ADV/MOV00903	2	none	0	1552.263	music, effects or wordless shouts only
+ADV/MOV01000	2	voiced	3	1475.13	spoken lines in script/movies.tsv
+ADV/MOV01001	2	voiced	6	1556.274	spoken lines in script/movies.tsv
+ADV/MOV90000	1+2	none	0	1471.1	music, effects or wordless shouts only
+ADV/MOV99999	1	song	0	1471.1	song: decisions.md D13
+BTL1/MOV00000	1+2	voiced	1	exe.end	spoken lines in script/movies.tsv
+BTL1/MOV00001	1+2	voiced	1	1551.8 exe.end	spoken lines in script/movies.tsv
+BTL1/MOV00002	1+2	voiced	1	exe.end	spoken lines in script/movies.tsv
+BTL1/MOV00003	1+2	voiced	1	1514.95 1556.48 exe.end	spoken lines in script/movies.tsv
+BTL1/MOV00005	1+2	none	0	exe.end	music, effects or wordless shouts only
+BTL1/MOV00006	1+2	none	0	1504.166 1551.50 exe.end	music, effects or wordless shouts only
+BTL1/MOV00008	1+2	none	0	1483.24 1539.212 exe.end	music, effects or wordless shouts only
+BTL1/MOV00009	1+2	none	0	1480.6 1539.229 exe.end	music, effects or wordless shouts only
+BTL1/MOV00011	1+2	none	0	exe.end	music, effects or wordless shouts only
+BTL1/MOV00012	1+2	none	0	exe.end	music, effects or wordless shouts only
+BTL1/MOV00014	1+2	none	0	1528.240 1539.121 exe.end	music, effects or wordless shouts only
+BTL1/MOV00015	1+2	none	0	exe.end	music, effects or wordless shouts only
+BTL1/MOV00016	2	none	0	exe.end	music, effects or wordless shouts only
+BTL1/MOV00017	2	none	0	exe.end	music, effects or wordless shouts only
+BTL1/MOV00018	2	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00020	2	voiced	2	1556.80 exe.end	spoken lines in script/movies.tsv
+BTL2/MOV00021	2	voiced	2	exe.end	spoken lines in script/movies.tsv
+BTL2/MOV00022	1+2	none	0	1528.243 1539.226 exe.end	music, effects or wordless shouts only
+BTL2/MOV00023	1+2	none	0	1551.134 exe.end	music, effects or wordless shouts only
+BTL2/MOV00024	2	none	0	1563.6 exe.end	music, effects or wordless shouts only
+BTL2/MOV00025	2	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00026	2	none	0	1551.113 1555.0 exe.end	music, effects or wordless shouts only
+BTL2/MOV00027	2	none	0	1551.149 1552.251 1555.0 exe.end	music, effects or wordless shouts only
+BTL2/MOV00028	2	none	0	1555.0 1556.15 exe.end	music, effects or wordless shouts only
+BTL2/MOV00029	2	none	0	1555.0 1556.206 exe.end	music, effects or wordless shouts only
+BTL2/MOV00030	1	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00031	1	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00032	1	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00033	2	none	0	1539.138 1539.207 exe.end	music, effects or wordless shouts only
+BTL2/MOV00034	2	none	0	1548.165 exe.end	music, effects or wordless shouts only
+BTL2/MOV00035	2	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00036	2	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00037	2	none	0	exe.end	music, effects or wordless shouts only
+BTL2/MOV00038	2	none	0	exe.end	music, effects or wordless shouts only

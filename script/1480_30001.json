@@ -1304,7 +1304,7 @@
    "4290+4294"
   ],
   "jp": "０１戦闘前後キャラ劇　　１３ディスクチェンジ",
-  "en": "01 Battle scenes    13 Disc change",
+  "en": "01 Pre/post-battle scenes 13 Disc change",
   "max": 44,
   "fixed": false,
   "box": "debug",
@@ -1434,7 +1434,7 @@
    "4330+4334"
   ],
   "jp": "１１効果音ループテスト　２３移動場所選択テスト",
-  "en": "11 Sound loop test  23 Place choice test",
+  "en": "11 Sound effect loop test 23 Destination test",
   "max": 46,
   "fixed": false,
   "box": "debug",

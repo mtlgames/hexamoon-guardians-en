@@ -95,8 +95,8 @@
               {"text": "Takoyaki", "style": "chalk", "angle": 1.5, "at": [73, 160]}]},
     {"row": 326, "file": "0383_40190", "jp": "おばけ(やしき)に つい(に)", "en": "Haunted / House!",
      "clear": [{"rect": [0, 0, 320, 176], "ink": {"light": 68}, "grow": 3}],
-     "text": [{"text": "Haunted", "style": "bigpink", "size": 100, "xscale": 1.02, "angle": 5, "at": [160, 49]},
-              {"text": "House!", "style": "bigpink", "size": 108, "xscale": 1.1, "angle": 5, "at": [176, 135]}]},
+     "text": [{"text": "Haunted", "style": "bigpink", "size": 84, "xscale": 1.1, "angle": 5, "at": [160, 46]},
+              {"text": "House!", "style": "bigpink", "size": 84, "xscale": 1.25, "angle": 5, "at": [164, 124]}]},
 
     {"row": 268, "file": "0314_30600", "jp": "大歓迎会 ミューズ&ディアナ様", "en": "WELCOME / MUSE & DIANA",
      "clear": [{"poly": [[123,27],[193,27],[193,49],[227,49],[227,70],[173,70],[177,67],[184,62],[188,61],[188,53],[182,53],[182,59],[168,64],[167,56],[160,55],[158,43],[153,43],[153,66],[147,70],[114,70],[114,50],[123,50]], "flat": [12, 52, 24]}],

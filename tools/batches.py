@@ -178,9 +178,11 @@ def window_english(entry, en):
 
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` with a `scripts: GLOB ..` line, in story order.
-    Lines come window by window as the code shows them, a shared line at each use with its speaker there."""
+    Lines come window by window as the code shows them, a shared line at each use with its speaker there, and the
+    subtitles of script/movies.tsv at each place their movie plays."""
+    import movies
     import readable
-    out, heading = [], None
+    out, heading, voices = [], None, movies.cues()
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()
@@ -189,8 +191,21 @@ def story(synopsis):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
                     rows = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(dict(e, speaker=who) for e, who, _ in readable.order(path.stem.split("_")[0], rows))
+                    record = path.stem.split("_")[0]
+                    out[-1][1].extend(dict(e, speaker=who) for e, who, _ in readable.order(record, rows, voices.get(record)))
     return out
+
+
+def in_story(entry):
+    """What the chapters must hold: everything readable.order() tells. `chapters` fails on any such entry it misses."""
+    import readable
+    return bool(entry.get("jp")) and readable.told(entry)
+
+
+def outside_index():
+    """Story entries that are not in the script files: the movie subtitles."""
+    import movies
+    return [r["id"] for r in movies.table(movies.CUES)]
 
 
 def encodable(char):
@@ -539,7 +554,7 @@ def chapters(synopsis, out):
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    lost = [k for k in [*(k for k, e in index().items() if in_story(e)), *outside_index()] if k not in placed]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:
