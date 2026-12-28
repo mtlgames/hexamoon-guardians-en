@@ -44,11 +44,11 @@
    "344+348"
   ],
   "jp": "{T1}システム……パワーダウン……",
-  "en": "",
+  "en": "{T1}System... Powering down...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "354+358"
   ],
   "jp": "オートリカバリー……カウントスタート……",
-  "en": "",
+  "en": "Auto recovery... Countdown started...",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "3D0+3D4"
   ],
   "jp": "{T2}やったね。",
-  "en": "",
+  "en": "{T2}We did it!",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "3E0+3E4"
   ],
   "jp": "これでしばらくペンテウスは動けないよね？",
-  "en": "",
+  "en": "Pentheus can't move for a while now, right?",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "45C+460"
   ],
   "jp": "{T2}ああ。",
-  "en": "",
+  "en": "{T2}Yeah.",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "46C+470"
   ],
   "jp": "このまま一気に片づけるぜ！",
-  "en": "",
+  "en": "Let's finish this off in one go!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "500+504"
   ],
   "jp": "ちっ！タービンをやられたか。",
-  "en": "",
+  "en": "Tch! They got my turbine.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "510+514"
   ],
   "jp": "整備班、１度ヘルシーカーに帰還する！",
-  "en": "",
+  "en": "Crew, I am returning to the Hellseeker for now!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,11 +187,11 @@
    "520+524"
   ],
   "jp": "新しい機体の準備を急がせろ！！",
-  "en": "",
+  "en": "Have my new machine ready, and make it quick!!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

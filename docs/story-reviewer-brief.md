@@ -22,6 +22,8 @@ continuity errors. Consecutive entries often share one text window.
 #### Critical (continuity break, reveal given away, wrong speaker)
 #### Important (voice drift or flattened, emotional beat lost, setup or callback dropped, joke dead)
 #### Minor (deferred to the polish pass)
-Each: `id - JP gist - problem - suggested EN`. The suggestion must fit the row (about 50 characters) and be ready to use.
+Each finding is one bullet on one line, in exactly this form, ids in full, one pair for every row whose English changes:
+- `1494_2000_01CBC` - what the Japanese says; what is wrong - `1494_2000_01CBC`: `New English for this row` `1494_2000_01CEC`: `And this row`
+The suggestion must fit the row (about 50 characters; `{br}` starts a second line where the row above shows one) and be ready to use.
 ### Assessment
 `ok` (no Critical/Important) | `issue` - one sentence why.

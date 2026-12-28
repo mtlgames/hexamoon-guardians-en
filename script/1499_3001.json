@@ -18,11 +18,11 @@
    "4FC+500"
   ],
   "jp": "あら、大地君……そちらは確かぁ……",
-  "en": "",
+  "en": "Oh my, Daichi-kun... And this must be, let me see...",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "514+518"
   ],
   "jp": "あの時の留学生さん？",
-  "en": "",
+  "en": "The exchange student I met the other day?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "58C+590"
   ],
   "jp": "そ、そのせつはお世話になりました。",
-  "en": "",
+  "en": "Th-Thank you for all your help that day.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "5C0+5C4"
   ],
   "jp": "いえいえ、いつでもいらっしゃいな。",
-  "en": "",
+  "en": "Not at all, dear. Come by any time.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "5D8+5DC"
   ],
   "jp": "ま、私としては……轟堂君の方が好みなんだけど。",
-  "en": "",
+  "en": "Though if you ask me...{br}Godo-kun is more my type.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "650+654"
   ],
   "jp": "は……はぁ？",
-  "en": "",
+  "en": "I... I beg your pardon?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "6A8+6AC"
   ],
   "jp": "……気にするなミューズ、冗談だ、冗談。",
-  "en": "",
+  "en": "...Don't mind him, Muse. He's kidding. Just kidding.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "6F4+6F8"
   ],
   "jp": "あら？ホ・ン・キよ。",
-  "en": "",
+  "en": "Oh? But I'm quite se-ri-ous.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "76C+770"
   ],
   "jp": "なおさら悪い！",
-  "en": "",
+  "en": "That's even worse!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "800+804"
   ],
   "jp": "家庭科室よ、女子はここで授業を受けることが……",
-  "en": "",
+  "en": "This is the home economics room.{br}The girls sometimes have class here...",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,11 +148,11 @@
    "834+838"
   ],
   "jp": "切れ味の悪そうな刀だな～。",
-  "en": "",
+  "en": "That's one dull-lookin' sword.",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "868+86C"
   ],
   "jp": "え～と、それ武器じゃないと思うんですけど……",
-  "en": "",
+  "en": "Um, well, I do not think that is a weapon...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "89C+8A0"
   ],
   "jp": "次行ってみよ～！",
-  "en": "",
+  "en": "Aaand moving right along!",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,11 +187,11 @@
    "988+98C"
   ],
   "jp": "うん？どうした轟堂君？",
-  "en": "",
+  "en": "Hm? What is it, Godo-kun?",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,11 +200,11 @@
    "9F0+9F4"
   ],
   "jp": "ちょっと、ミューズ達に学校内の案内を……",
-  "en": "",
+  "en": "Just showin' Muse and Diana around the school...",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,11 +213,11 @@
    "A30+A34"
   ],
   "jp": "そうか、感心だな。",
-  "en": "",
+  "en": "I see. How admirable.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,11 +226,11 @@
    "A48+A4C"
   ],
   "jp": "どうですかプリンセス？",
-  "en": "",
+  "en": "How do you find it, Princess?",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,11 +239,11 @@
    "A60+A64"
   ],
   "jp": "何かわからないことなどありませんか？",
-  "en": "",
+  "en": "Is there anything at all that is unclear to you?",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,11 +252,11 @@
    "AC8+ACC"
   ],
   "jp": "う～ん……",
-  "en": "",
+  "en": "Hmmm...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,11 +265,11 @@
    "B30+B34"
   ],
   "jp": "そ、そうですね……",
-  "en": "",
+  "en": "W-Well, let me see...",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,11 +278,11 @@
    "B48+B4C"
   ],
   "jp": "厨房の調味料の置き場所がまだ少し……",
-  "en": "",
+  "en": "I am still a little unsure where the seasonings{br}go in the kitchen...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,11 +291,11 @@
    "BC0+BC4"
   ],
   "jp": "……何故それを私に聞かれるのですかな？",
-  "en": "",
+  "en": "...And why, pray, would you ask me that?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,11 +304,11 @@
    "C00+C04"
   ],
   "jp": "え？な、何故って……その……",
-  "en": "",
+  "en": "Huh? Wh-Why? Well... um...",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,11 +317,11 @@
    "C90+C94"
   ],
   "jp": "ミュ……ミューズ！そこまで！",
-  "en": "",
+  "en": "M... Muse! That's enough!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,11 +330,11 @@
    "D98+D9C"
   ],
   "jp": "いけない、もう授業が始まっちゃう。",
-  "en": "",
+  "en": "Oh no, class is about to start!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,11 +343,11 @@
    "DB0+DB4"
   ],
   "jp": "続きはまた今度ね。",
-  "en": "",
+  "en": "We'll do the rest another time.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,11 +356,11 @@
    "DF0+DF4"
   ],
   "jp": "はい。",
-  "en": "",
+  "en": "All right.",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,11 +369,11 @@
    "E48+E4C"
   ],
   "jp": "やれやれ、それじゃ教室に帰るか。",
-  "en": "",
+  "en": "Sheesh. Well, back to the classroom, I guess.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,11 +382,11 @@
    "F24+F28"
   ],
   "jp": "ふふ、ついに……ついに見つけたわ！",
-  "en": "",
+  "en": "Hee hee, at last... At last, I've found you!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

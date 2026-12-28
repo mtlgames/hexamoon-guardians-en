@@ -37,11 +37,11 @@
    "162C+1630"
   ],
   "jp": "……誰だ……誰だ？俺を呼ぶのは……",
-  "en": "",
+  "en": "...Who's there...? Who's callin' me...?",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -52,11 +52,11 @@
    "1798+179C"
   ],
   "jp": "……大地。",
-  "en": "",
+  "en": "...Daichi.",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,11 +65,11 @@
    "1694+1698"
   ],
   "jp": "……大地ッ！",
-  "en": "",
+  "en": "...Daichi!",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,11 +78,11 @@
    "16C8+16CC"
   ],
   "jp": "……大地……",
-  "en": "",
+  "en": "...Daichi...",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,11 +91,11 @@
    "16FC+1700"
   ],
   "jp": "ダイチぃ～！",
-  "en": "",
+  "en": "Daichiii!",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,11 +105,11 @@
    "17B0+17B4"
   ],
   "jp": "……大地……？",
-  "en": "",
+  "en": "...Daichi...?",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -118,11 +118,11 @@
    "17C8+17CC"
   ],
   "jp": "……んも～……大地！大地ったらっ！！",
-  "en": "",
+  "en": "...Honestly... Daichi! I said, Daichi!!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,11 +131,11 @@
    "1818+181C"
   ],
   "jp": "うおっ……！？",
-  "en": "",
+  "en": "Whoa...!?",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,11 +144,11 @@
    "1864+1868"
   ],
   "jp": "……ん？",
-  "en": "",
+  "en": "...Huh?",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -157,11 +157,11 @@
    "1948+194C"
   ],
   "jp": "あぁ、夢……か……",
-  "en": "",
+  "en": "Oh... Just a dream...",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,11 +170,11 @@
    "1960+1964"
   ],
   "jp": "……はぁ……",
-  "en": "",
+  "en": "...Haah...",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -196,11 +196,11 @@
    "1A10+1A14"
   ],
   "jp": "……なんだ、睦じゃねぇか。",
-  "en": "",
+  "en": "...Oh, it's just you, Mutsumi.",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,11 +209,11 @@
    "1A28+1A2C"
   ],
   "jp": "何やってんだ、こんなとこで？",
-  "en": "",
+  "en": "What're you doin' out here?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,11 +222,11 @@
    "1A68+1A6C"
   ],
   "jp": "それはこっちのセリフよぉ！",
-  "en": "",
+  "en": "That's what I'd like to ask you!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,11 +235,11 @@
    "1B1C+1B20"
   ],
   "jp": "今日？",
-  "en": "",
+  "en": "Today?",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,11 +248,11 @@
    "1B34+1B38"
   ],
   "jp": "……今日、何かあったっけか？",
-  "en": "",
+  "en": "...We got somethin' on today?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,11 +261,11 @@
    "1B68+1B6C"
   ],
   "jp": "はぁ……やっぱり忘れてる。",
-  "en": "",
+  "en": "Haah... I knew you'd forget.",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,11 +274,11 @@
    "1B80+1B84"
   ],
   "jp": "今日は、補習の日でしょっ！",
-  "en": "",
+  "en": "It's your remedial lesson, remember!?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,11 +287,11 @@
    "1BEC+1BF0"
   ],
   "jp": "……補習？",
-  "en": "",
+  "en": "...Remedial?",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,11 +300,11 @@
    "1C20+1C24"
   ],
   "jp": "もう、まだ寝ぼけてるの？",
-  "en": "",
+  "en": "Honestly, are you still half asleep?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,11 +313,11 @@
    "1C54+1C58"
   ],
   "jp": "「このままじゃ進級できないから、",
-  "en": "",
+  "en": "\"You won't move up a year like this, so take",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,11 +326,11 @@
    "1C6C+1C70"
   ],
   "jp": "追試前に補習を受けるように」って、",
-  "en": "",
+  "en": "remedial lessons before the make-up exam.\"",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,11 +339,11 @@
    "1C84+1C88"
   ],
   "jp": "テストが返ってきたとき先生に言われたじゃない！",
-  "en": "",
+  "en": "That's what Sensei said when we got our tests back!",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,11 +352,11 @@
    "1CF0+1CF4"
   ],
   "jp": "……おお！",
-  "en": "",
+  "en": "...Ohhh!",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,11 +365,11 @@
    "1D08+1D0C"
   ],
   "jp": "そうだ、そうだったな！",
-  "en": "",
+  "en": "Right, right, so he did!",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,11 +378,11 @@
    "1D20+1D24"
   ],
   "jp": "いや、すっかり忘れてた！",
-  "en": "",
+  "en": "Man, I clean forgot!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,11 +391,11 @@
    "1D54+1D58"
   ],
   "jp": "やっとわかった？",
-  "en": "",
+  "en": "Finally with me?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,11 +404,11 @@
    "1D6C+1D70"
   ],
   "jp": "だったらいつまでものんきに座ってないでホラ、",
-  "en": "",
+  "en": "Then quit lazing around, get up,",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,11 +417,11 @@
    "1D84+1D88"
   ],
   "jp": "さっさとぉあーるーくっ！",
-  "en": "",
+  "en": "and start... walk... ing!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,11 +430,11 @@
    "1E24+1E28"
   ],
   "jp": "わかってるって。",
-  "en": "",
+  "en": "I know, I know.",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,11 +443,11 @@
    "1E3C+1E40"
   ],
   "jp": "今日は補習の日だろ？",
-  "en": "",
+  "en": "Today's the remedial lesson, right?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -456,11 +456,11 @@
    "1E7C+1E80"
   ],
   "jp": "進級のかかった追試を前に、",
-  "en": "",
+  "en": "The make-up exam decides if I move up a year,",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -469,11 +469,11 @@
    "1E94+1E98"
   ],
   "jp": "先生さまがありがたくも勉強会を開いてくれるって",
-  "en": "",
+  "en": "so our dear teacher's kind enough to hold",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -482,11 +482,11 @@
    "1EAC+1EB0"
   ],
   "jp": "ワケだよな。",
-  "en": "",
+  "en": "a little study session first. That about it?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -495,11 +495,11 @@
    "1EEC+1EF0"
   ],
   "jp": "そこまでわかってて、こんなトコで何してんのよ？",
-  "en": "",
+  "en": "If you know all that, what are you doing out here?",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,11 +508,11 @@
    "1F64+1F68"
   ],
   "jp": "そりゃお前、見りゃわかんだろう。",
-  "en": "",
+  "en": "C'mon, you can tell just by lookin'.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -521,11 +521,11 @@
    "1FA4+1FA8"
   ],
   "jp": "……説明して。",
-  "en": "",
+  "en": "...Explain.",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,11 +534,11 @@
    "200C+2010"
   ],
   "jp": "カーッ、睦、わかってねぇなぁ。",
-  "en": "",
+  "en": "Aw, man. Mutsumi, you just don't get it.",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,11 +547,11 @@
    "204C+2050"
   ],
   "jp": "見ろよ、このウララカな日差し！そよぐ風！",
-  "en": "",
+  "en": "Look at that glorious sunshine! That gentle breeze!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -560,11 +560,11 @@
    "2064+2068"
   ],
   "jp": "この心地よい春の空気を体全体で感じる。",
-  "en": "",
+  "en": "I'm soakin' up the sweet spring air with my whole body.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -573,11 +573,11 @@
    "207C+2080"
   ],
   "jp": "まさに風流ってヤツだよな！",
-  "en": "",
+  "en": "Now that's what I call the finer things in life!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -586,11 +586,11 @@
    "20BC+20C0"
   ],
   "jp": "要するに昼寝してたワケよね。",
-  "en": "",
+  "en": "So what you're saying is, you were napping.",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -599,11 +599,11 @@
    "20D4+20D8"
   ],
   "jp": "風流もいいけど、もう補習の始まる時間よ。",
-  "en": "",
+  "en": "That's nice, but remedial class is starting!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,11 +612,11 @@
    "20EC+20F0"
   ],
   "jp": "寝過ごしたらどうするつもりなの？",
-  "en": "",
+  "en": "What were you going to do if you overslept?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,11 +625,11 @@
    "212C+2130"
   ],
   "jp": "うん、寝過ごした時はそりゃ……あれだ。",
-  "en": "",
+  "en": "Well, if I overslept, that'd be, uh... y'know.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -638,11 +638,11 @@
    "2144+2148"
   ],
   "jp": "『不可抗力』ってヤツだな。",
-  "en": "",
+  "en": "It's what they call an 'act of God.'",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -651,11 +651,11 @@
    "215C+2160"
   ],
   "jp": "こんな昼寝日和に補習する方が悪い。",
-  "en": "",
+  "en": "Who schedules remedial class on a day like this?",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -664,11 +664,11 @@
    "21D4+21D8"
   ],
   "jp": "……まったく。",
-  "en": "",
+  "en": "...Honestly.",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,11 +677,11 @@
    "21EC+21F0"
   ],
   "jp": "そんなこと言ってサボろうったって",
-  "en": "",
+  "en": "If you think you can talk your way out of this,",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,11 +690,11 @@
    "2204+2208"
   ],
   "jp": "そうはいかないんだからね！",
-  "en": "",
+  "en": "you've got another think coming!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,11 +703,11 @@
    "2244+2248"
   ],
   "jp": "ホラ、さっさと起きな……さいっ！",
-  "en": "",
+  "en": "Come on, get up... right... NOW!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -716,11 +716,11 @@
    "22D8+22DC"
   ],
   "jp": "あでで！",
-  "en": "",
+  "en": "Yowowow!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -729,11 +729,11 @@
    "230C+2310"
   ],
   "jp": "オ、オイ！わかった、わかったって！",
-  "en": "",
+  "en": "H-Hey! Okay, I got it, I got it!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -742,11 +742,11 @@
    "2324+2328"
   ],
   "jp": "わかったから耳を引っ張んな！",
-  "en": "",
+  "en": "I got it, so quit yankin' my ear!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -755,11 +755,11 @@
    "233C+2340"
   ],
   "jp": "いてぇよ、いてえ！",
-  "en": "",
+  "en": "Ow! That hurts!",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -768,11 +768,11 @@
    "2438+243C"
   ],
   "jp": "私立月乃葉学園高校。",
-  "en": "",
+  "en": "Tsukinoha Academy, a private high school.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -781,11 +781,11 @@
    "2450+2454"
   ],
   "jp": "創立より１００年を迎える、歴史ある学園である。",
-  "en": "",
+  "en": "Soon to mark its hundredth year,{br}it is a school with a long history.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,11 +794,11 @@
    "2484+2488"
   ],
   "jp": "校舎は市街地からやや外れた小高い丘の上に",
-  "en": "",
+  "en": "The school stands on a low hill just outside town.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -807,11 +807,11 @@
    "249C+24A0"
   ],
   "jp": "建てられており、ふもとから校舎へと延びる",
-  "en": "",
+  "en": "It is known for the long stairway that climbs",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -820,11 +820,11 @@
    "24B4+24B8"
   ],
   "jp": "長い階段と、そのわきに広がる緑が特徴的である。",
-  "en": "",
+  "en": "from the foot of the hill, and the greenery beside it.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -833,11 +833,11 @@
    "2540+2544"
   ],
   "jp": "……大地、さっきさぁ。",
-  "en": "",
+  "en": "...Say, Daichi? Just now...",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -846,11 +846,11 @@
    "2580+2584"
   ],
   "jp": "……んぁ？",
-  "en": "",
+  "en": "...Nngh?",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,11 +859,11 @@
    "25C0+25C4"
   ],
   "jp": "ほら、昼寝してた時。",
-  "en": "",
+  "en": "You know, when you were napping.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -872,11 +872,11 @@
    "25D8+25DC"
   ],
   "jp": "何の夢見てたの？",
-  "en": "",
+  "en": "What were you dreaming about?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -885,11 +885,11 @@
    "25F0+25F4"
   ],
   "jp": "うなされてたわよ。",
-  "en": "",
+  "en": "You were moaning in your sleep.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -898,11 +898,11 @@
    "2658+265C"
   ],
   "jp": "うなされてたぁ？",
-  "en": "",
+  "en": "Moanin'?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -911,11 +911,11 @@
    "2670+2674"
   ],
   "jp": "……俺が？",
-  "en": "",
+  "en": "...Me?",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -924,11 +924,11 @@
    "26B0+26B4"
   ],
   "jp": "何か苦しそうだったじゃない。",
-  "en": "",
+  "en": "You looked like you were in pain.",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -937,11 +937,11 @@
    "26C8+26CC"
   ],
   "jp": "うわごと言ってたし……よく聞こえなかったけど。",
-  "en": "",
+  "en": "You were muttering, too...{br}I couldn't really make it out, though.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -950,11 +950,11 @@
    "2708+270C"
   ],
   "jp": "ん～……そういや何か見たような気もするな。",
-  "en": "",
+  "en": "Hmm... Come to think of it, maybe I did...",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -963,11 +963,11 @@
    "2720+2724"
   ],
   "jp": "何だったっけかな。",
-  "en": "",
+  "en": "What was it again?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -976,11 +976,11 @@
    "2738+273C"
   ],
   "jp": "う～ん……",
-  "en": "",
+  "en": "Hmmm...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -989,11 +989,11 @@
    "2794+2798"
   ],
   "jp": "……恐い夢？",
-  "en": "",
+  "en": "...Was it a scary dream?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1002,11 +1002,11 @@
    "27C8+27CC"
   ],
   "jp": "ん～……ダメだ。やっぱ思い出せねぇ。",
-  "en": "",
+  "en": "Hmm... Nah, no good. I just can't remember.",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,11 +1015,11 @@
    "27E0+27E4"
   ],
   "jp": "目ぇ覚めた瞬間に忘れちまったよ。",
-  "en": "",
+  "en": "It was gone the second I opened my eyes.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1028,11 +1028,11 @@
    "2814+2818"
   ],
   "jp": "……これだわ。",
-  "en": "",
+  "en": "...Typical.",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1041,11 +1041,11 @@
    "282C+2830"
   ],
   "jp": "ホント、マイペースなんだから……",
-  "en": "",
+  "en": "You really do live in your own little world...",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1054,11 +1054,11 @@
    "287C+2880"
   ],
   "jp": "マイペース、結構じゃねぇか。",
-  "en": "",
+  "en": "What's wrong with my own little world?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1067,11 +1067,11 @@
    "2894+2898"
   ],
   "jp": "自分ってモンを持ってる証拠だぜ！",
-  "en": "",
+  "en": "It proves I'm my own man!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1080,11 +1080,11 @@
    "28C8+28CC"
   ],
   "jp": "それでもう少しまわりの人の気持ちがわかればねぇ。",
-  "en": "",
+  "en": "If only you noticed how other people feel, too.",
   "max": 48,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1093,11 +1093,11 @@
    "28E0+28E4"
   ],
   "jp": "そのノンキさ加減のお陰で苦労してる私の立場も",
-  "en": "",
+  "en": "Spare a thought for me, will you? I'm the one who",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1106,11 +1106,11 @@
    "28F8+28FC"
   ],
   "jp": "考えてほしいわよ、ホント。",
-  "en": "",
+  "en": "suffers for that carefree attitude. Honestly.",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1119,11 +1119,11 @@
    "2948+294C"
   ],
   "jp": "……ふう、長いつきあいとはいえ、",
-  "en": "",
+  "en": "...Phew. I know we go way back,",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1132,11 +1132,11 @@
    "2960+2964"
   ],
   "jp": "いいかげん大地のお守も疲れたわ。",
-  "en": "",
+  "en": "but I'm getting tired of babysitting you, Daichi.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1145,11 +1145,11 @@
    "2A1C+2A20"
   ],
   "jp": "なんだよエラソーに。",
-  "en": "",
+  "en": "Well, aren't you high and mighty.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1158,11 +1158,11 @@
    "2A34+2A38"
   ],
   "jp": "誰も面倒見てくれなんて頼んじゃいねぇだろ。",
-  "en": "",
+  "en": "Nobody asked you to look after me.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,11 +1171,11 @@
    "2AA0+2AA4"
   ],
   "jp": "なによ、心配してあげてるんじゃない！",
-  "en": "",
+  "en": "Excuse me! I do it because I'm worried about you!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1184,11 +1184,11 @@
    "2AD4+2AD8"
   ],
   "jp": "それこそ頼んでねぇっつーの。",
-  "en": "",
+  "en": "Nobody asked you for that, either.",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1197,11 +1197,11 @@
    "2AEC+2AF0"
   ],
   "jp": "そういうのをなぁ、親切の押し売りってゆーんだぜ！",
-  "en": "",
+  "en": "That's what I call pushin' kindness on people!",
   "max": 48,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,11 +1210,11 @@
    "2B20+2B24"
   ],
   "jp": "言ったわね～！",
-  "en": "",
+  "en": "Ooh, now you've done it!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1223,11 +1223,11 @@
    "2B38+2B3C"
   ],
   "jp": "も～う大地の面倒なんてみてあげない！",
-  "en": "",
+  "en": "I am never, ever looking after you again, Daichi!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1236,11 +1236,11 @@
    "2B50+2B54"
   ],
   "jp": "困って泣きついてきても知らないんだから！",
-  "en": "",
+  "en": "Don't come crying to me when you're in trouble!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1249,11 +1249,11 @@
    "2B84+2B88"
   ],
   "jp": "おう、ありがてーな！",
-  "en": "",
+  "en": "Hey, thanks a bunch!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1262,11 +1262,11 @@
    "2B9C+2BA0"
   ],
   "jp": "静かになってせいせいすらぁ！",
-  "en": "",
+  "en": "I could use the peace and quiet!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1275,11 +1275,11 @@
    "2BD0+2BD4"
   ],
   "jp": "またそういう事を言う～。",
-  "en": "",
+  "en": "There you go again.",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1288,11 +1288,11 @@
    "2BE8+2BEC"
   ],
   "jp": "いいの？今度こそ本気よ！",
-  "en": "",
+  "en": "Are you sure? I mean it this time!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1301,11 +1301,11 @@
    "2C00+2C04"
   ],
   "jp": "本当～にいいのね！？",
-  "en": "",
+  "en": "Are you reeeally sure!?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1314,11 +1314,11 @@
    "2C34+2C38"
   ],
   "jp": "……お、おう！",
-  "en": "",
+  "en": "...Y-Yeah!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,11 +1327,11 @@
    "2C4C+2C50"
   ],
   "jp": "こ、今度こそ本気だ！",
-  "en": "",
+  "en": "I-I mean it this time, too!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1340,11 +1340,11 @@
    "2C64+2C68"
   ],
   "jp": "もう俺の事にかまうんじゃねぇぜ！",
-  "en": "",
+  "en": "You just stay outta my business!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1353,11 +1353,11 @@
    "2C98+2C9C"
   ],
   "jp": "ふ、ふ～ん、そぉ。",
-  "en": "",
+  "en": "H-Hmmm. I see.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1366,11 +1366,11 @@
    "2CB0+2CB4"
   ],
   "jp": "わかったわ。",
-  "en": "",
+  "en": "Fine.",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1379,11 +1379,11 @@
    "2CC8+2CCC"
   ],
   "jp": "もう大地なんて知らないッ！",
-  "en": "",
+  "en": "See if I care what happens to you, Daichi!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1392,11 +1392,11 @@
    "2D34+2D38"
   ],
   "jp": "……ちっ！",
-  "en": "",
+  "en": "...Tch!",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1405,11 +1405,11 @@
    "2DB0+2DB4"
   ],
   "jp": "……ふん！",
-  "en": "",
+  "en": "...Hmph!",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1418,11 +1418,11 @@
    "2E44+2E48"
   ],
   "jp": "……えくしっ！",
-  "en": "",
+  "en": "...Ah-choo!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1431,11 +1431,11 @@
    "2E98+2E9C"
   ],
   "jp": "ほら、もう、あんなとこで寝てるから！",
-  "en": "",
+  "en": "See? Honestly! That's what you get for sleeping there!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1444,11 +1444,11 @@
    "2ECC+2ED0"
   ],
   "jp": "っせぇな。",
-  "en": "",
+  "en": "Shaddup.",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1457,11 +1457,11 @@
    "2F00+2F04"
   ],
   "jp": "あ～あ～、そででハナ拭かないの！",
-  "en": "",
+  "en": "Eww, don't wipe your nose on your sleeve!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1470,11 +1470,11 @@
    "2F18+2F1C"
   ],
   "jp": "もう、はい、ティッシュ。",
-  "en": "",
+  "en": "Honestly. Here, have a tissue.",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,11 +1483,11 @@
    "2F84+2F88"
   ],
   "jp": "……わり。",
-  "en": "",
+  "en": "...Sorry.",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1496,11 +1496,11 @@
    "2FE0+2FE4"
   ],
   "jp": "はぁ～あ、まったく、進歩ないんだから……",
-  "en": "",
+  "en": "Haaah... Honestly, you never change...",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1509,11 +1509,11 @@
    "30D0+30D4"
   ],
   "jp": "まあそういうなって。",
-  "en": "",
+  "en": "Aw, don't be like that.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1522,11 +1522,11 @@
    "30E8+30EC"
   ],
   "jp": "睦には感謝してんだからよ！",
-  "en": "",
+  "en": "I'm grateful to ya, Mutsumi!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1535,11 +1535,11 @@
    "3160+3164"
   ],
   "jp": "ホーントかなぁ？",
-  "en": "",
+  "en": "Oh, reeeally?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1548,11 +1548,11 @@
    "31D8+31DC"
   ],
   "jp": "あ、なんだよ。",
-  "en": "",
+  "en": "Hey, what's that?",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1561,11 +1561,11 @@
    "31F0+31F4"
   ],
   "jp": "信じてねぇのか？",
-  "en": "",
+  "en": "You don't believe me?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1574,11 +1574,11 @@
    "3230+3234"
   ],
   "jp": "そりゃそうでしょ。",
-  "en": "",
+  "en": "Of course I don't.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1587,11 +1587,11 @@
    "3248+324C"
   ],
   "jp": "大体感謝してるんなら、",
-  "en": "",
+  "en": "If you're really so grateful,",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1600,11 +1600,11 @@
    "3260+3264"
   ],
   "jp": "態度や行動で示してくんなくちゃね。",
-  "en": "",
+  "en": "then show me. With actions, not words.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1613,11 +1613,11 @@
    "32A0+32A4"
   ],
   "jp": "なんだよ、態度や行動って？",
-  "en": "",
+  "en": "Actions? Like what?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1626,11 +1626,11 @@
    "3318+331C"
   ],
   "jp": "それくらい自分で考えなさいっ！",
-  "en": "",
+  "en": "Figure that much out for yourself!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1640,11 +1640,11 @@
    "358C+3590"
   ],
   "jp": "はぁ？",
-  "en": "",
+  "en": "Huh?",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1653,11 +1653,11 @@
    "3380+3384"
   ],
   "jp": "何怒ってるんだよ……感謝してんのに。",
-  "en": "",
+  "en": "What're you mad about? I said I'm grateful...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1666,11 +1666,11 @@
    "33C0+33C4"
   ],
   "jp": "……しらないっ。",
-  "en": "",
+  "en": "...Forget it.",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1679,11 +1679,11 @@
    "34DC+34E0"
   ],
   "jp": "なんだよ、面倒ならほっといてくれりゃいいだろ。",
-  "en": "",
+  "en": "Look, if I'm such a pain, just leave me alone.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1692,11 +1692,11 @@
    "3510+3514"
   ],
   "jp": "……それができれば苦労しないわよ。",
-  "en": "",
+  "en": "...If only it were that easy.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,11 +1705,11 @@
    "35C0+35C4"
   ],
   "jp": "いい？この補習受けなかったら、",
-  "en": "",
+  "en": "Listen. If you don't go to this remedial lesson,",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1718,11 +1718,11 @@
    "35D8+35DC"
   ],
   "jp": "あんた、留年しちゃうのよ。",
-  "en": "",
+  "en": "you'll have to repeat the year.",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1731,11 +1731,11 @@
    "3654+3658"
   ],
   "jp": "かもな。",
-  "en": "",
+  "en": "Could be.",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1744,11 +1744,11 @@
    "36C0+36C4"
   ],
   "jp": "「かもな」じゃないわよぉ、もう。",
-  "en": "",
+  "en": "Don't you 'could be' me! Honestly!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1757,11 +1757,11 @@
    "36D8+36DC"
   ],
   "jp": "私の身にもなってよね。",
-  "en": "",
+  "en": "Try putting yourself in my shoes.",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,11 +1770,11 @@
    "370C+3710"
   ],
   "jp": "幼馴染みに高校留年なんてされたら、",
-  "en": "",
+  "en": "If my childhood friend has to repeat a year,",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,11 +1783,11 @@
    "3724+3728"
   ],
   "jp": "恥ずかしくてご近所歩けなくなっちゃうわ。",
-  "en": "",
+  "en": "I'll be too embarrassed to walk down my own street.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1796,11 +1796,11 @@
    "37A0+37A4"
   ],
   "jp": "……別に気にするこたぁないだろ。",
-  "en": "",
+  "en": "...It's nothin' for you to worry about.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1809,11 +1809,11 @@
    "37B8+37BC"
   ],
   "jp": "俺の問題なんだから。",
-  "en": "",
+  "en": "It's my problem, not yours.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1822,11 +1822,11 @@
    "37EC+37F0"
   ],
   "jp": "気にするわよっ！",
-  "en": "",
+  "en": "Of course I worry!",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1835,11 +1835,11 @@
    "3804+3808"
   ],
   "jp": "私にも世間体ってもんがあるんですからね！",
-  "en": "",
+  "en": "I do have a reputation to think of, you know!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1848,11 +1848,11 @@
    "3838+383C"
   ],
   "jp": "「ほら、あれが留年小僧・大地クンの幼馴染みよ」",
-  "en": "",
+  "en": "\"Look, the childhood friend of Daichi-kun the Repeater!\"",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1861,11 +1861,11 @@
    "3850+3854"
   ],
   "jp": "……って一生後ろ指さされ続けるのよ！",
-  "en": "",
+  "en": "...They'll whisper that behind my back for life!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1874,11 +1874,11 @@
    "3868+386C"
   ],
   "jp": "その気持ち、大地にわかる？",
-  "en": "",
+  "en": "Do you know how that feels, Daichi?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1887,11 +1887,11 @@
    "389C+38A0"
   ],
   "jp": "……わからん",
-  "en": "",
+  "en": "...Nope.",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1900,11 +1900,11 @@
    "38D0+38D4"
   ],
   "jp": "「幼馴染みを見捨ててひとり進級した冷たい女」",
-  "en": "",
+  "en": "\"That cold girl moved up and ditched her old friend!\"",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1913,11 +1913,11 @@
    "38E8+38EC"
   ],
   "jp": "……って町中から白い目で見られちゃうの！",
-  "en": "",
+  "en": "...The whole town will be giving dirty looks",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1926,11 +1926,11 @@
    "3900+3904"
   ],
   "jp": "わ、た、し、がっ！",
-  "en": "",
+  "en": "to me! Me! ME!",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,11 +1939,11 @@
    "3934+3938"
   ],
   "jp": "はぁ……そーいうモンかね？",
-  "en": "",
+  "en": "Huh... Is that how it works?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1952,11 +1952,11 @@
    "3968+396C"
   ],
   "jp": "そーいうモンなのっ！",
-  "en": "",
+  "en": "That is exactly how it works!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1965,11 +1965,11 @@
    "3980+3984"
   ],
   "jp": "わかった？これは大地ひとりの問題じゃないの！",
-  "en": "",
+  "en": "Got it? This isn't just your problem, Daichi!",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1978,11 +1978,11 @@
    "3998+399C"
   ],
   "jp": "私の人生がかかってるんですからね！",
-  "en": "",
+  "en": "My whole life is riding on this!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1991,11 +1991,11 @@
    "3A70+3A74"
   ],
   "jp": "……そういや睦、日曜だってのにおまえ、",
-  "en": "",
+  "en": "...Hey, Mutsumi, it's Sunday.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2004,11 +2004,11 @@
    "3A88+3A8C"
   ],
   "jp": "なんで制服着てるんだよ？",
-  "en": "",
+  "en": "How come you're in uniform?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2017,11 +2017,11 @@
    "3AC8+3ACC"
   ],
   "jp": "ああ、これは……",
-  "en": "",
+  "en": "Oh, this? Well...",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2030,11 +2030,11 @@
    "3B40+3B44"
   ],
   "jp": "……あ、そうか、お前も補習か！",
-  "en": "",
+  "en": "...Oh, I get it! Remedial class for you, too!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2043,11 +2043,11 @@
    "3B58+3B5C"
   ],
   "jp": "意外だなぁ、そんなに点が悪かったのか！",
-  "en": "",
+  "en": "Who'd have thought your marks were that bad!",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2056,11 +2056,11 @@
    "3BD0+3BD4"
   ],
   "jp": "なっ……違うわよっ！",
-  "en": "",
+  "en": "Wha... I do not!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2069,11 +2069,11 @@
    "3BE8+3BEC"
   ],
   "jp": "今日は生徒会の書類整理で日曜出勤なのっ！",
-  "en": "",
+  "en": "I came in on a Sunday to sort{br}the student council's paperwork!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2082,11 +2082,11 @@
    "3C28+3C2C"
   ],
   "jp": "まだ役員になったばかりで覚えなきゃいけないことも",
-  "en": "",
+  "en": "I've only just become an officer,",
   "max": 48,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2095,11 +2095,11 @@
    "3C40+3C44"
   ],
   "jp": "たくさんあるのよ！",
-  "en": "",
+  "en": "so there's a lot I still have to learn!",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2108,11 +2108,11 @@
    "3C58+3C5C"
   ],
   "jp": "大地といっしょにしないでほしいわねッ！",
-  "en": "",
+  "en": "Kindly don't lump me in with you, Daichi!",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2121,11 +2121,11 @@
    "3CF0+3CF4"
   ],
   "jp": "へぇへぇ、そりゃ悪うござんした。",
-  "en": "",
+  "en": "Yeah, yeah. Well, pardon me.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2134,11 +2134,11 @@
    "3D90+3D94"
   ],
   "jp": "……ふぅ。",
-  "en": "",
+  "en": "...Phew.",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2147,11 +2147,11 @@
    "3DA8+3DAC"
   ],
   "jp": "ホント、大地って誰かしっかりした人が",
-  "en": "",
+  "en": "Honestly, Daichi, you're hopeless without",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2160,11 +2160,11 @@
    "3DC0+3DC4"
   ],
   "jp": "ついてないとダメよね。",
-  "en": "",
+  "en": "somebody sensible at your side.",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2173,11 +2173,11 @@
    "3E38+3E3C"
   ],
   "jp": "なんだよ、そんなあらたまってため息つくほどの",
-  "en": "",
+  "en": "C'mon, it's nothin' to heave",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,11 +2186,11 @@
    "3E50+3E54"
   ],
   "jp": "こっちゃないだろ？",
-  "en": "",
+  "en": "a great big sigh over, is it?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2199,11 +2199,11 @@
    "3E90+3E94"
   ],
   "jp": "ため息つくほどのことなのよ。",
-  "en": "",
+  "en": "It is something to heave a great big sigh over.",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2212,11 +2212,11 @@
    "3EA8+3EAC"
   ],
   "jp": "高校１年目でいきなり進級が危ないってのに、",
-  "en": "",
+  "en": "You're about to flunk your very first year here,",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2225,11 +2225,11 @@
    "3EC0+3EC4"
   ],
   "jp": "補習サボッて昼寝なんて、大地くらいなものよ。",
-  "en": "",
+  "en": "and you skip remedial to nap. Only you, Daichi.",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2238,11 +2238,11 @@
    "3F00+3F04"
   ],
   "jp": "だれか面倒見のいい彼女でもいれば、",
-  "en": "",
+  "en": "If only you had a nice girlfriend to look after you,",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2251,11 +2251,11 @@
    "3F18+3F1C"
   ],
   "jp": "私もこんなに苦労しなくて済むのにねぇ。",
-  "en": "",
+  "en": "I wouldn't have to go through all this.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2264,11 +2264,11 @@
    "3F58+3F5C"
   ],
   "jp": "……なんだそりゃ？",
-  "en": "",
+  "en": "...Where'd that come from?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2277,11 +2277,11 @@
    "3FD0+3FD4"
   ],
   "jp": "さぁね……",
-  "en": "",
+  "en": "Who knows...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2290,11 +2290,11 @@
    "4334+4338"
   ],
   "jp": "……時間だ。",
-  "en": "",
+  "en": "...It is time.",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2303,11 +2303,11 @@
    "44C4+44C8"
   ],
   "jp": "おい……なんだなんだ？",
-  "en": "",
+  "en": "Hey... What's goin' on?",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2316,11 +2316,11 @@
    "44F8+44FC"
   ],
   "jp": "妙に怪しい雲行きになってきたけど……",
-  "en": "",
+  "en": "Those clouds look awfully strange...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2329,11 +2329,11 @@
    "452C+4530"
   ],
   "jp": "雨雲にしちゃぁ、毒々しいぜ……",
-  "en": "",
+  "en": "Pretty toxic-lookin' for rain clouds...",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

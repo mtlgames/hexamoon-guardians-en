@@ -1,0 +1,61 @@
+{
+  "styles": {
+    "title": [{"fill": [8, 24, 110], "grow": 1, "blur": 1.2, "dx": 5, "dy": 5, "alpha": 0.9},
+              {"fill": [40, 24, 56], "grow": 0.7, "dx": 0.7, "dy": 0.8},
+              {"fill": [240, 232, 248], "dx": -0.5, "dy": -0.5},
+              {"fill": [[216, 200, 232], [168, 128, 192], [120, 80, 160], [184, 152, 208]]}],
+    "number": [{"fill": [8, 24, 110], "grow": 1, "blur": 1.2, "dx": 4, "dy": 4, "alpha": 0.9},
+               {"fill": [[232, 232, 240], [152, 152, 168]]}]
+  },
+  "fonts": {
+    "title": {"font": "PlayfairDisplay-Italic.ttf", "weight": 800, "size": 38},
+    "number": {"font": "LibreBaskerville.ttf", "size": 23, "at": [306, 206], "anchor": "rm"}
+  },
+  "clears": {
+    "moon": [{"rect": [0, 110, 320, 70], "common": ["1429_19900", "1430_29900", "1434_69900", "1437_99900", "1438_109900"]},
+             {"rect": [130, 50, 190, 60], "common": ["1436_89900"]},
+             {"rect": [24, 58, 106, 52], "ink": "all"},
+             {"rect": [196, 180, 124, 60], "ink": "all"}]
+  },
+  "images": [
+    {"row": 1265, "file": "1429_19900", "jp": "アコレイド 第01話", "en": "Accolade", "clear": "moon",
+     "text": [{"text": "Accolade", "style": "title", "size": 44, "at": [32, 84], "anchor": "lm"},
+              {"text": "Episode 01", "style": "number"}]},
+    {"row": 1266, "file": "1430_29900", "jp": "敵はプリンセス 第02話", "en": "The Enemy Is a Princess", "clear": "moon",
+     "text": [{"text": "The Enemy", "style": "title", "at": [32, 84], "anchor": "lm"},
+              {"text": "Is a Princess", "style": "title", "at": [292, 132], "anchor": "rm"},
+              {"text": "Episode 02", "style": "number"}]},
+    {"row": 1267, "file": "1431_39900", "jp": "鉄鋼蒼鬼の挑戦 第03話", "en": "Challenge of the Steel Blue Ogre", "clear": "moon",
+     "text": [{"text": "Challenge of the", "style": "title", "size": 34, "at": [24, 84], "anchor": "lm"},
+              {"text": "Steel Blue Ogre", "style": "title", "size": 34, "at": [300, 132], "anchor": "rm"},
+              {"text": "Episode 03", "style": "number"}]},
+    {"row": 1268, "file": "1432_49900", "jp": "決死の鉄鋼魔戦陣 第04話", "en": "Do or Die! Steel Demon Formation", "clear": "moon",
+     "text": [{"text": "Do or Die!", "style": "title", "at": [24, 84], "anchor": "lm"},
+              {"text": "Steel Demon Formation", "style": "title", "size": 31, "xscale": 0.84, "at": [304, 132], "anchor": "rm"},
+              {"text": "Episode 04", "style": "number"}]},
+    {"row": 1269, "file": "1433_59900", "jp": "暴け！鉄鋼傀儡の正体 第05話", "en": "Unmask the Steel Puppet!", "clear": "moon",
+     "text": [{"text": "Unmask the", "style": "title", "at": [24, 84], "anchor": "lm"},
+              {"text": "Steel Puppet!", "style": "title", "at": [300, 132], "anchor": "rm"},
+              {"text": "Episode 05", "style": "number"}]},
+    {"row": 1270, "file": "1434_69900", "jp": "海の敵を叩け！ 第06話", "en": "Strike the Enemy in the Sea!", "clear": "moon",
+     "text": [{"text": "Strike the Enemy", "style": "title", "size": 34, "at": [24, 84], "anchor": "lm"},
+              {"text": "in the Sea!", "style": "title", "at": [296, 132], "anchor": "rm"},
+              {"text": "Episode 06", "style": "number"}]},
+    {"row": 1271, "file": "1435_79900", "jp": "集結！6体のガーディアン 第07話", "en": "Assemble! The Six Guardians", "clear": "moon",
+     "text": [{"text": "Assemble!", "style": "title", "at": [24, 84], "anchor": "lm"},
+              {"text": "The Six Guardians", "style": "title", "size": 33, "xscale": 0.95, "at": [302, 132], "anchor": "rm"},
+              {"text": "Episode 07", "style": "number"}]},
+    {"row": 1272, "file": "1436_89900", "jp": "さらば月乃葉学園！ 第08話", "en": "Farewell, Tsukinoha Academy!", "clear": "moon",
+     "text": [{"text": "Farewell,", "style": "title", "at": [24, 84], "anchor": "lm"},
+              {"text": "Tsukinoha Academy!", "style": "title", "size": 32, "xscale": 0.9, "at": [302, 132], "anchor": "rm"},
+              {"text": "Episode 08", "style": "number"}]},
+    {"row": 1273, "file": "1437_99900", "jp": "裏切りの相剋 第09話", "en": "Betrayal Against Betrayal", "clear": "moon",
+     "text": [{"text": "Betrayal", "style": "title", "at": [24, 84], "anchor": "lm"},
+              {"text": "Against Betrayal", "style": "title", "size": 35, "at": [300, 132], "anchor": "rm"},
+              {"text": "Episode 09", "style": "number"}]},
+    {"row": 1274, "file": "1438_109900", "jp": "鉄鋼魔龍 第10話", "en": "The Steel Demon Dragon", "clear": "moon",
+     "text": [{"text": "The Steel", "style": "title", "at": [24, 84], "anchor": "lm"},
+              {"text": "Demon Dragon", "style": "title", "size": 36, "at": [300, 132], "anchor": "rm"},
+              {"text": "Episode 10", "style": "number"}]}
+  ]
+}

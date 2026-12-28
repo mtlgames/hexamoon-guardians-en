@@ -24,6 +24,8 @@ Report only what you can support from the Japanese. A different but equally good
 #### Critical (meaning reversed, broken grammar around a code, wrong speaker, reveal given away)
 #### Important (clear mistranslation, glossary inconsistency, abbreviation, a character's voice flattened, joke dead)
 #### Minor (style)
-Each: `id - JP gist - problem - suggested EN`. The suggestion must fit the row (about 50 characters) and be ready to use.
+Each finding is one bullet on one line, in exactly this form, ids in full, one pair for every row whose English changes:
+- `1494_2000_01CBC` - what the Japanese says; what is wrong - `1494_2000_01CBC`: `New English for this row` `1494_2000_01CEC`: `And this row`
+The suggestion must fit the row (about 50 characters; `{br}` starts a second line where the row above shows one) and be ready to use.
 ### Assessment
 Approved | Needs fixes - one sentence why.

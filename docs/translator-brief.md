@@ -14,6 +14,8 @@ Don't edit anything outside `work/tl/<batch>.out.tsv`; don't touch `tools/`, `sc
    `build/terms_<batch>.txt` lists the rows met in your batch.
 4. The scene digest for your files, `docs/story/notes_<A-H>.md` (your dispatch says which): scenes, jokes explained, callbacks, doubts.
    Its spellings are drafts: the glossary wins.
+5. `docs/story/callbacks.md` - lines already in English that later scenes quote. Reuse the words. For a line you can't place, search the
+   finished English: `grep` the Japanese in `script/*.json` (jp, en).
 
 ## Input: `work/tl/<batch>.tsv`
 `id<TAB>speaker<TAB>place<TAB>limit<TAB>Japanese`, in story order.

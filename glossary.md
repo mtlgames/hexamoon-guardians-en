@@ -25,6 +25,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Muse and Artemis speak in complete polite sentences; Daiba is grand; Daichi, Diana and Iwama are rough. See docs/style-reference.md.
 - Mild oaths only (damn, hell, crap). No slurs, and no jokes at the expense of Kama's manner.
 - Months and dates: "March 18", "July 13", "the 12th". Times "4:30". School years: 2-B "Class 2-B", 1-C "Class 1-C".
+- Places in the school: 食堂 dining hall (never canteen), 視聴覚室 audiovisual room, 職員室 staff room, 保健室 infirmary, 講堂 auditorium,
+  生徒会室 student council room, 屋上 roof, 寮 dorm.
 - Robot and puppet noises: ピキ "Bzt", ピキキ "Bzzt", キキキ "Kee hee hee". Lune's growl るるる "Grrr", ふーっ "Hsss". Artemis asleep: ぐー "Zzz",
   むにゃ "Mnya", ふわ～ "Fwaah".
 
@@ -87,6 +89,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 会長 | president | | | |
 | 会長さん | president | | no -san | |
 | 副会長 | vice president | | | |
+| 料理長さん | Head Chef | | no -san | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -205,6 +208,14 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 電信部 | Telegraph Club | | | |
 | 臨海 | seaside | | | |
 | 月乃葉イリュージョン | Tsukinoha Illusion | | launches passed off as a show | |
+| 歓迎会 | welcome party / party / parties | | カンゲーカイ 'wel-come par-ty' | |
+| 龍騎兵 | dragon knight | | as 龍騎士 | |
+| 地学部 | Geology Club | | | |
+| 女子寮 / 男子寮 | dorm | | girls' dorm / boys' dorm | |
+| 全権委任 | full authority | | | |
+| 留年 | repeat / held back / flunk | | "repeat the year" | |
+| 電算部 | computer club | | | |
+| 一心同体 | one body | | "of one body and one mind" | |
 
 ## Fixed lines (already in the script; do not vary them where they are quoted)
 - Chant, Muse: "From a distant land..." / "From beyond the far horizon, O heart of the dragon!" / "Return to us now," /

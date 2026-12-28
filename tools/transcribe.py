@@ -1,7 +1,9 @@
-"""Speech in the movies: every distinct .STR of both discs to work/asr/<movie>.tsv (start, end, no-speech, Japanese).
+"""Speech in the movies: every distinct .STR of both discs to work/asr/<model>/<movie>.tsv (start, end, no-speech,
+Japanese).
 
-    work/venv-asr/Scripts/python -X utf8 tools/transcribe.py [MOVIE ...]     needs faster-whisper and ffmpeg
+    work/venv-asr/Scripts/python -X utf8 tools/transcribe.py turbo|kotoba|windows [MOVIE ...]   needs faster-whisper, ffmpeg
 
+"windows" is turbo on overlapping 10 s pieces with the game's names as a hint (which it may also invent). Two models, so that lines only one of them hears stand out; large-v3 itself needs more free memory than this PC has.
 VAD stays off: with it, short shouts over music go missing. So expect invented lines in silences and check by eye.
 """
 import hashlib
@@ -12,7 +14,11 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/asr"
-SYNC = b"\0" + b"\xff" * 10 + b"\0" + b"\0\0\0\2"
+MODELS = {"turbo": "large-v3-turbo", "kotoba": "kotoba-tech/kotoba-whisper-v2.0-faster", "windows": "large-v3-turbo"}
+WINDOW, HOP, RATE = 10, 6, 16000  # seconds; "windows" finds lines after a silence, which a 30 s window drops
+HINT = ("大地、ミューズ、ディアナ、アルテミス、ルーン、セレン、カグヤ、睦、台場、葦浦君、ドルガイヤー、ドラゴンガイヤー、ザグレウス、オシリウス、"
+        "オルフェウス、ペンテウス、アクタイオン、ドラグーン、アコレイド、トライアース、ヘキサムーンのプリンセスが命ずる。目覚めよ！")
+SYNC =b"\0" + b"\xff" * 10 + b"\0" + b"\0\0\0\2"
 
 
 def movies():
@@ -36,7 +42,7 @@ def wav(name, path):
     return out if out.exists() else None
 
 
-def main(names):
+def main(which, names):
     OUT.mkdir(parents=True, exist_ok=True)
     site = Path(sys.prefix) / "Lib/site-packages/nvidia"
     for lib in site.glob("*/bin"):
@@ -45,9 +51,11 @@ def main(names):
     from faster_whisper import WhisperModel
     import numpy as np
     import wave
-    model = WhisperModel("large-v3", device="cuda", compute_type="int8_float16")
+    model = WhisperModel(MODELS[which], device="cuda", compute_type="int8_float16")
+    (OUT / which).mkdir(exist_ok=True)
     for name, path in movies():
-        if names and name not in names or (OUT / f"{name}.tsv").exists():
+        tsv = OUT / which / f"{name}.tsv"
+        if names and name not in names or tsv.exists():
             continue
         audio = wav(name, path)
         if not audio:
@@ -55,11 +63,16 @@ def main(names):
             continue
         with wave.open(str(audio)) as w:  # not the path: this PyAV rejects faster-whisper's own call
             samples = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-        segments, _ = model.transcribe(samples, language="ja", vad_filter=False, condition_on_previous_text=False)
-        rows = [f"{s.start:.2f}\t{s.end:.2f}\t{s.no_speech_prob:.2f}\t{s.text.strip()}" for s in segments]
-        (OUT / f"{name}.tsv").write_text("".join(r + "\n" for r in rows), encoding="utf-8", newline="\n")
+        rows = []
+        for at in range(0, max(1, len(samples) - 3 * RATE), HOP * RATE) if which == "windows" else [0]:
+            part = samples[at:at + WINDOW * RATE] if which == "windows" else samples
+            segments, _ = model.transcribe(part, language="ja", vad_filter=False, condition_on_previous_text=False,
+                                           initial_prompt=HINT if which == "windows" else None)
+            rows += [f"{at / RATE + s.start:.2f}\t{at / RATE + s.end:.2f}\t{s.no_speech_prob:.2f}\t{s.text.strip()}"
+                     for s in segments]
+        tsv.write_text("".join(r + "\n" for r in rows), encoding="utf-8", newline="\n")
         print(f"{name}: {len(rows)} lines", flush=True)
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    main(sys.argv[1], sys.argv[2:])

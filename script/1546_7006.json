@@ -18,11 +18,11 @@
    "9D4+9D8"
   ],
   "jp": "７００６、ディアナと、１回目",
-  "en": "",
+  "en": "7006, with Diana, 1st time",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "A24+A28"
   ],
   "jp": "７００６、アルテミスと、１回目",
-  "en": "",
+  "en": "7006, with Artemis, 1st time",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "A74+A78"
   ],
   "jp": "７００６、ルーンと、１回目",
-  "en": "",
+  "en": "7006, with Lune, 1st time",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "AC4+AC8"
   ],
   "jp": "７００６、セレンと、１回目",
-  "en": "",
+  "en": "7006, with Selene, 1st time",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "BE8+BEC"
   ],
   "jp": "７００６、ディアナと、ＯＫ",
-  "en": "",
+  "en": "7006, with Diana, OK",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "C38+C3C"
   ],
   "jp": "７００６、アルテミスと、ＯＫ",
-  "en": "",
+  "en": "7006, with Artemis, OK",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "C88+C8C"
   ],
   "jp": "７００６、ルーンと、ＯＫ",
-  "en": "",
+  "en": "7006, with Lune, OK",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "CD8+CDC"
   ],
   "jp": "ミューズ～どうしたんだ、心配したんだぜ？",
-  "en": "",
+  "en": "Muse! What's goin' ooon? We were worried, y'know?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "D00+D04"
   ],
   "jp": "え？な、何がですか？",
-  "en": "",
+  "en": "Pardon? Wh-What about?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "D28+D2C"
   ],
   "jp": "シューギョーシキにも出ないでどうしたの？",
-  "en": "",
+  "en": "You even missed the 'clo-sing ce-re-mo-ny.' Why?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,11 +148,11 @@
    "D40+D44"
   ],
   "jp": "……何かあったの？",
-  "en": "",
+  "en": "...Did something happen?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "D68+D6C"
   ],
   "jp": "い、いえ、別に……",
-  "en": "",
+  "en": "N-No, nothing really...",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "D90+D94"
   ],
   "jp": "さっき、何で逃げたりしたんだ？",
-  "en": "",
+  "en": "Why'd you run away just now?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,11 +187,11 @@
    "DB8+DBC"
   ],
   "jp": "え、あ、に、逃げたりなんか……",
-  "en": "",
+  "en": "Um, I, I-I did not run away...",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,11 +200,11 @@
    "DE0+DE4"
   ],
   "jp": "名前呼んだんだぜ？",
-  "en": "",
+  "en": "I called your name, y'know?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,11 +213,11 @@
    "E08+E0C"
   ],
   "jp": "え？そ、そうなんですか？",
-  "en": "",
+  "en": "Huh? D-Did you?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,11 +226,11 @@
    "E20+E24"
   ],
   "jp": "聞こえなかったんですね……きっと……",
-  "en": "",
+  "en": "I must not have heard you... I am sure...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,11 +239,11 @@
    "E48+E4C"
   ],
   "jp": "……聞こえなかったって？",
-  "en": "",
+  "en": "...Didn't hear me?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,11 +252,11 @@
    "E70+E74"
   ],
   "jp": "ん？これ何かしら？",
-  "en": "",
+  "en": "Hm? What's this?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,11 +265,11 @@
    "E98+E9C"
   ],
   "jp": "……包帯？……ミューズ、",
-  "en": "",
+  "en": "...Bandages? ...Muse,",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,11 +278,11 @@
    "EB0+EB4"
   ],
   "jp": "おめぇどっかケガしてんのか？",
-  "en": "",
+  "en": "are you hurt somewhere?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,11 +291,11 @@
    "ED8+EDC"
   ],
   "jp": "い、いえ、ケガなんてどこにも……",
-  "en": "",
+  "en": "N-No, I am not hurt anywhere...",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,11 +304,11 @@
    "F00+F04"
   ],
   "jp": "いいから見せてみろ。",
-  "en": "",
+  "en": "Just let me see.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,11 +317,11 @@
    "F28+F2C"
   ],
   "jp": "あ、大地、大丈夫ですから、本当に……",
-  "en": "",
+  "en": "Ah, Daichi, I am all right, truly...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,11 +330,11 @@
    "F50+F54"
   ],
   "jp": "いいから見せろって！",
-  "en": "",
+  "en": "I said, let me see!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,11 +343,11 @@
    "F78+F7C"
   ],
   "jp": "ミューズ？それ……どうしたの？",
-  "en": "",
+  "en": "Muse? What... happened to you?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,11 +356,11 @@
    "FA0+FA4"
   ],
   "jp": "ミューズ！？",
-  "en": "",
+  "en": "Muse!?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,11 +369,11 @@
    "FC8+FCC"
   ],
   "jp": "な、何でもありません。",
-  "en": "",
+  "en": "I-It is nothing.",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,11 +382,11 @@
    "FE0+FE4"
   ],
   "jp": "す、少し……かぶれてしまっただけです……",
-  "en": "",
+  "en": "I-It is only... a little rash...",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,11 +395,11 @@
    "1008+100C"
   ],
   "jp": "少しって、そんなに包帯巻いてるじゃねぇか？",
-  "en": "",
+  "en": "A little? You're wrapped up in all those bandages!",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,11 +408,11 @@
    "1020+1024"
   ],
   "jp": "釜先生には診てもらったのかよ？",
-  "en": "",
+  "en": "Did ya have Kama-sensei take a look at it?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,11 +421,11 @@
    "1048+104C"
   ],
   "jp": "そんな……大ゲサです……",
-  "en": "",
+  "en": "Oh, no... That would be making too much of it...",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,11 +434,11 @@
    "1070+1074"
   ],
   "jp": "大ゲサなモンか。",
-  "en": "",
+  "en": "Too much, my foot.",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,11 +447,11 @@
    "1088+108C"
   ],
   "jp": "何か大ごとだったらどうすんだよ？",
-  "en": "",
+  "en": "What're we gonna do if it's somethin' serious?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,11 +460,11 @@
    "10B0+10B4"
   ],
   "jp": "そうよ、トライアースには私達ヘキサムーンの",
-  "en": "",
+  "en": "That's right. Tri-Earth might have things that",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,11 +473,11 @@
    "10C8+10CC"
   ],
   "jp": "人間には合わない物があるのかもしれないし……",
-  "en": "",
+  "en": "don't agree with us people of Hexamoon...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,11 +486,11 @@
    "10F0+10F4"
   ],
   "jp": "立てるのか？何なら俺がおぶって……",
-  "en": "",
+  "en": "Can ya stand? I could carry you on my back...",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,11 +499,11 @@
    "1118+111C"
   ],
   "jp": "いえ、本当に大丈夫ですから、この通り。",
-  "en": "",
+  "en": "No, I am truly all right. As you can see.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,11 +512,11 @@
    "1140+1144"
   ],
   "jp": "本当にご心配かけてすみません。包帯だらけの姿が",
-  "en": "",
+  "en": "I am truly sorry to have worried you. I looked so",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,11 +525,11 @@
    "1158+115C"
   ],
   "jp": "みっともなくて、つい隠れてしまったんです。",
-  "en": "",
+  "en": "unsightly in all these bandages that I hid myself.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,11 +538,11 @@
    "1170+1174"
   ],
   "jp": "それだけです……",
-  "en": "",
+  "en": "That is all it was...",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,11 +551,11 @@
    "1198+119C"
   ],
   "jp": "………本当かよ？",
-  "en": "",
+  "en": "...Is that the truth?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,11 +564,11 @@
    "11C0+11C4"
   ],
   "jp": "えぇ……さ、教室に戻りましょう。",
-  "en": "",
+  "en": "Yes... Come, let us go back to the classroom.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,11 +577,11 @@
    "11E8+11EC"
   ],
   "jp": "包帯だらけの姿を見られたくなくて隠れてた",
-  "en": "",
+  "en": "She hid so no one would see her in bandages?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,11 +590,11 @@
    "1200+1204"
   ],
   "jp": "……な～んて、ミューズらしくないわよね。",
-  "en": "",
+  "en": "...Riiight. That's not like Muse at all.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,11 +603,11 @@
    "1218+121C"
   ],
   "jp": "……どうする大地？",
-  "en": "",
+  "en": "...What do we do, Daichi?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -616,11 +616,11 @@
    "1240+1244"
   ],
   "jp": "う～ん……",
-  "en": "",
+  "en": "Hmmm...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -642,11 +642,11 @@
    "1268+126C"
   ],
   "jp": "　　無理矢理にでも保健室に連れて行く",
-  "en": "",
+  "en": "      Take her to the infirmary, like it or not",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,11 +655,11 @@
    "1280+1284"
   ],
   "jp": "　　大丈夫って言ってるし、様子を見る",
-  "en": "",
+  "en": "      She says she's fine, so wait and see",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -681,11 +681,11 @@
    "136C+1370"
   ],
   "jp": "え？あ……だ、大地？",
-  "en": "",
+  "en": "Huh? Ah... D-Daichi?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -694,11 +694,11 @@
    "1394+1398"
   ],
   "jp": "そんな格好して大丈夫もくそもあっか！",
-  "en": "",
+  "en": "All right, my butt! Not lookin' like that!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,11 +707,11 @@
    "13AC+13B0"
   ],
   "jp": "保健室に行くぞ！",
-  "en": "",
+  "en": "We're goin' to the infirmary!",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -720,11 +720,11 @@
    "13D4+13D8"
   ],
   "jp": "え？あ！ほ、本当に大丈夫ですから……",
-  "en": "",
+  "en": "Huh? Ah! I-I am truly all right...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -733,11 +733,11 @@
    "13FC+1400"
   ],
   "jp": "いいから！",
-  "en": "",
+  "en": "Just come on!",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,11 +746,11 @@
    "1424+1428"
   ],
   "jp": "あっ！",
-  "en": "",
+  "en": "Ah!",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -759,11 +759,11 @@
    "15A0+15A4"
   ],
   "jp": "７００６、ディアナと、ＮＧ",
-  "en": "",
+  "en": "7006, with Diana, no good",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -772,11 +772,11 @@
    "15F0+15F4"
   ],
   "jp": "７００６、アルテミスと、ＮＧ",
-  "en": "",
+  "en": "7006, with Artemis, no good",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -785,11 +785,11 @@
    "1640+1644"
   ],
   "jp": "７００６、ルーンと、ＮＧ",
-  "en": "",
+  "en": "7006, with Lune, no good",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -798,11 +798,11 @@
    "1690+1694"
   ],
   "jp": "７００６、セレンと、ＮＧ",
-  "en": "",
+  "en": "7006, with Selene, no good",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]
