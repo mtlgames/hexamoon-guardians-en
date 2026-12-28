@@ -51,7 +51,7 @@ ADV_MOV01001-03	ADV/MOV01001	41.5	43.8	Mutsumi	sure	一体、何が起こって�
 ADV_MOV01001-04	ADV/MOV01001	44.0	46.0	Mutsumi	sure	な、な、何これ？	Wh-Wh-What is this!?	-
 ADV_MOV01001-05	ADV/MOV01001	47.0	50.0	Mutsumi	sure	大地ー！	Daichiii!	-
 ADV_MOV01001-06	ADV/MOV01001	80.0	83.0	Mutsumi	sure	何これ？	What is this...?	kotoba on five crops, turbo on the 8 s crop: 何これ
-BTL1_MOV00000-01	BTL1/MOV00000	0.0	4.4	Daichi	likely	ボゾンチャージ！	Boson Charge!	both speech models hear ポイゾンチャージ on every crop; the script never spells this attack, and ボゾン (boson) suits the machine where poison does not
+BTL1_MOV00000-01	BTL1/MOV00000	0.0	4.4	Daichi	likely	フォイゾンチャージ！	Foyson Charge!	both speech models hear ポイゾンチャージ on every crop; the attack-name art prints フォイゾンチャージ
 BTL1_MOV00001-01	BTL1/MOV00001	0.0	2.0	Daichi	sure	マグナムアンカー！	Magnum Anchor!	-
 BTL1_MOV00002-01	BTL1/MOV00002	0.0	4.0	Daichi	sure	プラズマブレイザー！	Plasma Blazer!	-
 BTL1_MOV00003-01	BTL1/MOV00003	1.0	6.0	Daichi	sure	ジャイアントストローブ！	Giant Strobe!	both models hear ジャイアント, turbo ジャイアントソロン; 1556_10010 names the attack ジャイアントストローブ

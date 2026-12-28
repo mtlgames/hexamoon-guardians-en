@@ -160,7 +160,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サジタリアリング | Sagittarius Ring | | | |
 | ジェミナリング | Gemini Ring | | | |
 | アブセント・ハート / アブセントハート | Absent Heart | | the curse | |
-| フォイゾン | Foison | | the Guardians' energy | |
+| フォイゾン | Foyson | game art (battle interface) | the Guardians' energy | Foison |
 | ヘルシーカー | Hellseeker | | enemy command ship | Hell Seeker |
 | ウロボロス | Ouroboros | | main reactor; 『ウロボロスの顎』 'Jaws of Ouroboros' | |
 | ガンダルバ | Gandharva | | the clan and its fortress | |

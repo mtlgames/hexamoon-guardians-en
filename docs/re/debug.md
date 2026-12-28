@@ -29,6 +29,10 @@ gives each string an id; until then an id is overlay id : address.
 
 Check of all of it: `python -X utf8 tools/debug_check.py` (regen of the whole list plus the viewer).
 
+## Any movie from a cold boot
+`--var "MOVIE=101"` without `SCENE` plays that movie in place of the intro's two, with a shot every `SHOTN` frames for
+`SHOTFOR` (`movie_NNNNN.png`). Disc 2 movies need the disc 2 cue.
+
 ## Not in the scene list
 | Ids | Why |
 |---|---|

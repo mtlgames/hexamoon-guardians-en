@@ -115,6 +115,15 @@ if entry and entry.call then
 end
 
 local shots = {}
+if MOVIE then -- the next movie the scene plays is number MOVIE instead; shots every SHOTN frames for SHOTFOR
+  L.on_exec(0x8004844C, function()
+    local r = PCSX.getRegisters().GPR.n
+    L.log(string.format("MOVIE %d for %d frame %d", tonumber(MOVIE), r.a0, L.frame))
+    r.a0 = tonumber(MOVIE)
+    for f = 0, tonumber(SHOTFOR or 900), tonumber(SHOTN or 60) do shots[L.frame + f] = string.format("movie_%05d", f) end
+  end)
+end
+
 L.on_exec(0x8002E19C, function() -- text parser(a0 = start, a1 = end)
   local r = PCSX.getRegisters().GPR.n
   local a = r.a0

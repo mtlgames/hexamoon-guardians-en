@@ -19,14 +19,19 @@ ROOT = extract.ROOT
 STYLES = {"card": [{"fill": [8, 96, 104], "grow": 1.4}, {"fill": [232, 232, 232]}]}
 CARDS = range(8146, 8184)
 NOTICE_Y = 190  # the copyright line of the last card stays
+ERASE = {}      # picture number: boxes where strokes over bright art escape lettering()'s colour test
 
 
 def cards():
-    """{picture number: [TEXT items of tools/gfx.py]}"""
+    """{picture number: [TEXT items of tools/gfx.py]}. A line `!x0 y0 x1 y1` adds a box to erase (ERASE)."""
     out, items = {}, None
+    ERASE.clear()
     for line in (ROOT / "gfx/credits.txt").read_text(encoding="utf-8").splitlines():
         if line.startswith("@"):
-            items = out[int(line[1:])] = []
+            number = int(line[1:])
+            items = out[number] = []
+        elif line.startswith("!"):
+            ERASE.setdefault(number, []).append([int(v) // 2 for v in line[1:].split("\t")])
         elif line and not line.startswith("#"):
             x, y, anchor, size, text = line.split("\t")
             items.append({"text": text, "style": "card", "font": "ArchivoNarrow.ttf", "weight": 700,
@@ -50,6 +55,8 @@ def render(number, items):
     original = tim.read_tim(data)[0]
     rgb = np.array(original)
     mask = lettering(rgb, NOTICE_Y if number == CARDS[-1] else original.height)
+    for x0, y0, x1, y1 in ERASE.get(number, []):
+        mask[y0:y1, x0:x1] = 1
     image = Image.fromarray(np.ascontiguousarray(cv2.inpaint(rgb[:, :, ::-1].copy(), mask, 3, cv2.INPAINT_TELEA)[:, :, ::-1]))
     for item in items:
         image = gfx.paint(image, item, STYLES)

@@ -20,6 +20,7 @@ import hexa_archive as archive
 import ike
 import latin
 import marker
+import subtitles
 
 ROOT = extract.ROOT
 OUT = ROOT / "work/en"
@@ -247,6 +248,14 @@ def draw():
         subprocess.run([sys.executable, "-X", "utf8", ROOT / "tools" / tool], cwd=ROOT, check=True)
 
 
+def movie_subtitles(program, sector):
+    """The program with the subtitle hooks, and work/en/module.bin, for a blob at `sector` of the archive."""
+    (OUT / "program.bin").write_bytes(program)
+    subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "tools/subtitles.asm", "-erroronwarning",
+                    "-equ", "SUBSEC", str(sector)], cwd=OUT, check=True)
+    return (OUT / "program.bin").read_bytes()
+
+
 def prepare():
     OUT.mkdir(parents=True, exist_ok=True)
     draw()
@@ -278,7 +287,9 @@ def prepare():
     codes = struct.unpack_from("<1757H", exe, 0x800119C0 - extract.EXE)
     assert all(c in codes for c in table)
     changed[FONT] = latin.move_symbols(latin.patch_font(archive.raw(arc, index[FONT])), codes)
-    (OUT / "HEXAMOON.BIN").write_bytes(rebuild(arc, changed))
+    built = rebuild(arc, changed)
+    patched = movie_subtitles(patched, len(built) // archive.SECTOR)
+    (OUT / "HEXAMOON.BIN").write_bytes(built + subtitles.blob((OUT / "module.bin").read_bytes()))
     for disc in (1, 2):
         (OUT / f"SLPS_026.4{disc}").write_bytes(patched)
     (OUT / "addresses.tsv").write_text("\n".join(addresses) + "\n", encoding="utf8", newline="\n")

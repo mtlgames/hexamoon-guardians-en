@@ -20,22 +20,32 @@
 was compressed; later records move). Big pictures: byte 5 of the header is the high byte of the packed length, and the
 u16 at 0x0B is the low half of the unpacked size.
 
-## Not done: pictures inside records (found 2026-12-28, `tools/gfx_nested.py`)
-The phase 1 survey opened only whole records. Battle maps (sections 3 to 5) and record 3579 hold 8,185 more distinct
-pictures as ike streams inside them. The battle name plate is Japanese on screen because each map carries its own copy
-of image 88. Numbers below are `gfx_nested.py`'s (work/qa/gfx/nested/index.tsv and sheets).
+## Movie subtitles (`tools/subtitles.py`, `tools/subtitles.asm`)
+The movies are 320x240, 15 fps, decoded to 24-bit, so the game cannot draw text over them and the subtitles are painted
+into the pixels. `subtitles.py` draws each line of `script/movies.tsv` as a 2-bit bitmap at build time.
+- The player is `0x80047D48(a0 = movie number)`, called from `0x80048498`. It decodes each frame in slices of 16 pixels
+  and uploads each with `LoadImage` (`0x80048108`), from buffers at `80120000` and `80128000` (11,520 bytes each).
+- A 128-byte stub in the retired glyph table reads the module (one sector, after the archive's last record) to
+  `80123000`; the module reads the movie's lines to `80123800` (up to nine sectors). Both sit between the two buffers.
+  The only address the code builds in that range is a byte of the temporary unpack buffer at `8011C000`.
+- `0x80048164` also records the frame number of the sector header; the blit shows the cue that holds it.
+- Seen on screen: movies 101, 0 and 1001, sync good to the eye. Not yet seen: a movie inside a battle.
 
-| Pictures | What | Copies | Packed, original / ours |
-|---|---|---|---|
-| 30 | battle interface: commands, states, stat labels, two prompts | 15 | 12379 / 13003 |
-| 31 | attack names (about 40) | 15 | 17080 / 17769 |
-| 32 | unit name plates | 15 | 8497 / 8675 |
-| 8146..8183 (320x240) | ending credits: cast, staff, special thanks (D3: English) | 1 | 8147: 19913 / 20644 |
-| stand-ins | 丁稚 portraits with names and a mood, 4-bit pages | - | not traced to a scene |
-| 0088 copies | name plates inside the battle maps (byte copies of record 88, so not listed by the tool) | 15 | not measured |
+## Checks
+`tools/phase7_check.py` rebuilds and then compares: both built discs differ from the originals in the program and
+`HEXAMOON.BIN` only; the program only in text slots, their pointers and the listed hooks; the archive only in text
+overlays, the font, redrawn pictures and the appended subtitles.
 
-- Our packed stream is larger than the original, so writing in place fails. Either improve `ike.compress` (optimal
-  parse; the original also uses the short two-byte match forms that ours never emits) until it fits the old length, or
-  learn each container's offset table and move what follows.
-- Portraits (4-bit 256x256, 996) and sprite frames (256x176, about 7,000, one in 48 viewed) hold no lettering apart
-  from the stand-ins. The 214 "ui" pictures were all viewed; the rest are map tiles and sprites.
+## Pictures inside records (`tools/gfx_nested.py`, rows in `graphics.md`)
+Battle maps (sections 3 to 5) and record 3579 hold 8,185 more distinct pictures as ike streams inside them.
+`insert.pictures` writes every redrawn picture, a whole record or a nested one, over each stream that holds a copy of
+its original (15 battle maps carry the interface and their own copy of the name plates, record 88).
+- A stream must fit where the original was. The fast parse (`ike.greedy`) is 5% larger than the game's packer; where it
+  does not fit, `ike.parse` (fewest bits, with the two-byte forms) is 6% smaller than the original. It takes about a
+  second a picture and is cached in work/nested/packed.
+- The credits redraw is larger than the Japanese on four cards. Record 3579 is an index of (number, offset) pairs and
+  then the cards, 4-byte aligned; `insert.repack` lays them out again inside the record's old length. No card offset is
+  hardcoded in the program or an overlay. **Not yet seen on screen** (phase 8).
+- Portraits (256x256, 996) and sprite frames (256x176, about 7,000, one in 48 viewed) hold no lettering apart from nine
+  developers' stand-ins (D19). The 214 other pictures were all viewed; the rest are map tiles and sprites.
+- Seen on screen (scene 1100's battle): attack names, unit plate, damage marks, command menu, stat panels.

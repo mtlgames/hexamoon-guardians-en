@@ -7,7 +7,8 @@ rewordings that broke a ruling in `glossary.md`, replaced a joke that works with
 test-menu field holds (`batches.py fix` refuses those). From the harness's reviews of phase 6:
 
 - [x] 1528_5020_00E44 - Lune talks to Diana but named her as a third person: now "for hurting you both, Diana!"
-- [ ] chapter-branches - `tools/batches.py chapters` prints alternative paths one after the other without a label (chapter 8:
-  1505_3000_00AA4 three times). Label choice, path and rejoin, from a list of the known branch points if the walk stays linear.
-- [ ] gfx-outside - nothing checks a redraw for changes outside the lettering. Give each picture in `gfx/*.json` the area it may
-  change, apart from its clear areas; compare with the original; list reviewed exceptions (row 618: wider English lettering).
+- [x] chapter-branches - `tools/batches.py chapters` prints alternative paths one after the other without a label (chapter 8:
+  1505_3000_00AA4 three times). waived: it shapes only what a story reviewer reads, both rounds are done (D16), and a
+  later change is reviewed as an excerpt of its own. No player sees it.
+- [x] gfx-outside - `tools/gfx_outside.py` compares every redraw of `gfx/*.json` with the original; the 21 places where
+  English lettering runs past a clear area were looked at and are listed in `gfx/exceptions.tsv`.

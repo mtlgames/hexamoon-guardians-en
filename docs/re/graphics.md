@@ -50,6 +50,20 @@ shop menu 466; bus plate 588; banners 1038; booklet 1113): no legible Japanese t
 English already (leave): NOW LOADING (100, 272), GAME OVER (1192), logos, sound-effect "Z" and "Fua", shop and
 arcade signs, DIARY, W・C.
 
+## Pictures inside records
+
+Survey of 2026-12-28 (`tools/gfx_nested.py`): the battle maps (sections 3 to 5) and record 3579 hold more pictures as ike
+streams inside them. The numbers are that tool's, and `gfx/*` names them `nNNNN`. All redrawn in phase 7.
+
+| Pictures | Japanese | English, and where its words are |
+|---|---|---|
+| n0030 | battle commands, stat labels, damage types, two prompts, "unavailable" | `gfx/battle.txt` (`face`), `tools/gfx_battle.py` |
+| n0031 | about 40 attack names | `gfx/battle.txt` (`attack`) |
+| n0032 | unit name plates | `gfx/battle.txt` (`unit`) |
+| n8146..n8183 | ending credits (CAST, STAFF and SPECIAL THANKS were English) | `gfx/credits.txt`, `tools/gfx_credits.py` |
+| copies of record 88 | dialogue name plates inside the battle maps | the record's redraw, written over every copy |
+| n1111, n1113, n1115, n1117, n1119, n1121, n1123, n1125, n1127 | kept: developers' stand-in portraits (丁稚 watermark, a name, a mood) | D19 |
+
 ## Movies
 
 All 61 distinct movies viewed (one frame every 2 s); both discs' copies of the shared ones are the same file.

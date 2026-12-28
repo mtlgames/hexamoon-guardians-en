@@ -23,3 +23,8 @@
 - graphics.md (Survey): a row count checked against the survey table proves nothing about pictures the survey never opened; play a battle on the first English build.
 - platform-ps1.md: armips opens every `.incbin` file, also in an `.if` branch it skips; write empty ones.
 - graphics.md (Lettering): Patrick Hand capitals under about 12 px have an M that reads as H ("SAHA"); Archivo Narrow keeps the V. Look at small lettering at 8x.
+- platform-ps1.md: PS1 movies are usually decoded to 24-bit, where no GPU primitive can draw text. Subtitles go into the MDEC slice just before its LoadImage; the player's buffers leave room between them for the code and one movie's bitmaps.
+- emulator-qa.md: to test a movie from a cold boot, replace the player's movie number at its entry while the intro plays; no warp needed.
+- graphics.md (Parallel redraws): a redraw inside a container must fit its old length; an optimal LZ parse was 6% smaller than the game's own packer where a greedy one was 5% larger.
+- translation.md (Voiced FMV): check a doubtful heard word against the game's drawn art (attack names): it settled a line both speech models misheard.
+- graphics.md (Survey): the game's own Latin lettering in art is an official spelling source; read it before fixing a romanisation in the glossary.
