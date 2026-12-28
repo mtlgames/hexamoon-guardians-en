@@ -19,4 +19,7 @@
 - translation.md (Voiced FMV): two faster-whisper models loaded one after the other in one process died without a message; use one process per model.
 - platform-ps1.md: check references even to long zero runs in the EXE. The 4 KiB candidate here has three live addresses at its start.
 - qa_gate.py: a verdict file rewritten with the same words counts as the old verdict (`.mtimes` goes by content), so a second change to a sheet stays "NO VERDICT". Put the hash of the reviewed text in the note.
+- graphics.md (Survey): render compressed streams nested inside records too, not only whole archive entries. A survey of whole records missed the whole battle interface and the ending credits, and two phases passed on it.
+- graphics.md (Survey): a row count checked against the survey table proves nothing about pictures the survey never opened; play a battle on the first English build.
+- platform-ps1.md: armips opens every `.incbin` file, also in an `.if` branch it skips; write empty ones.
 - graphics.md (Lettering): Patrick Hand capitals under about 12 px have an M that reads as H ("SAHA"); Archivo Narrow keeps the V. Look at small lettering at 8x.

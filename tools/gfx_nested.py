@@ -1,0 +1,92 @@
+"""Pictures stored as ike streams inside other records (the battle maps, the credits): the phase 1 survey missed them.
+
+    python -X utf8 tools/gfx_nested.py [OUT]     OUT (default work/qa/gfx/nested): index.tsv and contact sheets of
+                                                 the distinct pictures that are not records of their own
+    python -X utf8 tools/gfx_nested.py --fit N.. per picture number: copies, their packed bytes, and whether our
+                                                 compressor's output fits the smallest of them
+"""
+import hashlib
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+import hexa_archive
+import ike
+import tim
+
+ROOT = Path(__file__).resolve().parents[1]
+CLASSES = {  # sheet name: (test on (width, height, TIM mode byte), thumbnail size, columns, rows)
+    "ui": (lambda w, h, m: m == 8 or w == 320, 256, 5, 5),       # battle interface, map tiles, credits
+    "portrait": (lambda w, h, m: m == 9 and (w, h) == (256, 256), 128, 10, 8),
+}
+
+
+def streams(data):
+    """(record index, offset in the record, packed length, unpacked bytes) of every stream inside a record."""
+    for i, record in enumerate(hexa_archive.records(data)):
+        raw = hexa_archive.raw(data, record)
+        at = raw.find(ike.MAGIC, 1)
+        while at >= 0:
+            try:
+                length = 13 + (raw[at + 5] << 16 | raw[at + 6] | raw[at + 7] << 8)
+                yield i, at, length, ike.decompress(raw[at:])
+            except (ValueError, IndexError):  # the magic by chance
+                pass
+            at = raw.find(ike.MAGIC, at + 1)
+
+
+def pictures(data):
+    """[(unpacked TIM, [(record, offset, packed length)])] in the order first met: the number is the position."""
+    own = {hashlib.sha1(hexa_archive.unpacked(data, r)).digest() for r in hexa_archive.records(data)}
+    found = {}
+    for i, at, length, blob in streams(data):
+        key = hashlib.sha1(blob).digest()
+        if blob[:4] == b"\x10\0\0\0" and key not in own:
+            found.setdefault(key, (blob, []))[1].append((i, at, length))
+    return list(found.values())
+
+
+def sheets(found, out):
+    out.mkdir(parents=True, exist_ok=True)
+    images = [tim.read_tim(blob) for blob, _ in found]
+    with (out / "index.tsv").open("w", encoding="utf-8", newline="\n") as index:
+        for n, ((blob, where), (image, _, vram)) in enumerate(zip(found, images)):
+            places = " ".join(f"{i}@{at:x}" for i, at, _ in where)
+            index.write(f"{n}\t{image.width}x{image.height}\t{blob[4]}\t{vram[0]},{vram[1]}\t{places}\n")
+    for name, (wanted, cell, cols, rows) in CLASSES.items():
+        picked = [(n, im) for n, ((blob, _), (im, _, _)) in enumerate(zip(found, images))
+                  if wanted(*im.size, blob[4])]
+        per = cols * rows
+        for page in range(0, len(picked), per):
+            sheet = Image.new("RGB", (cols * (cell + 4), rows * (cell + 4)), (90, 0, 90))
+            draw = ImageDraw.Draw(sheet)
+            for slot, (n, image) in enumerate(picked[page:page + per]):
+                x, y = slot % cols * (cell + 4), slot // cols * (cell + 4)
+                thumb = image.copy()
+                thumb.thumbnail((cell, cell))
+                sheet.paste(thumb, (x, y))
+                draw.rectangle((x, y, x + 34, y + 10), fill=(0, 0, 0))
+                draw.text((x + 2, y), str(n), fill=(255, 255, 0))
+            sheet.save(out / f"{name}{page // per:02d}.png")
+        print(f"{name}: {len(picked)} pictures")
+
+
+def main(args):
+    data = hexa_archive.BIN.read_bytes()
+    found = pictures(data)
+    if args[:1] == ["--fit"]:
+        records = hexa_archive.records(data)
+        for n in map(int, args[1:]):
+            blob, where = found[n]
+            i, at, length = where[0]
+            packed = ike.compress(blob, hexa_archive.raw(data, records[i])[at:at + length])
+            lengths = sorted({length for _, _, length in where})
+            print(f"{n}: {len(where)} copies, packed {lengths} bytes, ours {len(packed)}")
+        return
+    print(len(found), "distinct pictures inside records")
+    sheets(found, Path(args[0]) if args else ROOT / "work/qa/gfx/nested")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
