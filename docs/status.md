@@ -7,6 +7,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phases 0 to 5: setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract (`docs/re/extraction.md`), engine spike and marker build (`docs/re/marker.md`). Their checks are in `docs/status.json`.
   - Phase 6 (translate). All 18,346 entries: 17,947 in English, 399 marked data. Reviewed by codex once per batch and twice per chapter (D16); findings in `docs/review/findings.tsv`. `tools/copies.py` lists repeated lines that drifted apart: run it after every text fix.
   - Phase 7 (insert, fit, check): English discs with all text, the redrawn pictures (whole records and those inside records: battle interface, attack names, unit plates, ending credits) and subtitles painted over the voiced movies (`docs/re/insert.md`). The new picture wording had one codex review; its findings are fixed.
+- **Phase 7 review** (failed once): its four Important findings are fixed: the build no longer needs `work/unpacked`,
+  and `tools/gate.py` (in the pre-commit check and phase 7) verifies pointers, pictures, writes and leftover Japanese
+  (`docs/re/insert.md` §Checks). Minor finding 2 (slow archive rebuild) is fixed. Minor finding 1 is open: the width
+  lint ignores `{space}`, variable values and the options padding.
 - **After any text change** (`script/`, `movies.tsv` too) the phase 6 check fails until the change is recorded: `python -X utf8 tools/batches.py chapters`, `tools/review.py changes` (codex reads only the changed lines), `tools/findings.py draft`, settle any `open` row, `tools/findings.py record`.
 - **Next** (phase 8):
   - Seen on screen so far: opening scene, choices, a battle (commands, stat panels, attack names, damage marks, a unit plate), recap, options, load prompt, save prompt, both discs' boot, movies 101, 0 and 1001 with subtitles.

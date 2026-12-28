@@ -39,7 +39,7 @@ def columns(name):
 
 
 def main():
-    data = bytearray((ROOT / "work/unpacked" / f"{FILE}.bin").read_bytes())
+    data = bytearray(gfx.source(FILE))
     packed = np.frombuffer(bytes(data[PIXELS:PIXELS + 128 * 256]), np.uint8).reshape(256, 128)
     px = np.empty((256, 256), np.uint8)
     px[:, 0::2], px[:, 1::2] = packed & 15, packed >> 4
@@ -68,7 +68,7 @@ def main():
 
 def file_label():
     """Image 1253, a 48x24 tag "Fileから" beside a red cross: "From" over "File" in the same ink."""
-    data = bytearray((ROOT / "work/unpacked/1417_9999.bin").read_bytes())
+    data = bytearray(gfx.source("1417_9999"))
     for y in range(24):
         data[PIXELS + y * 128:PIXELS + y * 128 + 16] = b"\x11" * 16  # 32 pixels of the tag's own colour
     for text, top in (("From", 3), ("File", 13)):

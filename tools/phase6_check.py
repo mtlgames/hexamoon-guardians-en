@@ -27,6 +27,7 @@ from pathlib import Path
 
 import batches
 import findings
+import gfx
 import latin
 import movies as film
 from skill import SKILL
@@ -103,10 +104,10 @@ def pictures():
             files[spec["row"]] = spec["file"]
     bad += [f"picture {n}: neither redrawn nor kept with a reason" for n in sorted(surveyed() - set(files) - kept)]
     for row, name in files.items():
-        old, new = ROOT / f"work/unpacked/{name}.bin", ROOT / f"build/gfx/{name}.bin"
+        old, new = gfx.source(name), ROOT / f"build/gfx/{name}.bin"
         if not new.exists():
             bad.append(f"picture {row}: {new.name} was not drawn")
-        elif old.read_bytes() == new.read_bytes() or old.stat().st_size != new.stat().st_size:
+        elif old == new.read_bytes() or len(old) != new.stat().st_size:
             bad.append(f"picture {row}: {new.name} is unchanged or changed size")
     return bad, f"{len(files)} pictures redrawn, {len(kept)} kept with a reason"
 

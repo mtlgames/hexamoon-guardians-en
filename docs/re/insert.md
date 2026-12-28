@@ -32,9 +32,17 @@ into the pixels. `subtitles.py` draws each line of `script/movies.tsv` as a 2-bi
 - Seen on screen: movies 101, 0 and 1001, sync good to the eye. Not yet seen: a movie inside a battle.
 
 ## Checks
-`tools/phase7_check.py` rebuilds and then compares: both built discs differ from the originals in the program and
-`HEXAMOON.BIN` only; the program only in text slots, their pointers and the listed hooks; the archive only in text
-overlays, the font, redrawn pictures and the appended subtitles.
+`tools/gate.py` is the gate of both the pre-commit check (`tools/check.py`) and `tools/phase7_check.py`:
+- strict lint, the box export, no text in a `data` row;
+- every pointer of the finished program and overlays followed, its string expanded with the built dictionary and
+  compared with the English; a write log (`work/en/writes.tsv`) through `tools/romdiff.py`; the original instructions
+  of each hook pinned (`gate.HOOKS`: add a hook there with its asm), no branch into one, no reader of a vacated address;
+- each redrawn picture at every place (credits: each index entry followed), the patched font, all else original;
+- leftover Japanese outside the verified English, run by run in `tools/leftover_known.tsv`.
+It rebuilds `work/en` only when an input changed (`insert.inputs`): about 15 s, else about 90 s. `tools/jp_left.py`,
+`boxes.py` and `romdiff.py` are copies of the skill's scripts. `phase7_check.py` adds `build.py`, phase 6, the polish
+list, redraws inside their lettering, and both built discs unpacked against the originals.
+Pictures are read from the archive itself (`gfx.source`), so a build needs no `work/unpacked`.
 
 ## Pictures inside records (`tools/gfx_nested.py`, rows in `graphics.md`)
 Battle maps (sections 3 to 5) and record 3579 hold 8,185 more distinct pictures as ike streams inside them.

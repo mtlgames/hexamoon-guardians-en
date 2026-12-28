@@ -5,7 +5,7 @@
 
 A group file is {"styles": {NAME: [LAYER..]}, "images": [IMAGE..]}. Coordinates are pixels of the image. Optional:
 "fonts": {STYLE NAME: TEXT keys every text of that style starts from}, "clears": {NAME: [CLEAR..]} (then "clear": NAME).
-IMAGE  {"row": survey row, "file": name in work/unpacked, "jp": .., "en": .., "clear": [CLEAR..], "text": [TEXT..]}
+IMAGE  {"row": survey row, "file": archive record as index_id (see source()),"jp": .., "en": .., "clear": [CLEAR..], "text": [TEXT..]}
        An image that needs no drawing: {"row", "file", "jp", "keep": "why"}.
 CLEAR  {"rect": [x, y, w, h]} plus one of
          "flat": [r, g, b]                    paint it over
@@ -26,7 +26,9 @@ Untouched pixels keep their palette index. New colours go into palette entries n
 colour of 0000 (the console's transparent black), so the file keeps its size and format.
 """
 import functools
+import hashlib
 import json
+import os
 import struct
 import sys
 
@@ -36,6 +38,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 import extract
 import gfx_nested
+import hexa_archive
 import tim
 
 ROOT = extract.ROOT
@@ -54,11 +57,23 @@ def area(shape, item):
     return mask
 
 
+@functools.cache
+def archived():
+    """(the archive's bytes, its records), from the unpacked disc."""
+    data = hexa_archive.BIN.read_bytes()
+    return data, hexa_archive.records(data)
+
+
 def source(name):
-    """The original bytes of a picture: an archive record (0235_29000) or a picture inside records (n0030)."""
+    """The original bytes of a picture: an archive record (0235_29000: index, file id) or a picture inside records
+    (n0030)."""
     if name.startswith("n"):
         return gfx_nested.load(name).read_bytes()
-    return (ROOT / "work/unpacked" / f"{name}.bin").read_bytes()
+    index, file_id = map(int, name.split("_"))
+    data, records = archived()
+    if records[index][0] != file_id:
+        raise ValueError(f"{name}: record {index} of the archive has id {records[index][0]}")
+    return hexa_archive.unpacked(data, records[index])
 
 
 @functools.cache
@@ -235,18 +250,38 @@ def render(spec, group):
 
 
 @functools.cache
-def unpacked():
-    """{file bytes: [names]}: the archive holds some pictures two or three times."""
-    copies = {}
-    for path in sorted((ROOT / "work/unpacked").glob("*.bin")):
-        copies.setdefault(path.read_bytes(), []).append(path.stem)
-    return copies
+def by_content():
+    """{sha1 of a record's unpacked bytes: [names]} of the whole archive. Unpacking it takes half a minute, so the
+    result is kept in work/nested/records.json under the archive's own sha1."""
+    data, records = archived()
+    stamp, path = hashlib.sha1(data).hexdigest(), gfx_nested.CACHE / "records.json"
+    try:
+        kept = json.loads(path.read_text(encoding="utf-8"))
+        if kept["archive"] == stamp and sum(map(len, kept["names"].values())) == len(records):
+            return kept["names"]
+    except (OSError, ValueError, KeyError):
+        pass
+    names = {}
+    for index, record in enumerate(records):
+        sha = hashlib.sha1(hexa_archive.unpacked(data, record)).hexdigest()
+        names.setdefault(sha, []).append(f"{index:04d}_{record[0]}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    part = path.with_name(f"records.{os.getpid()}.tmp")
+    part.write_text(json.dumps({"archive": stamp, "names": names}), encoding="utf-8")
+    part.replace(path)
+    return names
+
+
+def copies(name):
+    """The names of every record that holds the same picture, `name` among them: the archive holds some two or three
+    times. A nested picture that no record holds is its own only name."""
+    return by_content().get(hashlib.sha1(source(name)).hexdigest(), [name])
 
 
 def save(name, data):
     """Write one redrawn file under its own name and that of every identical copy."""
     TIMS.mkdir(parents=True, exist_ok=True)
-    for copy in unpacked().get(source(name), [name]):
+    for copy in copies(name):
         (TIMS / f"{copy}.bin").write_bytes(data)
 
 

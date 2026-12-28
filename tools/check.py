@@ -1,7 +1,8 @@
-"""The one-command check (the pre-commit hook runs it): dump hashes, tests, then the script lint once tools/batches.py exists.
+"""The one-command check (the pre-commit hook runs it): dump hashes, tests and tools/gate.py (strict script lint, box
+export, the built banks and the leftover Japanese).
 
 The steps run side by side, one per test file: a test file must not write where another one reads or writes.
-Exit 1 if any step fails. A clone without the dumps skips the hash step; a wrong dump still fails.
+Exit 1 if any step fails. A clone without the dumps skips the hash and bank steps; a wrong dump still fails.
 """
 import subprocess
 import sys
@@ -24,8 +25,7 @@ def main():
         steps.insert(0, ["tools/check_rom.py"])
     else:
         print("no dumps in rom/: hash check skipped")
-    if (ROOT / "tools/batches.py").exists():
-        steps.append(["tools/batches.py", "check"])
+    steps.append(["tools/gate.py"])
     failed = []
     with ThreadPoolExecutor(6) as pool:
         for step, r in zip(steps, pool.map(run, steps)):

@@ -173,7 +173,8 @@ def rebuild(data, changed):
         size = record[2] if blob is None else len(blob)
         struct.pack_into("<III", out, 28 + i * 12, record[0], len(out) // archive.SECTOR, size)
         if blob is None:
-            out += data[record[1] * archive.SECTOR:][:-(-size // archive.SECTOR) * archive.SECTOR]
+            start = record[1] * archive.SECTOR
+            out += data[start:start + -(-size // archive.SECTOR) * archive.SECTOR]
         else:
             out += blob.ljust(-(-size // archive.SECTOR) * archive.SECTOR, b"\0")
     assert [r[0] for r in archive.records(out)] == [r[0] for r in index]
@@ -248,16 +249,29 @@ def draw():
         subprocess.run([sys.executable, "-X", "utf8", ROOT / "tools" / tool], cwd=ROOT, check=True)
 
 
-def movie_subtitles(program, sector):
-    """The program with the subtitle hooks, and work/en/module.bin, for a blob at `sector` of the archive."""
-    (OUT / "program.bin").write_bytes(program)
+def movie_subtitles(program, sector, folder=OUT):
+    """The program with the subtitle hooks, and folder/module.bin, for a blob at `sector` of the archive."""
+    (folder / "program.bin").write_bytes(program)
     subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "tools/subtitles.asm", "-erroronwarning",
-                    "-equ", "SUBSEC", str(sector)], cwd=OUT, check=True)
-    return (OUT / "program.bin").read_bytes()
+                    "-equ", "SUBSEC", str(sector)], cwd=folder, check=True)
+    return (folder / "program.bin").read_bytes()
+
+
+def inputs():
+    """A hash of everything work/en and build/gfx are made from, beside the dumps (rom.sha1)."""
+    paths = [ROOT / "rom.sha1", *(ROOT / "tools").glob("*.py"), *(ROOT / "tools").glob("*.asm")]
+    for folder in ("script", "gfx", "fonts"):
+        paths += [p for p in (ROOT / folder).rglob("*") if p.is_file()]
+    digest = hashlib.sha1()
+    for path in sorted(paths):
+        digest.update(path.relative_to(ROOT).as_posix().encode() + b"\0" + hashlib.sha1(path.read_bytes()).digest())
+    return digest.hexdigest()
 
 
 def prepare():
     OUT.mkdir(parents=True, exist_ok=True)
+    stamp, made_from = OUT / "inputs.sha1", inputs()
+    stamp.unlink(missing_ok=True)
     draw()
     exe = (archive.BIN.parent / "SLPS_026.41").read_bytes()
     arc = archive.BIN.read_bytes()
@@ -293,6 +307,7 @@ def prepare():
     for disc in (1, 2):
         (OUT / f"SLPS_026.4{disc}").write_bytes(patched)
     (OUT / "addresses.tsv").write_text("\n".join(addresses) + "\n", encoding="utf8", newline="\n")
+    stamp.write_text(made_from)
     used = sum(map(len, packed.values()))
     print(f"{len(packed)} strings, {used} bytes packed, {len(entries)} dictionary entries, {moved} relocated, "
           f"{len(changed)} records replaced")

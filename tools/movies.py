@@ -12,6 +12,7 @@ from pathlib import Path
 import sys
 
 import extract
+import gfx
 import speakers
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,7 +66,7 @@ def places():
     names = speakers.plates((extract.hexa_archive.BIN.parent / "SLPS_026.41").read_bytes())
     out = {}
     for path in sorted(extract.SCRIPT.glob("1*.json")):
-        data = (ROOT / f"work/unpacked/{path.stem}.bin").read_bytes()
+        data = gfx.source(path.stem)
         found = calls(data)
         if not found:
             continue
