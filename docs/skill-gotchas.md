@@ -33,3 +33,5 @@
 - platform-ps1.md: a one-byte font can overflow a text layer the Japanese never filled; find the layer's letter count and compare it with the longest screen.
 - emulator-qa.md: a viewer that draws many banks in one session carries colours set by one string into the next; draw banks that set colours last.
 - graphics.md (Survey): sideways and tilted lettering (a newspaper held on its side, a sound effect along the edge) was missed by one reader; have a second reader list the cells with Japanese from the same sheets.
+- emulator-qa.md: a tour's own idle key press can land on the frame a line is ready and dismiss it, which looks like a lost line. Rerun that spot by frame number with the keys stopped before it.
+- vqa.py: with --jp the pairs are made one at a time (about 7 s a sheet on a busy machine) before the first review starts; split a big chunk over a few processes.

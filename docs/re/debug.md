@@ -63,6 +63,9 @@ What they rely on:
 | 2, 3, 1, 30000-30102 | programmers' test programs (`tools/menus.py` shows them) |
 
 ## Limits
+- `tour.lua` presses circle after 150 frames (60 in `_won` runs) without a window. When that lands on the frame a line is
+  ready, the line is dismissed and its shot is empty (5010 n0209, 4010 n0017, 4040's "...Lune?"): stop the keys there and
+  look again before calling it a lost line.
 - Warps start with the story's variables unset. `tour.lua` follows one path through the choices; the other lines are seen
   in the viewer.
 - The save menu is the `save` scene (end of episode 1, through `0x800206E4`); `load` is the title's CONTINUE with

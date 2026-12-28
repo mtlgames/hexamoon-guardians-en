@@ -15,5 +15,5 @@ test-menu field holds (`batches.py fix` refuses those). From the harness's revie
 
 From the visual QA of phase 8:
 
-- [x] 30001-menu - waived: the programmers' test menu of scene 30001 loses its first seven rows (416 letters; the
-  text layer holds 256). No player reaches it, and the longest real screen has about 210.
+- [x] 30001-menu - waived: the programmers' test menus of scenes 30001, 30100 and 30101 lose their first rows (416
+  letters on 30001; the text layer holds 256). No player reaches it, and the longest real screen has about 210.

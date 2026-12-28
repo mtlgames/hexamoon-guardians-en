@@ -44,7 +44,8 @@ CASES |= {str(a): (a, b, 40000, {}) for a, b in zip(STORY, STORY[1:]) if a < 100
 BATTLES = {20100: (2000, 8), 20200: (3000, 4), 20300: (4000, 8), 20400: (5000, 8), 20500: (6000, 8), 20600: (7000, 2),
            20700: (8000, 8), 20900: (21000, 8), 21000: (21100, 1), 21100: (21200, 8), 21200: (21300, 8),
            21300: (21400, 1), 21400: (21500, 8), 21500: (9010, 8), 21700: (10010, 8)}
-CASES |= {f"{b}_won": (b, stop, 30000, {"FORCE": 1, "LASTEVENT": last, "IDLE": 60}) for b, (stop, last) in BATTLES.items()}
+CASES |= {f"{b}_won": (b, stop, 30000, {"FORCE": 1, "LASTEVENT": last, "IDLE": 60}) for b, (stop, last) in BATTLES.items()
+          if b not in (21400, 21700)}  # test maps without a word: won at once, nothing to show
 CASES |= {f"{b}_play": (b, stop, 16000, {"GOD": 1, "SEED": n + 1, "IDLESHOT": 6})
           for n, (b, (stop, _)) in enumerate(BATTLES.items())}
 JOBS = 8
