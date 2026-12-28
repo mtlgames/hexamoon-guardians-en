@@ -12,4 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `archive.md` | `HEXAMOON.BIN` index and the "ike" compression | verified |
+| `text.md` | text locations, overlays and pointers, control codes, font, drawing | mostly verified; several control codes undecoded |
+| `graphics.md` | every text drawn as an image or in a movie | surveyed; movie speech not yet listed |
+
+`tools/recon_check.py` checks the main claims against the disc.

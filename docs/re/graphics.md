@@ -1,0 +1,58 @@
+# Text drawn as graphics (survey)
+
+Survey of 2026-12-28: all 1,307 distinct TIMs in the unpacked archive (`tools/gfx_survey.py`; the numbers below
+are rows of its `index.tsv`, which names the files holding each image) and both discs' movies
+(`tools/movie_sheets.py`). Status column: phases 6-8 fill it. D5: translate all of it.
+
+## Images
+
+| # | Japanese | What | English (draft) |
+|---|---|---|---|
+| 84, 408 | ヘキサムーン・ガーディアンズ | title screens, small kana over the English logo | the logo already reads Hexamoon Guardians: keep or drop the kana |
+| 88 | 大地 ミューズ ディアナ アルテミス ルーン セレン カグヤ 睦 台場 葦浦 岩馬 八木 シン ウラニア イシュタル ジ… | dialogue name-plate atlas (also NEW GAME, OPTION) | names, per glossary |
+| 90 | 今、俺の身体は純色の鋼となって―――。 / 今、俺のこころは痛み畏れぬ血潮となって / 今、俺はお前と共にあるのだ――― / ドルガイヤー | full-screen narration card | narration |
+| 3, 137 | 学校法人 月乃葉學園 | school gate nameplate (two lights) | Tsukinoha Academy |
+| 209-212, 214, 231, 247, 260, 267 | ３月１０日（月）… ４月１６日（水）, 試験当日 | date cards | March 10 (Mon)…, Exam Day |
+| 1265-1274 | 第01話-第10話 titles (アコレイド, 敵はプリンセス, 鉄鋼蒼鬼の挑戦, 決死の鉄鋼魔戦陣, 暴け！鉄鋼傀儡の正体, 海の敵を叩け！, 集結！6体のガーディアン, さらば月乃葉学園！, 裏切りの相剋, 鉄鋼魔龍) | episode title cards | Episode 1-10 titles |
+| 945, 946, 1009-1011, 1194, 1196, 1205 | 食堂、夕方 · ザグレウスＢ · 学校廊下、夜 · 家庭科教室(、夜) · カグヤの部屋 · セレンの部屋 · 八木旅館 廊下、夕方 | location and name captions | location names |
+| 771, 776, 778, 779, 782 | 葦浦の部屋夜 · 寮玄関朝 · ペット ショップ · 寮玄関夕方 · 学校屋上夕方 | white-on-black place cards (likely placeholders; check whether shown) | place names |
+| 1212, 1214, 1215 | ６月/７月/８月 まんげつ | moon-phase calendars with handwritten notes | June…, full moon |
+| 323 | ５月 まんげつ | May calendar, handwritten note | May, full moon |
+| 1253 | Fileから | UI label sprite | From File |
+| 190 | 6号線門井入り口より中継 (reading uncertain) | TV news caption | Live from Route 6… |
+| 268, 273 | 大歓迎会 ミューズ＆ディアナ様 | party banner | Grand Welcome Party for Muse & Diana |
+| 324, 326 | きっさてん / げき / ふりまっけ / おばけやしき / わなげ / しゃてき / たこやきや · ついに… | chalkboard list of festival stalls | stall names |
+| 381 | 月月火火木金金 / でも・・・ / ＯＸが・・・ | text over the moon | card text |
+| 764, 766 | 只今!鋭意製作中!!! · ヘキサムーン ガーディアンズ 今冬発売予定!!! | promo cards (Tokyo Game Show '99; check whether shown) | promo text |
+| 780, 805 | 男子浴場 · 女子浴場 | door plates | Boys' / Girls' Bath |
+| 587, 590-592, 639, 1205 | 八木旅館 | inn signs and noren | Yagi Inn |
+| 618, 622, 616 | 男 / 女 | bath curtains | Men / Women |
+| 332, 334, 335, 661 | 月の葉サンモール商(店街) | shopping arcade arch | Tsukinoha Sun Mall |
+| 251 | 通行(止) | paper sign on a door | No Entry |
+| 348 | 祭 | festival booth sign | Festival |
+| 545 | 更(衣室) | changing booth sign | Changing Room |
+| 960, 1044 | ホータイ · ガンマへ あばよ | bandage roll label, note tied to a bat | Bandage · So long, Gamma |
+| 577, 803, 615, 623 | 男 · 月光… | calligraphy scrolls | background art |
+| 641, 646, 651, 659 | ド (uncertain) | red mark in a gag cel | sound effect |
+
+Background lettering too small to read (classroom notice boards 154, 234, 252, 253, 432, 433, 770; ice-cream
+shop menu 466; bus plate 588; banners 1038; booklet 1113): no legible Japanese to translate.
+
+English already (leave): NOW LOADING (100, 272), GAME OVER (1192), logos, sound-effect "Z" and "Fua", shop and
+arcade signs, DIARY, W・C.
+
+## Movies
+
+All 61 distinct movies viewed (one frame every 2 s); both discs' copies of the shared ones are the same file.
+
+| Movie | Time | Japanese | What |
+|---|---|---|---|
+| disc 2 `BTL2/MOV00021` | 32-35 s | 絶 闘 魔 戦 龍 神 斬 (one brush kanji per frame group, frames 484-525 at 15 fps) | attack name; match the in-game spelling |
+| disc 1 `ADV/MOV99999` | 38-46 s | ヘキサムーン・ガーディアンズ over the English logo | title card, as image 84 |
+
+Other lettering is English or decorative (computer screens, company logos).
+
+Speech in the movies has not been surveyed (no speech-to-text installed). Phase 6 has to list which movies have
+spoken lines and subtitle them (skill default for voiced FMVs).
+
+The executable holds no TIM images.
