@@ -35,3 +35,4 @@
 - graphics.md (Survey): sideways and tilted lettering (a newspaper held on its side, a sound effect along the edge) was missed by one reader; have a second reader list the cells with Japanese from the same sheets.
 - emulator-qa.md: a tour's own idle key press can land on the frame a line is ready and dismiss it, which looks like a lost line. Rerun that spot by frame number with the keys stopped before it.
 - vqa.py: with --jp the pairs are made one at a time (about 7 s a sheet on a busy machine) before the first review starts; split a big chunk over a few processes.
+- pipeline.md (Release): `qa_gate.py scope` reports stale scenes on stdout and returns 0 even when it lists scenes. Check both its status and stdout. The count is on stderr.
