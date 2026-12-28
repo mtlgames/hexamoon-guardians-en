@@ -96,7 +96,7 @@
    "2910+2914"
   ],
   "jp": "今日は授業始めだからな。",
-  "en": "It's only the start of lessons, after all.",
+  "en": "First lesson of the term, people.",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -109,7 +109,7 @@
    "2928+292C"
   ],
   "jp": "ま、ここらへんで終わりにしておこうか。",
-  "en": "Let's call it a day around here.",
+  "en": "I'll let you off a little early.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -880,7 +880,7 @@
    "3A84+3A88"
   ],
   "jp": "気分がスカッとする薬とかないっスかね？",
-  "en": "medicine that'd make me feel all refreshed?",
+  "en": "medicine for a little pick-me-up?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -906,7 +906,7 @@
    "3AC4+3AC8"
   ],
   "jp": "何なら……先生とスカッとする？",
-  "en": "If you like... shall I refresh you instead?",
+  "en": "How about... a little pick-me-up with me,",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -1258,7 +1258,7 @@
    "44CC+44D0"
   ],
   "jp": "……メンマは抜きだ！",
-  "en": "...Hold the bamboo shoots!",
+  "en": "...There shall be no bamboo shoots!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -1609,7 +1609,7 @@
    "4C98+4C9C"
   ],
   "jp": "傷つけてしまった……",
-  "en": "and we have hurt him for our own sake...",
+  "en": "and he was hurt because of us...",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -2740,7 +2740,7 @@
    "5BA4+5BA8"
   ],
   "jp": "生徒会室も安住の地じゃなくなってきたな。",
-  "en": "Even the council room's not{br}the safe haven it used to be.",
+  "en": "Even the student council room's{br}not the safe haven it used to be.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -3066,7 +3066,7 @@
    "5F9C+5FA0"
   ],
   "jp": "さっすが睦！よくそんな悪知恵が働くもんだぜ～！",
-  "en": "Way to go, Mutsumi! That's one devious mind{br}you've got there!",
+  "en": "Way to go, Mutsumi!{br}You're an evil genius!",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -3079,7 +3079,7 @@
    "5FC4+5FC8"
   ],
   "jp": "悪だけ余計～っ！",
-  "en": "You can drop the 'devious'!",
+  "en": "You can drop the 'evil'!",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -3794,7 +3794,7 @@
    "70B4+70B8"
   ],
   "jp": "……イメージトレーニングしてたわけね。",
-  "en": "...So you were doing image training.",
+  "en": "...So you were practicing in your head.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -4122,7 +4122,7 @@
    "78BC+78C0"
   ],
   "jp": "……おはよう、寝太郎君。",
-  "en": "...Good morning, Sleeping Beauty.",
+  "en": "...Good morning, Sleepyhead-kun.",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -4213,7 +4213,7 @@
    "79A4+79A8"
   ],
   "jp": "今日の私の苦労なんて問題にならないほど、",
-  "en": "You must have been so terribly tired that",
+  "en": "Why, you must be utterly exhausted.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -4226,7 +4226,7 @@
    "79BC+79C0"
   ],
   "jp": "さぞやお疲れだったんでしょうねぇ……ん～？",
-  "en": "all my troubles today are nothing to it... Hmmm?",
+  "en": "My day was a picnic by comparison... Hmm?",
   "max": 42,
   "fixed": false,
   "box": "dialogue",

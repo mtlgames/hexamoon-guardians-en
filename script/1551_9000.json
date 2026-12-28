@@ -759,7 +759,7 @@
    "3090+3094"
   ],
   "jp": "来た来た、クロスロード鉄鋼兵団指揮官、",
-  "en": "Here they come. The unit Lady Ishtar leads herself,",
+  "en": "Lady Ishtar commands the Crossroads Steel Corps.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -772,7 +772,7 @@
    "30A8+30AC"
   ],
   "jp": "イシュタル殿の直属部隊が……",
-  "en": "commander of the Crossroads Steel Corps...",
+  "en": "And here comes her very own unit...",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -1983,7 +1983,7 @@
    "5158+515C"
   ],
   "jp": "行けるのか！？",
-  "en": "Can you go!?",
+  "en": "You can still move!?",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
@@ -2204,7 +2204,7 @@
    "5408+540C"
   ],
   "jp": "貴様を信じ、貴様のために命を投げ出した女だ！",
-  "en": "She believed in you!{br}She threw her life away for you!",
+  "en": "She believed in you!{br}She was ready to die for you!",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -2425,7 +2425,7 @@
    "5C68+5C6C"
   ],
   "jp": "あのスピードのままなら仕留められたものを……",
-  "en": "At that speed, you could have finished me...",
+  "en": "Had you kept up that speed, I would be dead...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",

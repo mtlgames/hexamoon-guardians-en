@@ -1015,7 +1015,7 @@
    "11AF0+11AF8"
   ],
   "jp": "メモリーカード差込口１にメモリーカードを差し、",
-  "en": "Insert a memory card into memory card slot 1,",
+  "en": "Insert a memory card into memory card slot 1.",
   "max": 46,
   "fixed": false,
   "box": "card",
@@ -1054,7 +1054,7 @@
    "11D04+11D0C"
   ],
   "jp": "何かボタンを押して下さい。",
-  "en": "then press any button.",
+  "en": "Press any button.",
   "max": 26,
   "fixed": false,
   "box": "card",
@@ -1115,7 +1115,7 @@
    "11B84+11B8C"
   ],
   "jp": "メモリーカード差込口１に別のメモリーカードを差し、",
-  "en": "Insert another memory card into memory card slot 1,",
+  "en": "Insert another memory card into memory card slot 1.",
   "max": 50,
   "fixed": false,
   "box": "card",
@@ -1267,7 +1267,7 @@
    "11CF8+11D00"
   ],
   "jp": "メモリーカード差込口１に空きブロックが１ブロック以上あるメモリーカードを差し、",
-  "en": "Insert a card with 1 or more free blocks into slot 1,",
+  "en": "Insert a card with a free block into slot 1.",
   "max": 78,
   "fixed": false,
   "box": "card",
@@ -2227,7 +2227,7 @@
    "2A204+2A20C"
   ],
   "jp": "{N02}{T1}……ミ……ュ………ズ……",
-  "en": "{N02}{T1}...M... Mu... se...",
+  "en": "{N02}{T1}...M... M-Muse...",
   "max": 29,
   "fixed": false,
   "box": "battle",
@@ -2451,7 +2451,7 @@
    "2A8D4+2A8D8"
   ],
   "jp": "{N45}{T1}ヨクキタ……ヨクゾキタ……{br}知リ……絶望ヘト向カウガヨイ………",
-  "en": "{N45}{T1}You have come... At last, you have come...{br}Now know... and go forth unto despair...",
+  "en": "{N45}{T1}You have come... At last, you have come...{br}Learn the truth... and descend into despair...",
   "max": 66,
   "fixed": false,
   "box": "battle",
@@ -2477,7 +2477,7 @@
    "2A964+2A968"
   ],
   "jp": "{N01}{T2}お願いです！退いてください！！",
-  "en": "{N01}{T2}I beg you! Please, stand aside!!",
+  "en": "{N01}{T2}I beg you! Please, yield!!",
   "max": 35,
   "fixed": false,
   "box": "battle",
@@ -2490,7 +2490,7 @@
    "2A96C+2A974"
   ],
   "jp": "{N48}退くほどの技量ならば、戦場へ赴きはせぬわ！",
-  "en": "{N48}Were I that unskilled, I would not take the field!",
+  "en": "{N48}Were I so quick to yield, why take the field!?",
   "max": 45,
   "fixed": false,
   "box": "battle",
@@ -2942,7 +2942,7 @@
    "36704+3670C"
   ],
   "jp": "{T2}みんな早く……！",
-  "en": "{T2}Everyone, hurry...!",
+  "en": "{T2}Everyone, please hurry...!",
   "max": 18,
   "fixed": false,
   "box": "battle",
@@ -2956,7 +2956,7 @@
    "36710+36718"
   ],
   "jp": "ドルガイヤーだけでは長く持ちません！！",
-  "en": "Dolgaiyar alone cannot hold out for long!!",
+  "en": "Dolgaiyar cannot hold out much longer alone!!",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -2995,7 +2995,7 @@
    "34D50+34D58"
   ],
   "jp": "{T2}今すぐ私がそっちに……",
-  "en": "{T2}I am coming to you right now...",
+  "en": "{T2}Lune, I am coming to you right now...",
   "max": 24,
   "fixed": false,
   "box": "battle",

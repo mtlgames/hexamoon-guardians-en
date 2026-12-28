@@ -2,15 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation, not started. Last build was the phase 5 marker pair (2026-12-28 20:40:58 Sydney). Both passed cold-boot smoke in `work/qa/marker/smoke1` and `smoke2`. BIN SHA-1 disc 1 `b475d8a46389ec2d2e14e5b46e8f5df425de2c75`, disc 2 `9a4b6b32c2dabdb47ceb6ea6ae0852a56af3e435`.
-- **Done:** Phase 0 (setup). Phase 1 (recon, `tools/recon_check.py`): see `docs/re/` (archive and compression, text and overlays, control codes, font, graphics survey). No earlier fan patch or official English names found beyond the title logo. Phase 2 (debug tool, `tools/debug_check.py`): every scene, menu and battle overlay with dialogue by warp, plus a string viewer (`docs/re/debug.md`).
-  - Phase 3 (identity build): `python -X utf8 tools/identity_check.py` freshly unpacked and repacked both discs in temporary folders. Both BINs matched byte for byte and both cue sheets matched after accounting for filenames and spacing. Keep the unedited unpack/pack path available as translation stages are added.
-  - Phase 4 (extract): `python -X utf8 tools/extract_check.py` passed on fresh reads of both originals. 18,346 entries in 92 JSON files, 399 marked data including the obsolete script 2004. See `docs/re/extraction.md` for fields, coverage and limitations. Control lengths in `docs/re/text.md`.
-  - Phase 5 (engine spike): `python -X utf8 tools/marker_check.py` passed. Both raw payloads verified. 17,947 markers, 449 relocations, 13 groups, printable ASCII including double spaces. `docs/re/marker.md` covers the VWF and limits. Shots in `work/qa/shots/markers`. The BIOS title is previewed in-game, hidden test screens sampled. No full branch or graphics coverage yet.
-- **Next:** phase 6. Prepare translation batches, glossary and reviewer passes using the skill. Survey speech, handle subtitles and redraw the graphics in `docs/re/graphics.md`. Use `marker.group(row)`, `docs/boxes.tsv` and `latin.width` for the real groups and pixel limits. Keep the JSON ids and command tokens. The marker build uses a pangram dictionary for stress, so check actual English storage independently.
-  - Helpers: `tools/hexa_archive.py OUTDIR` (unpacks to `work/unpacked`), `tools/tim.py`, `tools/gfx_survey.py`, `tools/movie_sheets.py`.
-  - Preserve the identity path. Avoid the referenced zero run at EXE 5C280. The marker build never grows overlays. Check fixed records, ten occupied save slots, option highlights and numeric/text variables in the translated build. Use matching viewer banks and relocated addresses.
+- **Phase:** 7. Insert, fit, check: not started. No English game build exists yet; the last build is the phase 5 marker pair (BIN SHA-1 disc 1 `b475d8a46389ec2d2e14e5b46e8f5df425de2c75`, disc 2 `9a4b6b32c2dabdb47ceb6ea6ae0852a56af3e435`).
+- **Done:**
+  - Phases 0 to 5: setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract (`docs/re/extraction.md`), engine spike and marker build (`docs/re/marker.md`). Their checks are in `docs/status.json`.
+  - Phase 6 (translate), check `python -X utf8 tools/phase6_check.py`. All 18,346 entries: 17,947 in English, 399 marked data. Reviewed by codex per batch (83) and per chapter in story order (33). 72 pictures redrawn, 6 kept (`docs/decisions.md` D11). 59 movie subtitle lines in 21 movies (`script/movies.tsv`).
+- **Next:** phase 7, the English build.
+  - Text: insert `script/*.json` the way the marker build does (`tools/marker.py`), with the real English. Check its storage on its own: the marker's dictionary was a pangram. `latin.encode` does not handle ♪ ○ × △ □ yet; the original glyphs survive the font change.
+  - Pictures: `python -X utf8 tools/gfx.py GROUP` for each `gfx/*.json` and `tools/gfx_plates.py` write `build/gfx/*.bin`, each the size of the original file, identical copies included. Import them into the archive. `ike.compress` round trips but has never run in the game: check sector budgets and boot them.
+  - Movies: put `script/movies.tsv` on screen, by re-encoding those 21 movies at their original size or by drawing over them at run time. Not decided; try the re-encode's quality first. Rows marked "likely" (9) deserve another listen.
+  - Keep the identity path. Avoid the referenced zero run at EXE 5C280. Check fixed records, ten occupied save slots, option highlights and number/text variables. Use matching viewer banks and relocated addresses.
+- **Look at on screen (phase 8):** lines whose context the script alone does not settle.
+  - 1528_5020_000E8, 1558_8020_039A4, 1558_8020_00D00, 1554_8010_004EC, 1554_8010_015EC, 1554_8010_038B0: who speaks, or to whom.
+  - 1526_5015_000FC: `{space}` in mid-sentence. 1555_30102: arrow symbols in the menu.
+  - 1484_20000_00150, 00174, 0021C: menu columns line up. 1492_30101 and 1480_30001 are test menus with 2 to 12 byte fields, so their words are clipped (D14).
+  - Rows the original code puts in the wrong person's window (`docs/re/speakers.tsv`): 1497_2030_035CC is Daichi's line under Iwama's plate, 1506_3010_000D8 and 00104 are Mutsumi's under Daichi's, 1513_3071_00758 is Diana's under Muse's, exe_04270 and 04284 are Muse's under Lune's. The English follows the true speaker. If the wrong plate shows on screen, patch the name call or reword the row to suit the plate.
+  - Rows shared by several branches must read right in each: 1505_3000_00AA4, 1506_3010_000C4.
 - **Debug tool limits:** the ending past 9010's final battle and the credits are movies, not reached by warp.
-- **Later, known gaps:** `ike.compress` round trips but has not been tested in the game with edited TIMs. Check sector budgets and boot the redrawn graphics. Name plates remain Japanese graphics in the marker build.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing blocking. Good to know: the spellings De-Rinja, Ka-Vine, Va-Luga and Leodegrance Greisen are guesses from the kana (no official English found); a change is one glossary row and a search.

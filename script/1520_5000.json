@@ -979,7 +979,7 @@
    "44EC+44F0"
   ],
   "jp": "そ、そんな、睦さん……わ、私は……別にその……",
-  "en": "O-Oh, no, Mutsumi-san... I... It is not as if I...{br}um...",
+  "en": "O-Oh, no, Mutsumi-san...{br}I-I... It is not as if I... um...",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -992,7 +992,7 @@
    "4520+4524"
   ],
   "jp": "……応援してあげるからさ、頑張ろ。",
-  "en": "...I'll be rooting for you. So hang in there.",
+  "en": "...I'll be rooting for you. Go for it, okay?",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -3915,7 +3915,7 @@
    "9518+951C"
   ],
   "jp": "敵に遅れをとることにもなりかねません。",
-  "en": "the enemy may well get the jump on us.",
+  "en": "the enemy may well seize the initiative.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -4696,7 +4696,7 @@
    "A6F0+A6F4"
   ],
   "jp": "男大地が放っておけるかってんだ！",
-  "en": "You think a man like Daichi can ignore that!?",
+  "en": "Turn my back on 'em!? What kinda man'd I be!?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -5164,7 +5164,7 @@
    "B4B8+B4BC"
   ],
   "jp": "町に行ってますから……",
-  "en": "to buy supplies for the 'school fes-ti-val'...",
+  "en": "to buy supplies for the 'skool-fest'...",
   "max": 22,
   "fixed": false,
   "box": "dialogue",

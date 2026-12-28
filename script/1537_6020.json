@@ -915,7 +915,7 @@
    "25EC+25F0"
   ],
   "jp": "思い出してください大地！",
-  "en": "Please remember, Daichi!",
+  "en": "Remember, Daichi! Don't set your own limits.",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -928,7 +928,7 @@
    "2604+2608"
   ],
   "jp": "自分で限界を作っちゃダメなんです！",
-  "en": "Don't set your own limits!",
+  "en": "A wish comes true someday,",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -941,7 +941,7 @@
    "261C+2620"
   ],
   "jp": "望みは捨てなければ叶うんです！",
-  "en": "A wish comes true if you don't give up on it!",
+  "en": "as long as you don't give up on it.",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -1058,7 +1058,7 @@
    "28BC+28C0"
   ],
   "jp": "じゃ、これからはいつもその気でいるようにね。",
-  "en": "Then keep your mind to it from now on, okay?",
+  "en": "Then put your mind to it every time, okay?",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -1253,7 +1253,7 @@
    "2B7C+2B80"
   ],
   "jp": "ルーン、学年行事はどうしようもないのよ。",
-  "en": "Lune, there's nothing we can do about year events.",
+  "en": "Lune, this trip's just for our year.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -1331,7 +1331,7 @@
    "2C60+2C64"
   ],
   "jp": "しょうのない子ね～。",
-  "en": "What a hopeless child.",
+  "en": "Oh my... What are we to do with her?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -1409,7 +1409,7 @@
    "2D9C+2DA0"
   ],
   "jp": "……う…ぅ！",
-  "en": "...Grr... rr!",
+  "en": "...U... hic...!",
   "max": 12,
   "fixed": false,
   "box": "dialogue",

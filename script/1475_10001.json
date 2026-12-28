@@ -18,7 +18,7 @@
    "1350+1354"
   ],
   "jp": "本艦は、これより最終スキームに入ります！",
-  "en": "This ship is now entering its final scheme!",
+  "en": "We are now entering the final phase!",
   "max": 40,
   "fixed": false,
   "box": "battle",
@@ -58,7 +58,7 @@
    "17AC+17B0"
   ],
   "jp": "いいな、睦！",
-  "en": "Ready, Mutsumi!",
+  "en": "Ready, Mutsumi!?",
   "max": 12,
   "fixed": false,
   "box": "battle",
@@ -331,7 +331,7 @@
    "1EE0+1EE4"
   ],
   "jp": "いつもどおり堂々としてなって！",
-  "en": "Just be your usual bold self!",
+  "en": "Just act like ya own the place, like always!",
   "max": 30,
   "fixed": false,
   "box": "battle",
@@ -344,7 +344,7 @@
    "1F14+1F18"
   ],
   "jp": "私、堂々となんてしてない～っ！",
-  "en": "I am nooot bold!",
+  "en": "I do NOT act like I own the place!",
   "max": 30,
   "fixed": false,
   "box": "battle",
@@ -409,7 +409,7 @@
    "201C+2020"
   ],
   "jp": "どうだか。",
-  "en": "I wonder.",
+  "en": "Could've fooled me.",
   "max": 10,
   "fixed": false,
   "box": "battle",
@@ -461,7 +461,7 @@
    "20EC+20F0"
   ],
   "jp": "……その、兄貴の……ことだけどよ。",
-  "en": "...It's, uh... about... that brother.",
+  "en": "...Listen, uh... about that brother",
   "max": 34,
   "fixed": false,
   "box": "battle",
@@ -474,7 +474,7 @@
    "2104+2108"
   ],
   "jp": "おめぇの……",
-  "en": "Of yours...",
+  "en": "of yours...",
   "max": 12,
   "fixed": false,
   "box": "battle",
@@ -557,7 +557,7 @@
    "21F8+21FC"
   ],
   "jp": "いいんだな。",
-  "en": "You're sure.",
+  "en": "You're sure?",
   "max": 12,
   "fixed": false,
   "box": "battle",
@@ -609,7 +609,7 @@
    "22D4+22D8"
   ],
   "jp": "……強ぇな、おめぇは。まったくよ！",
-  "en": "...You're strong, y'know that? Sheesh!",
+  "en": "...Man, you're strong. You know that?",
   "max": 34,
   "fixed": false,
   "box": "battle",
@@ -765,7 +765,7 @@
    "26BC+26C0"
   ],
   "jp": "けっ！よく言うぜ。",
-  "en": "Hah! You're one to talk.",
+  "en": "Hah! You've got some nerve askin' me that.",
   "max": 18,
   "fixed": false,
   "box": "battle",
@@ -830,7 +830,7 @@
    "2794+2798"
   ],
   "jp": "もとより、そんな男にドラグーンたる資格はない。",
-  "en": "Such a man would never have been fit to be{br}the Dragoon in the first place.",
+  "en": "Such a man would never have been worthy{br}of becoming the Dragoon.",
   "max": 46,
   "fixed": false,
   "box": "battle",
@@ -843,7 +843,7 @@
    "27C8+27CC"
   ],
   "jp": "資格……伝説……運命……必然……",
-  "en": "Fitness... Legend... Destiny... Necessity...",
+  "en": "Worthy... Legend... Destiny... Inevitability...",
   "max": 32,
   "fixed": false,
   "box": "battle",
@@ -908,7 +908,7 @@
    "2878+287C"
   ],
   "jp": "我々はその記録をひもといたに過ぎない。",
-  "en": "We merely opened the record of them.",
+  "en": "We merely read the history you wrote.",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -1196,7 +1196,7 @@
    "2F44+2F48"
   ],
   "jp": "奴は？……ヴァ・ハーラはどこだ！？",
-  "en": "Where is he? ...Where's Va-Hara!?",
+  "en": "Where is it? ...Where's Va-Hara!?",
   "max": 34,
   "fixed": false,
   "box": "battle",
@@ -1209,7 +1209,7 @@
    "2F5C+2F60"
   ],
   "jp": "いねぇのか！？",
-  "en": "Isn't he here!?",
+  "en": "It's not here!?",
   "max": 14,
   "fixed": false,
   "box": "battle",
@@ -1691,7 +1691,7 @@
    "3B0C+3B10"
   ],
   "jp": "ダメです！命の保障はできないのよ！",
-  "en": "No! I can't guarantee your lives!",
+  "en": "No! I can't promise you'll come out alive!",
   "max": 34,
   "fixed": false,
   "box": "battle",
@@ -1821,7 +1821,7 @@
    "3DBC+3DC0"
   ],
   "jp": "手の空いてる子がいたら回してもらえないかしら？",
-  "en": "Could you send me anyone with free hands, dear?",
+  "en": "Could you spare a few hands, dear?",
   "max": 46,
   "fixed": false,
   "box": "battle",
@@ -2185,7 +2185,7 @@
    "47B0+47B4"
   ],
   "jp": "あぁ！着陸しちまや、こっちのもんだ。",
-  "en": "Yeah! Once we've landed, it's our game.",
+  "en": "Yeah! Once we land, we've got it in the bag!",
   "max": 36,
   "fixed": false,
   "box": "battle",

@@ -461,7 +461,7 @@
    "42F0+42F4"
   ],
   "jp": "葉月は厳しいの～。",
-  "en": "Hazuki's a strict one, I tell yaaa.",
+  "en": "Hazuki's a strict one, all right...",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
@@ -1834,7 +1834,7 @@
    "6B70+6B74"
   ],
   "jp": "ミューズ～どうしたんだ、心配したんだぜ？",
-  "en": "Muse! What's goin' ooon? We were worried, y'know?",
+  "en": "Muse! What's wrong?{br}We were worried, y'know?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -2588,7 +2588,7 @@
    "7D58+7D5C"
   ],
   "jp": "な～んだ、本当に何でもなかったのか。",
-  "en": "Aw, maaan. So it really was nothin'.",
+  "en": "Whew! So it really was nothin' after all.",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -3706,7 +3706,7 @@
    "9A28+9A2C"
   ],
   "jp": "慰安旅行の予定日は８月の１２日から３日間……",
-  "en": "The getaway is set for three days from August 12...",
+  "en": "Our three-day getaway starts on August 12...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -3979,7 +3979,7 @@
    "9FC8+9FCC"
   ],
   "jp": "敵も今までのように攻撃は仕掛けてはこれまい。",
-  "en": "The enemy can no longer attack as it has until now.",
+  "en": "I doubt the enemy can strike as it has thus far.",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -4122,7 +4122,7 @@
    "A4B4+A4B8"
   ],
   "jp": "『ウミ』の時のようでなければいいけど……",
-  "en": "I do hope it will not be like the 'sea'...",
+  "en": "I do hope we fare better than at the 'sea'...",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -5474,7 +5474,7 @@
    "C988+C98C"
   ],
   "jp": "この上ロストガーディアンなどを手に入れて",
-  "en": "What more does he mean to do by getting hold of",
+  "en": "What more could he possibly hope to achieve",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -5487,7 +5487,7 @@
    "C9A0+C9A4"
   ],
   "jp": "一体何をするつもりなのだ？",
-  "en": "things like the Lost Guardians?",
+  "en": "by seizing the Lost Guardians?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",

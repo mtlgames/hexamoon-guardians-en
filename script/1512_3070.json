@@ -45,7 +45,7 @@
    "2110+2114"
   ],
   "jp": "出席されてませんが、ま、第２回目の宴席を",
-  "en": "is not in attendance today, but, well,",
+  "en": "is unable to attend today, but we shall",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -58,7 +58,7 @@
    "2128+212C"
   ],
   "jp": "設ける……ということで……",
-  "en": "for this, our second banquet... we hereby...",
+  "en": "arrange a second banquet... in due course...",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -580,7 +580,7 @@
    "46B0+46B4"
   ],
   "jp": "会長からの連絡かと思ってドッキリしちゃった。",
-  "en": "I thought it was the president.{br}You gave me such a start.",
+  "en": "I thought it was the president!{br}You nearly gave me a heart attack!",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -1465,7 +1465,7 @@
    "5334+5338"
   ],
   "jp": "そうやって慌てるところが～……",
-  "en": "The way he gets so flustered...",
+  "en": "And the more he squirms...",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -1479,7 +1479,7 @@
    "535C+5360"
   ],
   "jp": "ますます怪しい～！",
-  "en": "It's more and more suspiciouuus!",
+  "en": "The more suspicious he looooks!",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
@@ -3573,7 +3573,7 @@
    "6448+644C"
   ],
   "jp": "私のありがたみをわかってくれたご褒美よ。",
-  "en": "It's your reward for seeing how lucky you are.",
+  "en": "For finally seeing how lucky you are to have me.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",

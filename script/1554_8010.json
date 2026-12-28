@@ -2634,7 +2634,7 @@
    "892C+8930"
   ],
   "jp": "荷物持ち、荷物持ち。さ、行こうぜ。",
-  "en": "The bags! I'll carry 'em. C'mon, let's go.",
+  "en": "I'll carry your bags! C'mon, let's go.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -2947,7 +2947,7 @@
    "9150+9154"
   ],
   "jp": "……こういうの初めてですね。",
-  "en": "...This is the first time, is it not?",
+  "en": "...This is our first time out together,",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -2960,7 +2960,7 @@
    "9168+916C"
   ],
   "jp": "大地と２人でどこかに出かけたなんて。",
-  "en": "That you and I have gone out together, Daichi.",
+  "en": "is it not, Daichi? Just the two of us...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -3819,7 +3819,7 @@
    "A704+A708"
   ],
   "jp": "うぅ……くそっ！覚えてろぉ！",
-  "en": "Urgh... Dammit! I'll remember this!",
+  "en": "Urgh... Dammit! You'll pay for thiiis!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -4157,7 +4157,7 @@
    "B148+B14C"
   ],
   "jp": "あ、あわわ、ディアナさ～ん！",
-  "en": "A-Awawa, Diana-saaan!",
+  "en": "W-Whoa, Diana-saaan!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -4443,7 +4443,7 @@
    "BA18+BA1C"
   ],
   "jp": "先輩、いい顔！もう１枚！",
-  "en": "Sen-pai, great face! One more!",
+  "en": "Sen-pai! Love that look! One more!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -4508,7 +4508,7 @@
    "BBF8+BBFC"
   ],
   "jp": "体育祭の全記録を",
-  "en": "We in the Newspaper Club get to shoot",
+  "en": "The Newspaper Club gets to cover",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -4521,7 +4521,7 @@
    "BC10+BC14"
   ],
   "jp": "新聞部が撮ることになったんです。",
-  "en": "the full record of the Sports Festival.",
+  "en": "every minute of the Sports Festival!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -5275,7 +5275,7 @@
    "D158+D15C"
   ],
   "jp": "アーチを立てることができないのです。",
-  "en": "would have been too heavy to stand upright.",
+  "en": "would have been too heavy for us to raise.",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -6003,7 +6003,7 @@
    "E170+E174"
   ],
   "jp": "……私、そんなにわかってないのかな？",
-  "en": "...Do I really understand him so little?",
+  "en": "...Do I really know so little...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -6016,7 +6016,7 @@
    "E188+E18C"
   ],
   "jp": "……大地のこと。",
-  "en": "...Daichi, I mean.",
+  "en": "...about Daichi?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -6291,7 +6291,7 @@
    "E7D0+E7D4"
   ],
   "jp": "……身体……もういいのか？",
-  "en": "...Your body... Is it all right now?",
+  "en": "...You feelin'... any better now?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -6304,7 +6304,7 @@
    "E804+E808"
   ],
   "jp": "え？……えぇ……",
-  "en": "My body? ...Yes...",
+  "en": "Oh? ...Yes...",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -6538,7 +6538,7 @@
    "EBF0+EBF4"
   ],
   "jp": "ずっとこのままでいられたら……",
-  "en": "If only it could stay like this forever...",
+  "en": "If only we could stay like this forever...",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -6577,7 +6577,7 @@
    "ED08+ED0C"
   ],
   "jp": "おう、じゃ～それ、カナヅチ取ってくれ。",
-  "en": "Great. Then hand me thaaat, the hammer there.",
+  "en": "Great. Pass me that hammer, will ya?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -6591,7 +6591,7 @@
    "F084+F088"
   ],
   "jp": "……秋だねぇ。",
-  "en": "...It's autumn, all riiight.",
+  "en": "...Sure feels like fall...",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
@@ -6682,7 +6682,7 @@
    "EF50+EF54"
   ],
   "jp": "ホント……全然わかってないや……大地のこと。",
-  "en": "I really... don't understand him at all... Daichi...",
+  "en": "I really... don't know a thing about Daichi...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -6721,7 +6721,7 @@
    "F00C+F010"
   ],
   "jp": "……あれ？……あれぇ？……あ……",
-  "en": "...Huh? ...Huuuh? ...Ah...",
+  "en": "...Huh...? ...Why...? ...Oh...",
   "max": 32,
   "fixed": false,
   "box": "dialogue",

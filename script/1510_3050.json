@@ -1441,7 +1441,7 @@
    "3BA8+3BAC"
   ],
   "jp": "俺、芸術科目は苦手なんだよな～。",
-  "en": "I'm no good at arts subjects.",
+  "en": "I'm no good at all that artsy stuff.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -1454,7 +1454,7 @@
    "3C20+3C24"
   ],
   "jp": "あんた、苦手ばっかりじゃない。",
-  "en": "You're no good at anything.",
+  "en": "Is there anything you're good at?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -2480,7 +2480,7 @@
    "5F0C+5F10"
   ],
   "jp": "あいつ、まだ寮で寝てやがんな～？",
-  "en": "He's still asleep back at the dorm!",
+  "en": "Bet he's still asleep back at the dorm!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -2603,7 +2603,7 @@
    "5520+5524"
   ],
   "jp": "いや、そりゃ敵なんていないけどな。どこにも。",
-  "en": "Well, we've got no enemies to start with.{br}Not anywhere.",
+  "en": "Well, yeah. No enemies in sight.{br}Not a single one.",
   "max": 44,
   "fixed": false,
   "box": "dialogue",

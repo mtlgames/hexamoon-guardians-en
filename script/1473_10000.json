@@ -461,7 +461,7 @@
    "4DB0+4DB4"
   ],
   "jp": "てめぇ！生きてやがったかぁ！",
-  "en": "Why, you! You're still alive, huh!?",
+  "en": "Ha! So you're still kickin', huh!?",
   "max": 28,
   "fixed": false,
   "box": "battle",
@@ -1154,7 +1154,7 @@
    "60E4+60E8"
   ],
   "jp": "そいつぁ一体何をしようってんだ！",
-  "en": "What the heck is it tryin' to do!?",
+  "en": "What's that thing tryin' to pull!?",
   "max": 32,
   "fixed": false,
   "box": "battle",
@@ -1180,7 +1180,7 @@
    "6114+6118"
   ],
   "jp": "機動要塞って一体何なんだ！",
-  "en": "What the heck is this mobile fortress!?",
+  "en": "And what's with this mobile fortress!?",
   "max": 26,
   "fixed": false,
   "box": "battle",
@@ -1193,7 +1193,7 @@
    "6154+6158"
   ],
   "jp": "あんた……あんた達ぁ……一体何者なんだ！？",
-  "en": "You... All of you... What the heck are you!?",
+  "en": "You... Who the hell are you people!?",
   "max": 42,
   "fixed": false,
   "box": "battle",
@@ -1815,7 +1815,7 @@
    "6DD8+6DDC"
   ],
   "jp": "でも……新宇宙の創造とヘキサムーン……",
-  "en": "But... the creation of a new universe",
+  "en": "But... the creation of a new universe...",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -2920,7 +2920,7 @@
    "8998+899C"
   ],
   "jp": "えぇ、月乃葉学園の生徒達はもちろん",
-  "en": "Yes. Among the students of Tsukinoha Academy,",
+  "en": "Yes. At Tsukinoha Academy, we have comrades",
   "max": 34,
   "fixed": false,
   "box": "battle",
@@ -2933,7 +2933,7 @@
    "89B0+89B4"
   ],
   "jp": "教職員の中にも我々の仲間が大勢います。",
-  "en": "and the faculty as well, we have many comrades.",
+  "en": "among the students, teachers and staff alike.",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -3206,7 +3206,7 @@
    "8F6C+8F70"
   ],
   "jp": "え、あ？……言ってませんでした？",
-  "en": "Huh, ah? ...Did I not mention it?",
+  "en": "Oh! Um... Did I not mention it?",
   "max": 32,
   "fixed": false,
   "box": "battle",
@@ -3388,7 +3388,7 @@
    "93A0+93A4"
   ],
   "jp": "フフ……甘いんですよね。",
-  "en": "Heh heh... You're all so naive.",
+  "en": "Heh heh... You really thought",
   "max": 24,
   "fixed": false,
   "box": "battle",
@@ -3401,7 +3401,7 @@
    "93B8+93BC"
   ],
   "jp": "この私に隠し事しようってのが。",
-  "en": "Thinking you could hide a secret from me.",
+  "en": "you could keep a secret from yours truly?",
   "max": 30,
   "fixed": false,
   "box": "battle",
@@ -3453,7 +3453,7 @@
    "94B8+94BC"
   ],
   "jp": "すっかり元気なくしちゃって",
-  "en": "Iwama-kun completely lost his spirit.",
+  "en": "Iwama-kun was so down in the dumps.",
   "max": 26,
   "fixed": false,
   "box": "battle",
@@ -3505,7 +3505,7 @@
    "95E0+95E4"
   ],
   "jp": "バカもん！生涯のライバルを失うということは、",
-  "en": "Fools! Losin' his lifelong rival is,",
+  "en": "Fools! There's nothin' lonelier for a man",
   "max": 44,
   "fixed": false,
   "box": "battle",
@@ -3518,7 +3518,7 @@
    "95F8+95FC"
   ],
   "jp": "男にとってこの上なく寂しいことなのじゃ……",
-  "en": "for a man, the loneliest thing there is...",
+  "en": "than losin' his lifelong rival...",
   "max": 42,
   "fixed": false,
   "box": "battle",
@@ -3740,7 +3740,7 @@
    "9C04+9C08"
   ],
   "jp": "ここからならよく見える。",
-  "en": "One can see it well from here.",
+  "en": "You will have an excellent view from here.",
   "max": 24,
   "fixed": false,
   "box": "battle",
@@ -3974,7 +3974,7 @@
    "A1E4+A1E8"
   ],
   "jp": "さらに５０年昔の地球でした。",
-  "en": "the point at which Va-Hara had arrived.",
+  "en": "the estimated time of Va-Hara's arrival.",
   "max": 28,
   "fixed": false,
   "box": "battle",
@@ -4221,7 +4221,7 @@
    "A5D4+A5D8"
   ],
   "jp": "我々はあらゆる方法でその少年を探し続けた。",
-  "en": "sleeps. We searched for that boy by every means.",
+  "en": "sleeps. We did all we could to find that boy.",
   "max": 42,
   "fixed": false,
   "box": "battle",
@@ -4676,7 +4676,7 @@
    "AFA4+AFA8"
   ],
   "jp": "いかに驚異的な再生能力を備えるとはいえ、",
-  "en": "However astonishing its powers of regeneration,",
+  "en": "Even with its amazing powers of regeneration,",
   "max": 40,
   "fixed": false,
   "box": "battle",
@@ -4689,7 +4689,7 @@
    "AFBC+AFC0"
   ],
   "jp": "このガンダルバの激突をまともに受けて、",
-  "en": "it took the full force of a collision with this",
+  "en": "I doubt it could have moved so soon after",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -4702,7 +4702,7 @@
    "AFD4+AFD8"
   ],
   "jp": "すぐに動ける状態にあったとは考えにくい。",
-  "en": "Gandharva. I doubt it could have moved at once.",
+  "en": "taking a direct hit from the Gandharva.",
   "max": 40,
   "fixed": false,
   "box": "battle",
@@ -4845,7 +4845,7 @@
    "B408+B40C"
   ],
   "jp": "……何か……妙な揺れ方だったわねぇ……",
-  "en": "...That was... kind of a weird way to shake...",
+  "en": "...That tremor... felt a little strange...",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -5001,7 +5001,7 @@
    "B79C+B7A0"
   ],
   "jp": "いや、違う！これは！",
-  "en": "No, wait! This is!",
+  "en": "No, wait! This is...!",
   "max": 20,
   "fixed": false,
   "box": "battle",
@@ -5027,7 +5027,7 @@
    "B7E8+B7EC"
   ],
   "jp": "巨大な何かが……それも無数に！",
-  "en": "Something gigantic... and countless of them!",
+  "en": "Something huge... Too many to count!",
   "max": 30,
   "fixed": false,
   "box": "battle",
@@ -5419,7 +5419,7 @@
    "C4F0+C4F4"
   ],
   "jp": "ローカルバリューで５．７９ラジアン。",
-  "en": "In local value, 5.79 radians.",
+  "en": "Locally, 5.79 radians.",
   "max": 36,
   "fixed": false,
   "box": "battle",
@@ -5523,7 +5523,7 @@
    "C620+C624"
   ],
   "jp": "そんな！そんなことしたら向こうの宇宙の",
-  "en": "No! If it does that, it'll interfere with the 'moon'",
+  "en": "No! Hexamoon and the other universe's 'moon'",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -5536,7 +5536,7 @@
    "C638+C63C"
   ],
   "jp": "同じ座標にある『月』と干渉しあっちゃう！",
-  "en": "at the same coordinates in the other universe!",
+  "en": "would overlap and interfere with each other!",
   "max": 40,
   "fixed": false,
   "box": "battle",
@@ -5900,7 +5900,7 @@
    "CB20+CB24"
   ],
   "jp": "待ってよ！ミューズの身体はまだ……",
-  "en": "Wait! Muse's body is still...",
+  "en": "Wait! Muse is still in no shape to...",
   "max": 34,
   "fixed": false,
   "box": "battle",
@@ -6082,7 +6082,7 @@
    "CEE0+CEE4"
   ],
   "jp": "恐るべき回復力よ。",
-  "en": "Fearsome, his powers of recovery.",
+  "en": "Fearsssome, his powers of recovery.",
   "max": 18,
   "fixed": false,
   "box": "battle",
@@ -6095,7 +6095,7 @@
    "CEF8+CEFC"
   ],
   "jp": "ウエスタパレスからお救いした時には、",
-  "en": "When we rescued him from Vesta Palace,",
+  "en": "When we ressscued him from Vesta Palace,",
   "max": 36,
   "fixed": false,
   "box": "battle",
@@ -6108,7 +6108,7 @@
    "CF10+CF14"
   ],
   "jp": "もはや助かるまいと思うたが……",
-  "en": "I thought him beyond all saving...",
+  "en": "I thought him beyond all saaaving...",
   "max": 30,
   "fixed": false,
   "box": "battle",
@@ -6199,7 +6199,7 @@
    "D0AC+D0B0"
   ],
   "jp": "測定値がおかしい……こんな波形が出るはずがない！",
-  "en": "The readings are wrong... No such wave can exist!",
+  "en": "These readingsss... That waveform's impossible!",
   "max": 48,
   "fixed": false,
   "box": "battle",
@@ -6212,7 +6212,7 @@
    "D0C4+D0C8"
   ],
   "jp": "こんな……異常な数値が！……あっ！！",
-  "en": "Such... abnormal values! ...Ah!!",
+  "en": "Such... abnormal valuesss! ...Ah!!",
   "max": 36,
   "fixed": false,
   "box": "battle",
@@ -6264,7 +6264,7 @@
    "D1CC+D1D0"
   ],
   "jp": "それ以上……それ以上私の中に入るな！……あぁ！！",
-  "en": "No further... Come no further into me! ...Aah!!",
+  "en": "No deeper... Go no deeper into my mind! ...Aah!!",
   "max": 48,
   "fixed": false,
   "box": "battle",
@@ -6303,7 +6303,7 @@
    "D350+D354"
   ],
   "jp": "……何故恐れる……何故おまえの心の中には",
-  "en": "...Why are you afraid...? Why does loneliness",
+  "en": "...Why are you afraid...? Why has loneliness",
   "max": 40,
   "fixed": false,
   "box": "battle",
@@ -6316,7 +6316,7 @@
    "D368+D36C"
   ],
   "jp": "孤独が巣くっているのだ？",
-  "en": "nest within your heart?",
+  "en": "taken root in your heart?",
   "max": 24,
   "fixed": false,
   "box": "battle",
@@ -6394,7 +6394,7 @@
    "D468+D46C"
   ],
   "jp": "おまえがヴァ・ハーラだからだ。",
-  "en": "Because you're Va-Hara.",
+  "en": "Because you are Va-Hara.",
   "max": 30,
   "fixed": false,
   "box": "battle",
@@ -6589,7 +6589,7 @@
    "D6CC+D6D0"
   ],
   "jp": "とっくの昔に絶望していたのだ……生きることにな。",
-  "en": "You despaired long ago... of living.",
+  "en": "You gave up long ago... on life itself.",
   "max": 48,
   "fixed": false,
   "box": "battle",
@@ -6602,7 +6602,7 @@
    "D734+D738"
   ],
   "jp": "おまえの奥底に巣くっているものは絶望だ！",
-  "en": "What nests in the depths of you is despair!",
+  "en": "Despair has taken root deep within you!",
   "max": 40,
   "fixed": false,
   "box": "battle",
@@ -6654,7 +6654,7 @@
    "D7B0+D7B4"
   ],
   "jp": "俺は……俺は絶望などしていない！！",
-  "en": "I... I haven't given in to despair!!",
+  "en": "I... I have not given in to despair!!",
   "max": 34,
   "fixed": false,
   "box": "battle",
@@ -6693,7 +6693,7 @@
    "D830+D834"
   ],
   "jp": "俺は……俺はぁ！",
-  "en": "I... I'm...!",
+  "en": "I... I am...!",
   "max": 16,
   "fixed": false,
   "box": "battle",

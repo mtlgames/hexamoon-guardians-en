@@ -31,6 +31,11 @@ def run(*step):
     return f"{Path(step[0]).name} {' '.join(map(str, step[1:2]))}", r.returncode, (r.stdout + r.stderr).strip()
 
 
+def review_text(path):
+    """A review that was cut off leaves an empty or partial file: only one with its Assessment counts."""
+    return path.read_text(encoding="utf-8") if path.exists() else ""
+
+
 def surveyed():
     """Row numbers of the Images table."""
     text = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8").split("## Images")[1].split("\n## ")[0]
@@ -90,7 +95,7 @@ def movies():
 
 def main():
     bad = [f"{p.stem}: no batch review" for p in sorted((ROOT / "work/tl").glob("b[0-9][0-9][0-9].tsv"))
-           if not (ROOT / f"work/review/{p.stem}.md").exists()]
+           if "Assessment" not in review_text(ROOT / f"work/review/{p.stem}.md")]
     steps = [("tools/batches.py", "lint"), ("tools/gfx_plates.py",),
              (f"{SKILL}/scripts/qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"),
              *(("tools/gfx.py", p.stem) for p in sorted((ROOT / "gfx").glob("*.json")))]
