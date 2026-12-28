@@ -220,7 +220,7 @@ def draw():
     if GFX.exists():
         for path in GFX.glob("*.bin"):
             path.unlink()
-    for tool in ("gfx.py", "gfx_plates.py"):
+    for tool in ("gfx.py", "gfx_plates.py", "gfx_battle.py"):
         subprocess.run([sys.executable, "-X", "utf8", ROOT / "tools" / tool], cwd=ROOT, check=True)
 
 

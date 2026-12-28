@@ -1,0 +1,92 @@
+# The battle pictures inside every battle map (tools/gfx_battle.py): picture, key, English.
+# Attack names, column 0 rows 0..20 then column 1 rows 0..17 and 20 (n0031).
+attack	0,0	Magnum Anchor
+attack	0,1	Plasma Blazer
+attack	0,2	Giant Strobe
+attack	0,3	Machine Gun Beak
+attack	0,4	Hurricane Grappler
+attack	0,5	Diving Gimlet
+attack	0,6	Pulsar Fleuret
+attack	0,7	Mirage Scissors
+attack	0,8	Crescent Arabesque
+attack	0,9	Spiral Fang
+attack	0,10	Burning Storm
+attack	0,11	Grand Breaker
+attack	0,12	Tremble Detector
+attack	0,13	Induction Bolt
+attack	0,14	Geometro Blaster
+attack	0,15	Oboro Light Dance
+attack	0,16	Thunderfire Roar
+attack	0,17	Phantom Dream Dragon Burst
+attack	0,18	Drag Riser
+attack	0,19	Geometro Blazer
+attack	0,20	Final Demon Battle Dragon God Slash
+attack	1,0	Graviton Punisher
+attack	1,1	Burning Drake
+attack	1,2	Hind Ripper
+attack	1,3	Ignis Fatuus
+attack	1,4	Luegen Lancer
+attack	1,5	Wirbeln Blitz
+attack	1,6	Schwarz Fuehler
+attack	1,7	Kausal Grenze
+attack	1,8	Blood Crucify
+attack	1,9	Killing Spinner
+attack	1,10	Exhaust Wheeler
+attack	1,11	Poison Whip
+attack	1,12	Heaven's Sight
+attack	1,13	Eternal Abyss
+attack	1,14	Ray Compressor
+attack	1,15	Cross Fadeless
+attack	1,16	Demonica Scissors
+attack	1,17	Normal Attack
+attack	1,20	Foison Charge
+# Unit plates (n0032): column and row of the two main columns.
+unit	0,0	Dolgaiyar
+unit	0,1	Zagreus
+unit	0,2	Osirius
+unit	0,3	Orpheus
+unit	0,4	Pentheus
+unit	0,5	Actaeon
+unit	0,6	Dragongaiyar
+unit	0,7	De-Rinja
+unit	0,8	Ka-Vine
+unit	0,9	Va-Luga
+unit	0,10	Sha-Hara
+unit	0,11	Morgan le Fay
+unit	0,12	Leodegrance
+unit	0,13	Greisen
+unit	0,14	Scathach
+unit	0,15	Dian Cecht
+unit	0,16	Tir na Nog
+unit	0,17	Hypermnestra
+unit	0,18	Dechtire
+unit	0,19	Tuatha De Danann
+unit	0,20	Lleu Llaw Gyffes
+unit	1,0	Findabair
+unit	1,1	Manawydan
+unit	1,2	Hypermnestra II
+# Battle interface (n0030).
+face	move	Move
+face	attack	Attack
+face	heal	Heal
+face	rescue	Rescue
+face	status	Status
+face	wait	Wait
+face	normal	Normal
+face	special	Special
+face	deadly	Deadly
+face	land	Land
+face	air	Air
+face	sea	Sea
+face	defense	Defense
+face	impact	Anti-impact
+face	movement	Movement
+face	movetype	Move type
+face	baseattack	Base attack
+face	basehit	Base hit
+face	baseevade	Base evade
+face	physical	PHY
+face	shock	IMP
+face	confirm	Is this OK?
+face	direction	Pick a direction!
+face	unavailable	Unavailable now
