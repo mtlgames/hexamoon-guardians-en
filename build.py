@@ -24,25 +24,30 @@ def tool(name):
     return str(found[0])
 
 
-def run(cmd):
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+def run(cmd, cwd=ROOT):
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
         raise RuntimeError(f"{cmd[0]} exit {r.returncode}\n{r.stdout}{r.stderr}")
 
 
-def unpack(disc):
+def original(disc):
+    return ROOT / f"rom/Hexamoon Guardians (Japan) (Disc {disc}).cue"
+
+
+def unpack(disc, root=ROOT):
     """-x is relative on purpose: dumpsxiso writes it verbatim into layout.xml."""
     work = f"work/disc{disc}"
-    if (ROOT / work / "layout.xml").exists():
+    if (root / work / "layout.xml").exists():
         return
-    (ROOT / work).mkdir(parents=True, exist_ok=True)
+    (root / work).mkdir(parents=True, exist_ok=True)
     run([tool("dumpsxiso"), "-x", f"{work}/tree", "-s", f"{work}/layout.xml",
-         f"rom/Hexamoon Guardians (Japan) (Disc {disc}).cue"])
+         str(original(disc))], cwd=root)
 
 
-def pack(disc):
+def pack(disc, root=ROOT):
     out = OUT.format(disc)
-    run([tool("mkpsxiso"), "-y", "-o", f"{out}.bin", "-c", f"{out}.cue", f"work/disc{disc}/layout.xml"])
+    run([tool("mkpsxiso"), "-y", "-o", f"{out}.bin", "-c", f"{out}.cue", f"work/disc{disc}/layout.xml"],
+        cwd=root)
     return f"{out}.cue"
 
 
