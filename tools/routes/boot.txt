@@ -1,0 +1,19 @@
+# Cold boot to the title menu (NEW GAME / CONTINUE / OPTION), either disc.
+# Start skips the logos and the opening movie; on the title menu Start does nothing.
+200 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+194 -
+6 start
+594 -
