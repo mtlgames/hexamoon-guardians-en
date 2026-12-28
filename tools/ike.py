@@ -101,3 +101,90 @@ def decompress(data):
             if bit():
                 length += 1
         copy(offset, length)
+
+
+def compress(data, original):
+    """Encode an edited TIM. Preserve the source's opaque header bytes 8..10.
+
+    Flags refill immediately on bit 16, even when a literal follows it.
+    Use the long form for all matches so distance one is unambiguous.
+    """
+    from collections import defaultdict, deque
+
+    if not is_compressed(original) or len(data) > 65535:
+        raise ValueError("expected an ike header and a u16 unpacked size")
+    out = bytearray(original[:13]) + bytearray(2)
+    out[11:13] = len(data).to_bytes(2, "little")
+    flags, shift = 13, 0
+
+    def bit(value):
+        nonlocal flags, shift
+        out[flags + shift//8] |= int(bool(value)) << (shift%8)
+        shift += 1
+        if shift == 16:
+            shift, flags = 0, len(out)
+            out.extend(bytes(2))
+
+    def match(distance, length):
+        bit(0)
+        bit(1)
+        out.append(-distance & 255)
+        high = (distance - 1) >> 8
+        # Buckets [0,1], [2,3], [4,7], [8,15], [16,31].
+        depth = max(0, high.bit_length()-1)
+        bit(not (high & (1 << max(depth-1, 0))))
+        bit(depth == 0)
+        if depth:
+            for i in range(depth-2, -1, -1):
+                bit(0)
+                bit(not (high & (1 << i)))
+            if depth < 4:
+                bit(1)
+        for n in range(3,7):
+            bit(length == n)
+            if length == n:
+                return
+        bit(length <= 8)
+        if length <= 8:
+            bit(length == 8)
+            return
+        bit(length >= 17)
+        if length >= 17:
+            out.append(length-17)
+        else:
+            for mask in (4,2,1):
+                bit((length-9) & mask)
+
+    starts = defaultdict(lambda: deque(maxlen=48))
+    pos = 0
+    while pos < len(data):
+        limit = min(272, len(data)-pos)
+        best = 1
+        if limit >= 3:
+            for prev in reversed(starts[data[pos:pos+3]]):
+                if pos-prev > 8192:
+                    break
+                n = 3
+                while n < limit and data[prev+n] == data[pos+n]:
+                    n += 1
+                if n > best:
+                    best, dist = n, pos-prev
+                    if best == limit:
+                        break
+        if best == 1:
+            bit(1)
+            out.append(data[pos])
+        else:
+            match(dist, best)
+        for i in range(pos,pos+best):
+            starts[data[i:i+3]].append(i)
+        pos += best
+    bit(0)
+    bit(0)
+    out.append(255)
+    bit(0)
+    bit(0)
+    out[6:8] = (len(out)-13).to_bytes(2, "little")
+    if decompress(out) != data:
+        raise ValueError("ike round trip failed")
+    return bytes(out)

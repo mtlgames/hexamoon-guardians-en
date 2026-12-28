@@ -1,0 +1,14 @@
+#group	wrap	line_max	shot	note
+dialogue	px	288	work/qa/shots/markers/dialogue.png	x10 y189/203/217. One line per call. Leave 12px before the wait icon.
+battle	px	288	work/qa/shots/markers/battle.png	Same 300x48 window. Keep the original row count (1 to 3).
+recap	px	288	work/qa/shots/markers/recap.png	One line per call, same origin and step, name graphic above.
+choice	px	264	work/qa/shots/markers/choice.png	Three alternatives in the dialogue window. Allow another 24px for the original indent.
+options	px	180	work/qa/shots/markers/options.png	x70 to 249. Label highlight 96px. Keep ON at x178 and OFF at x214.
+disc	px	192	work/qa/shots/markers/disc.png	x70 y114 in a 200px window. Keep explicit breaks.
+card	px	276	work/qa/shots/markers/card.png	x22 y22. 280x200 window. Store breaks for long prompts.
+answer	px	68	work/qa/shots/markers/answer.png	x22. Selection bar x20..91, two rows at y36/50.
+slot	px	96	work/qa/shots/markers/slots.png	Time at x22, label x53. Max 16 single-byte letters after clock, 10 slots plus header and cancel.
+clock	px	6	work/qa/shots/markers/slots.png	Per digit. HH:MM plus space = 31px. Keep one byte per fragment.
+card-title	px	168	work/qa/shots/markers/slots.png	14 full-width Shift-JIS cells in the slot viewer. BIOS metadata, 28 bytes before NUL.
+diagnostic	px	276	work/qa/shots/markers/error.png	x20 y20 in the 280x200 fatal-error window. Keep one row.
+debug	px	264	work/qa/shots/markers/debug.png	Test menu x30 y30, 270x190. Fixed record and live sprite limits also apply.

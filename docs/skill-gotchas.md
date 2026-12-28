@@ -7,3 +7,6 @@
 - assets (visual-qa agent): the plugin's `visual-qa` agent looks for `docs/visual-qa-brief.md`, which the template repo does not have until phase 8.
 - platform-ps1.md: a branch delay slot can load the high half of a string pointer hundreds of instructions before a shared ADDIU. Record all incoming LUI sites before relocating.
 - pipeline.md (Extract): alignment bytes after the first NUL can contain stale nonzero data. Debug records can also put labels at odd offsets (+9 in a 44-byte record here).
+- pipeline.md (Width gate): prefix TSV headers with # for boxes.py. Plain column names count as another text group.
+- platform-ps1.md: the same renderer uses different widths for the swap-disc and card prompts. Log window dimensions at the parser and check the rightmost ink.
+- platform-ps1.md: check references even to long zero runs in the EXE. The 4 KiB candidate here has three live addresses at its start.

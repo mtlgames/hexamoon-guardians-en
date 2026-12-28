@@ -44,22 +44,26 @@ def unpack(disc, root=ROOT):
          str(original(disc))], cwd=root)
 
 
-def pack(disc, root=ROOT):
+def pack(disc, root=ROOT, layout="layout.xml"):
     out = OUT.format(disc)
-    run([tool("mkpsxiso"), "-y", "-o", f"{out}.bin", "-c", f"{out}.cue", f"work/disc{disc}/layout.xml"],
+    run([tool("mkpsxiso"), "-y", "-o", f"{out}.bin", "-c", f"{out}.cue", f"work/disc{disc}/{layout}"],
         cwd=root)
     return f"{out}.cue"
 
 
 def build(disc):
-    unpack(disc)
-    return pack(disc)
+    import marker
+    marker.layout(disc)
+    return pack(disc, layout="marker.xml")
 
 
 def main():
+    import marker
     check_rom.check()
     (ROOT / "build").mkdir(exist_ok=True)
     with ThreadPoolExecutor(len(DISCS)) as pool:
+        list(pool.map(unpack, DISCS))
+        marker.prepare()
         for cue in pool.map(build, DISCS):
             print(cue)
 

@@ -17,5 +17,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `extraction.md` | JSON fields, coverage, embedded labels, reference sites, obsolete overlay 2004 | verified by roundtrip against both discs |
 | `graphics.md` | every text drawn as an image or in a movie | surveyed; movie speech not yet listed |
 | `debug.md` | scene warp and string viewer: how the game picks a scene, what the warp can't reach | verified |
+| `marker.md` | English encoding, font, relocation, proof shots and box limits | verified by the phase 5 marker check |
 
 `tools/recon_check.py` checks the main claims against the disc.

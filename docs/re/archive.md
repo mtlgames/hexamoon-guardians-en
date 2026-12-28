@@ -20,4 +20,8 @@ Same file on both discs.
 Magic `9D 89 69 6B 65 00`, unpacked size u16 at 0x0B, stream from 0x0D. Decompressor at `0x8001B724`; the loader
 calls it at `0x8001CE18` when bytes 2-4 are `ike`. `tools/ike.py` is the port: it matched the game's own routine
 run under unicorn on every tenth compressed file (147 of 1470, 0 mismatches, sizes match the header).
-No compressor yet: phase 3 keeps untouched files byte for byte, so one is needed only for edited files.
+Phase 5 added `ike.compress(data, original)`. Round trips pass for synthetic flag, distance and length
+boundaries and real TIMs 1, 5 and 10. It updates the compressed payload length at 6 and the raw size at
+0x0B. Header bytes 8..10 are preserved and their meaning is unknown. Recompression can exceed the original
+sector count. The marker build changes only uncompressed records. Check the game's loader with a recompressed
+TIM before shipping graphics changes.
