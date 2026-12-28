@@ -33,7 +33,8 @@ into the pixels. `subtitles.py` draws each line of `script/movies.tsv` as a 2-bi
 
 ## Checks
 `tools/gate.py` is the gate of both the pre-commit check (`tools/check.py`) and `tools/phase7_check.py`:
-- strict lint, the box export, no text in a `data` row;
+- strict lint, the box export, no text in a `data` row. A missing box shot fails: in a clone, run
+  `tools/marker_check.py` first to make `work/qa/shots/markers`;
 - every pointer of the finished program and overlays followed, its string expanded with the built dictionary and
   compared with the English; a write log (`work/en/writes.tsv`) through `tools/romdiff.py`; the original instructions
   of each hook pinned (`gate.HOOKS`: add a hook there with its asm), no branch into one, no reader of a vacated address;
@@ -48,6 +49,8 @@ Pictures are read from the archive itself (`gfx.source`), so a build needs no `w
 Battle maps (sections 3 to 5) and record 3579 hold 8,185 more distinct pictures as ike streams inside them.
 `insert.pictures` writes every redrawn picture, a whole record or a nested one, over each stream that holds a copy of
 its original (15 battle maps carry the interface and their own copy of the name plates, record 88).
+The list of copies (`work/nested/index.json`, minutes to make) is read only with the digest pinned as
+`gfx_nested.INDEX_SHA`, else made from the dump again; change the digest only with a deliberate change of `derive()`.
 - A stream must fit where the original was. The fast parse (`ike.greedy`) is 5% larger than the game's packer; where it
   does not fit, `ike.parse` (fewest bits, with the two-byte forms) is 6% smaller than the original. It takes about a
   second a picture and is cached in work/nested/packed.

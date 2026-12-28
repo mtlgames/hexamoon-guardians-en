@@ -11,6 +11,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   and `tools/gate.py` (in the pre-commit check and phase 7) verifies pointers, pictures, writes and leftover Japanese
   (`docs/re/insert.md` §Checks). Minor finding 2 (slow archive rebuild) is fixed. Minor finding 1 is open: the width
   lint ignores `{space}`, variable values and the options padding.
+  Second review: both Important findings fixed (the list of picture copies is read only with its pinned digest; a
+  missing box shot fails the gate).
 - **After any text change** (`script/`, `movies.tsv` too) the phase 6 check fails until the change is recorded: `python -X utf8 tools/batches.py chapters`, `tools/review.py changes` (codex reads only the changed lines), `tools/findings.py draft`, settle any `open` row, `tools/findings.py record`.
 - **Next** (phase 8):
   - Seen on screen so far: opening scene, choices, a battle (commands, stat panels, attack names, damage marks, a unit plate), recap, options, load prompt, save prompt, both discs' boot, movies 101, 0 and 1001 with subtitles.

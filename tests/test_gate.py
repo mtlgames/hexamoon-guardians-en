@@ -93,3 +93,17 @@ def test_a_byte_left_in_a_vacated_slot_is_not_a_logged_write():
     assert moved == [("x_00010", 0x10, 0x13)]
     new[0x11] = 0x41
     assert romdiff.check(old, bytes(new), [], writes)[0]
+
+
+def test_a_missing_box_shot_fails(tmp_path):
+    """One proof per group of docs/boxes.tsv: none, and one gone, both fail."""
+    table = gate.boxes.read_tsv(gate.ROOT / "docs/boxes.tsv", 5)
+    missing = gate.box_export(tmp_path)
+    assert len(missing) == len(table) and all("no shot file" in p for p in missing)
+    for row in table:
+        (tmp_path / row[3]).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / row[3]).write_bytes(b"shot")
+    assert gate.box_export(tmp_path) == []
+    (tmp_path / table[0][3]).unlink()
+    found = gate.box_export(tmp_path)
+    assert len(found) == 1 and found[0].startswith(table[0][0] + ": no shot file")

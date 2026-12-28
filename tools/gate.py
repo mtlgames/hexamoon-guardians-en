@@ -453,13 +453,12 @@ def hidden():
             if r["status"] == "data" and re.sub(r"\{\w+\}", "", r["jp"]).strip()]
 
 
-def box_export():
+def box_export(root=ROOT):
+    """Problems of tools/boxes.py on every line. root: where the shot paths of docs/boxes.tsv start. A missing shot
+    fails: the shots are in work/, so a clone makes them again (tools/marker_check.py) before this passes."""
     rows = [[r["id"], marker.group(r), plain(r["jp"]), plain(insert.shown(r))]
             for _, script in insert.script() for r in script]
-    if not (ROOT / "work/qa/shots").exists():
-        print("no work/qa/shots: box check skipped")
-        return []
-    return boxes.problems(rows, boxes.read_tsv(ROOT / "docs/boxes.tsv", 5), ROOT)
+    return boxes.problems(rows, boxes.read_tsv(ROOT / "docs/boxes.tsv", 5), root)
 
 
 def fresh():

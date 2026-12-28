@@ -22,6 +22,7 @@ import tim
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "work/nested"   # index.json and the pictures asked for so far, all made from the dump
+INDEX_SHA = "1f9720531f78667f2bf73368deb26e124ab4d95d"   # index.json of the dumps in rom.sha1
 CLASSES = {  # sheet name: (test on (width, height, TIM mode byte), thumbnail size, columns, rows)
     "ui": (lambda w, h, m: m == 8 or w == 320, 256, 5, 5),       # battle interface, map tiles, credits
     "portrait": (lambda w, h, m: m == 9 and (w, h) == (256, 256), 128, 10, 8),
@@ -45,21 +46,32 @@ def streams(data):
 @functools.cache
 def index():
     """[{"sha": sha1 of the TIM, "own": whether a whole record holds it too, "sites": [[record, offset, packed
-    length]]}] of every distinct picture inside records, in the order first met."""
+    length]]}] of every distinct picture inside records, in the order first met.
+
+    The inserter and the gate both go by this list, so a cache that lost a copy would leave it Japanese and still
+    pass: the cache is read only when it has the pinned digest, else the list is made from the dump again."""
     path = CACHE / "index.json"
-    if path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
-    data = hexa_archive.BIN.read_bytes()
+    if path.exists() and hashlib.sha1(cached := path.read_bytes()).hexdigest() == INDEX_SHA:
+        return json.loads(cached)
+    out = derive(hexa_archive.BIN.read_bytes())
+    text = json.dumps(out).encode()
+    if (got := hashlib.sha1(text).hexdigest()) != INDEX_SHA:
+        raise ValueError(f"the pictures inside records of {hexa_archive.BIN} have digest {got}, not INDEX_SHA: "
+                         "another dump, or derive() changed")
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(text)
+    return out
+
+
+def derive(data):
+    """index() from the archive itself (minutes)."""
     own = {hashlib.sha1(hexa_archive.unpacked(data, r)).hexdigest() for r in hexa_archive.records(data)}
     found = {}
     for i, at, length, blob in streams(data):
         if blob[:4] == b"\x10\0\0\0":
             sha = hashlib.sha1(blob).hexdigest()
             found.setdefault(sha, {"sha": sha, "own": sha in own, "sites": []})["sites"].append([i, at, length])
-    out = list(found.values())
-    CACHE.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(out), encoding="utf-8")
-    return out
+    return list(found.values())
 
 
 def numbered():
@@ -75,8 +87,9 @@ def blob(data, site):
 def load(name):
     """The file with the bytes of nested picture `name` (n0030)."""
     path = CACHE / f"{name}.bin"
-    if not path.exists():
-        picture = numbered()[int(name[1:])]
+    picture = numbered()[int(name[1:])]
+    if not path.exists() or hashlib.sha1(path.read_bytes()).hexdigest() != picture["sha"]:
+        CACHE.mkdir(parents=True, exist_ok=True)
         path.write_bytes(blob(hexa_archive.BIN.read_bytes(), picture["sites"][0]))
     return path
 
