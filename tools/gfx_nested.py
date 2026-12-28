@@ -4,8 +4,13 @@
                                                  the distinct pictures that are not records of their own
     python -X utf8 tools/gfx_nested.py --fit N.. per picture number: copies, their packed bytes, and whether our
                                                  compressor's output fits the smallest of them
+
+A nested picture is named n0030 (its number in that list) in gfx/*.json. tools/gfx.py gets its bytes from load(), and
+tools/insert.py writes each redrawn picture, a nested one or a record, over every stream that holds a copy of it.
 """
+import functools
 import hashlib
+import json
 import sys
 from pathlib import Path
 
@@ -16,6 +21,7 @@ import ike
 import tim
 
 ROOT = Path(__file__).resolve().parents[1]
+CACHE = ROOT / "work/nested"   # index.json and the pictures asked for so far, all made from the dump
 CLASSES = {  # sheet name: (test on (width, height, TIM mode byte), thumbnail size, columns, rows)
     "ui": (lambda w, h, m: m == 8 or w == 320, 256, 5, 5),       # battle interface, map tiles, credits
     "portrait": (lambda w, h, m: m == 9 and (w, h) == (256, 256), 128, 10, 8),
@@ -36,27 +42,55 @@ def streams(data):
             at = raw.find(ike.MAGIC, at + 1)
 
 
-def pictures(data):
-    """[(unpacked TIM, [(record, offset, packed length)])] in the order first met: the number is the position."""
-    own = {hashlib.sha1(hexa_archive.unpacked(data, r)).digest() for r in hexa_archive.records(data)}
+@functools.cache
+def index():
+    """[{"sha": sha1 of the TIM, "own": whether a whole record holds it too, "sites": [[record, offset, packed
+    length]]}] of every distinct picture inside records, in the order first met."""
+    path = CACHE / "index.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    data = hexa_archive.BIN.read_bytes()
+    own = {hashlib.sha1(hexa_archive.unpacked(data, r)).hexdigest() for r in hexa_archive.records(data)}
     found = {}
     for i, at, length, blob in streams(data):
-        key = hashlib.sha1(blob).digest()
-        if blob[:4] == b"\x10\0\0\0" and key not in own:
-            found.setdefault(key, (blob, []))[1].append((i, at, length))
-    return list(found.values())
+        if blob[:4] == b"\x10\0\0\0":
+            sha = hashlib.sha1(blob).hexdigest()
+            found.setdefault(sha, {"sha": sha, "own": sha in own, "sites": []})["sites"].append([i, at, length])
+    out = list(found.values())
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(out), encoding="utf-8")
+    return out
 
 
-def sheets(found, out):
+def numbered():
+    """The pictures that are not records of their own: the number is the position."""
+    return [p for p in index() if not p["own"]]
+
+
+def blob(data, site):
+    i, at, length = site
+    return ike.decompress(hexa_archive.raw(data, hexa_archive.records(data)[i])[at:at + length])
+
+
+def load(name):
+    """The file with the bytes of nested picture `name` (n0030)."""
+    path = CACHE / f"{name}.bin"
+    if not path.exists():
+        picture = numbered()[int(name[1:])]
+        path.write_bytes(blob(hexa_archive.BIN.read_bytes(), picture["sites"][0]))
+    return path
+
+
+def sheets(data, found, out):
     out.mkdir(parents=True, exist_ok=True)
-    images = [tim.read_tim(blob) for blob, _ in found]
-    with (out / "index.tsv").open("w", encoding="utf-8", newline="\n") as index:
-        for n, ((blob, where), (image, _, vram)) in enumerate(zip(found, images)):
-            places = " ".join(f"{i}@{at:x}" for i, at, _ in where)
-            index.write(f"{n}\t{image.width}x{image.height}\t{blob[4]}\t{vram[0]},{vram[1]}\t{places}\n")
+    blobs = [blob(data, p["sites"][0]) for p in found]
+    images = [tim.read_tim(b) for b in blobs]
+    with (out / "index.tsv").open("w", encoding="utf-8", newline="\n") as listing:
+        for n, (b, p, (image, _, vram)) in enumerate(zip(blobs, found, images)):
+            places = " ".join(f"{i}@{at:x}" for i, at, _ in p["sites"])
+            listing.write(f"{n}\t{image.width}x{image.height}\t{b[4]}\t{vram[0]},{vram[1]}\t{places}\n")
     for name, (wanted, cell, cols, rows) in CLASSES.items():
-        picked = [(n, im) for n, ((blob, _), (im, _, _)) in enumerate(zip(found, images))
-                  if wanted(*im.size, blob[4])]
+        picked = [(n, im) for n, (b, (im, _, _)) in enumerate(zip(blobs, images)) if wanted(*im.size, b[4])]
         per = cols * rows
         for page in range(0, len(picked), per):
             sheet = Image.new("RGB", (cols * (cell + 4), rows * (cell + 4)), (90, 0, 90))
@@ -74,18 +108,18 @@ def sheets(found, out):
 
 def main(args):
     data = hexa_archive.BIN.read_bytes()
-    found = pictures(data)
+    found = numbered()
     if args[:1] == ["--fit"]:
         records = hexa_archive.records(data)
         for n in map(int, args[1:]):
-            blob, where = found[n]
-            i, at, length = where[0]
-            packed = ike.compress(blob, hexa_archive.raw(data, records[i])[at:at + length])
-            lengths = sorted({length for _, _, length in where})
-            print(f"{n}: {len(where)} copies, packed {lengths} bytes, ours {len(packed)}")
+            sites = found[n]["sites"]
+            i, at, length = sites[0]
+            packed = ike.compress(blob(data, sites[0]), hexa_archive.raw(data, records[i])[at:at + length], room=0)
+            lengths = sorted({length for _, _, length in sites})
+            print(f"{n}: {len(sites)} copies, packed {lengths} bytes, ours {len(packed)}")
         return
     print(len(found), "distinct pictures inside records")
-    sheets(found, Path(args[0]) if args else ROOT / "work/qa/gfx/nested")
+    sheets(data, found, Path(args[0]) if args else ROOT / "work/qa/gfx/nested")
 
 
 if __name__ == "__main__":

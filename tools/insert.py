@@ -5,6 +5,7 @@
 Text goes into the pools the Japanese came from, relocated as in the marker build and packed with the dictionary of
 tools/dictionary.py. Pictures of build/gfx replace their archive records, recompressed where the record was.
 """
+import hashlib
 import json
 import re
 import struct
@@ -13,6 +14,8 @@ import sys
 
 import dictionary
 import extract
+import gfx
+import gfx_nested
 import hexa_archive as archive
 import ike
 import latin
@@ -177,11 +180,19 @@ def rebuild(data, changed):
 
 
 def pictures(data):
-    """{index: record bytes} of the redrawn pictures."""
+    """{index: record bytes} of the redrawn pictures, whole records and the streams inside others."""
     index, out = archive.records(data), {}
+    nested = {p["sha"]: p["sites"] for p in gfx_nested.index()}
+    inside = []  # (site, new bytes)
     for path in sorted(GFX.glob("*.bin")):
+        new, original = path.read_bytes(), gfx.source(path.stem)
+        sites = nested.get(hashlib.sha1(original).hexdigest(), [])
+        inside += [(site, new) for site in sites]
+        if path.stem.startswith("n"):
+            assert sites, path.name
+            continue
         i, file_id = map(int, path.stem.split("_"))
-        record, new = index[i], path.read_bytes()
+        record = index[i]
         assert record[0] == file_id, path.name
         old = archive.raw(data, record)
         if ike.is_compressed(old):
@@ -192,6 +203,15 @@ def pictures(data):
         else:
             assert len(old) == len(new), path.name
             out[i] = new
+    for (i, at, length), new in inside:
+        record = bytearray(out.get(i, archive.raw(data, index[i])))
+        old = archive.raw(data, index[i])[at:at + length]
+        packed = ike.compress(new, old, room=length)
+        assert len(ike.decompress(old)) == len(new)
+        if len(packed) > length:
+            raise ValueError(f"record {i} at {at:X}: the picture packs to {len(packed)} bytes, {length} there")
+        record[at:at + length] = packed.ljust(length, b"\0")
+        out[i] = bytes(record)
     return out
 
 

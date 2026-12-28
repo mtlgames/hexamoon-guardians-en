@@ -6,8 +6,19 @@ import sys
 sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
 import dictionary
 import extract
+import ike
 import insert
 import latin
+
+
+def test_optimal_parse_round_trips_and_is_no_longer_than_greedy():
+    far = bytes(range(256)) * 2 + b"XqrY" + bytes(900) + b"ZqrW"  # "qr" alone repeats, 904 bytes back
+    data = far + bytes((n * 7 + n // 11) % 13 for n in range(3000))
+    header = ike.MAGIC + bytes(8)
+    best = ike.encode(data, header, ike.parse(data))
+    assert ike.decompress(best) == data
+    assert len(best) <= len(ike.encode(data, header, ike.greedy(data)))
+    assert any(length == 2 and distance > 256 for length, distance in ike.parse(data))
 
 
 def test_commands_keep_their_bytes_and_text_gets_glyphs():

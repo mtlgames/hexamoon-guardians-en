@@ -35,6 +35,7 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 import extract
+import gfx_nested
 import tim
 
 ROOT = extract.ROOT
@@ -53,10 +54,17 @@ def area(shape, item):
     return mask
 
 
+def source(name):
+    """The original bytes of a picture: an archive record (0235_29000) or a picture inside records (n0030)."""
+    if name.startswith("n"):
+        return gfx_nested.load(name).read_bytes()
+    return (ROOT / "work/unpacked" / f"{name}.bin").read_bytes()
+
+
 @functools.cache
 def common(files):
     """(colour per pixel that most files agree on within a small tolerance, whether 3 of them, or all, do)."""
-    stack = np.stack([np.array(tim.read_tim((ROOT / "work/unpacked" / f"{f}.bin").read_bytes())[0]) for f in files]).astype(int)
+    stack = np.stack([np.array(tim.read_tim(source(f))[0]) for f in files]).astype(int)
     near = np.stack([(np.abs(stack - one).max(axis=3) <= 12).sum(axis=0) for one in stack])
     best = near.argmax(axis=0)
     rows, cols = np.indices(best.shape)
@@ -167,14 +175,19 @@ def to_555(rgb):
 
 
 def encode(data, image):
-    """The 8-bit TIM `data` showing `image` instead; same size, same format."""
+    """The 8-bit or one-palette 4-bit TIM `data` showing `image` instead; same size, same format."""
     flags, length = struct.unpack_from("<II", data, 4)
-    if flags != 9:
-        raise ValueError("only 8-bit TIMs with a palette")
-    _, _, colours, _ = struct.unpack_from("<4H", data, 12)
+    _, _, colours, rows = struct.unpack_from("<4H", data, 12)
+    four = flags == 8
+    if flags not in (8, 9) or (four and rows != 1):
+        raise ValueError("only 8-bit TIMs, and 4-bit ones with one palette")
     palette = np.array(struct.unpack_from(f"<{colours}H", data, 20))
     start = 8 + length + 12
-    old = np.frombuffer(data, np.uint8, image.width * image.height, start).reshape(image.height, image.width)
+    if four:
+        pairs = np.frombuffer(data, np.uint8, image.width * image.height // 2, start)
+        old = np.stack([pairs & 15, pairs >> 4], axis=1).reshape(image.height, image.width)
+    else:
+        old = np.frombuffer(data, np.uint8, image.width * image.height, start).reshape(image.height, image.width)
     want = to_555(np.array(image))
     changed = want != palette[old] & 0x7FFF
     new = old.copy()
@@ -202,13 +215,15 @@ def encode(data, image):
         new[changed] = [lookup[v] for v in want[changed].tolist()]
     out = bytearray(data)
     struct.pack_into(f"<{colours}H", out, 20, *palette.tolist())
+    if four:
+        new = new[:, 0::2] | new[:, 1::2] << 4
     out[start:start + new.size] = new.tobytes()
     return bytes(out)
 
 
 def render(spec, group):
     """(original image, new TIM bytes) for one image of a group."""
-    data = (ROOT / "work/unpacked" / (spec["file"] + ".bin")).read_bytes()
+    data = source(spec["file"])
     original = tim.read_tim(data)[0]
     image = original
     todo = spec.get("clear", [])
@@ -231,7 +246,7 @@ def unpacked():
 def save(name, data):
     """Write one redrawn file under its own name and that of every identical copy."""
     TIMS.mkdir(parents=True, exist_ok=True)
-    for copy in unpacked()[(ROOT / "work/unpacked" / f"{name}.bin").read_bytes()]:
+    for copy in unpacked().get(source(name), [name]):
         (TIMS / f"{copy}.bin").write_bytes(data)
 
 
