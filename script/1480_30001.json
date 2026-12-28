@@ -618,7 +618,7 @@
    "23C8+23CC"
   ],
   "jp": "半角テスト０１２３４５６７８９{br}",
-  "en": "Half test 0123456789{br}",
+  "en": "Half-width test 0123456789{br}",
   "max": 31,
   "fixed": false,
   "box": "debug",
@@ -792,7 +792,7 @@
    "2E88+2E8C"
   ],
   "jp": "サウンドテスト２「効果音ループテスト」",
-  "en": "Sound test 2 \"Sound loop test\"",
+  "en": "Sound test 2 \"Sound effect loop test\"",
   "max": 38,
   "fixed": false,
   "box": "debug",
@@ -1184,7 +1184,7 @@
    "371C+3720"
   ],
   "jp": "→←キー：リバーブの深さ増減",
-  "en": "Left/Right: Reverb depth +/-",
+  "en": "Right/Left: Reverb depth +/-",
   "max": 28,
   "fixed": false,
   "box": "debug",

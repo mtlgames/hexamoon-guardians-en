@@ -398,7 +398,7 @@
    "1B10+1B14"
   ],
   "jp": "{N06}{T1}はい。{br}でも、それを邪魔するものに容赦はいりません。{br}全力で排除するのみです。",
-  "en": "{N06}{T1}Yes.{br}But show no mercy to those who get in our way.{br}Eliminate them with all our strength.",
+  "en": "{N06}{T1}Yes.{br}But show no mercy to those who get in our way.{br}Use full force to eliminate them.",
   "max": 81,
   "fixed": false,
   "box": "battle",
@@ -801,7 +801,7 @@
    "30D0+30D4"
   ],
   "jp": "{N04}{T1}ルー、もうガマンできな～い！",
-  "en": "{N04}{T1}Lu can't hold it in anymooore!",
+  "en": "{N04}{T1}Lu can't take it anymooore!",
   "max": 33,
   "fixed": false,
   "box": "battle",

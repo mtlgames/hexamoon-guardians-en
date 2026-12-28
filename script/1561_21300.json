@@ -621,7 +621,7 @@
    "1994+1998"
   ],
   "jp": "大地、消耗戦は避けて隔壁の破壊を優先してください。",
-  "en": "Daichi, avoid a war of attrition. The bulkhead first.",
+  "en": "Daichi, avoid attrition. Destroy the bulkhead first.",
   "max": 50,
   "fixed": false,
   "box": "battle",
@@ -699,7 +699,7 @@
    "1C7C+1C80"
   ],
   "jp": "わかってる、『消耗戦はさけろ』だろ？",
-  "en": "I know, I know, 'avoid a war of attrition,' right?",
+  "en": "I know, I know. 'Avoid attrition,' right?",
   "max": 36,
   "fixed": false,
   "box": "battle",

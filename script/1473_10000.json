@@ -96,7 +96,7 @@
    "45E0+45E4"
   ],
   "jp": "お……俺ぁ……？",
-  "en": "Wh... What am I...?",
+  "en": "Wh... What happened to me...?",
   "max": 16,
   "fixed": false,
   "box": "battle",
@@ -513,7 +513,7 @@
    "5030+5034"
   ],
   "jp": "水臭いぞ轟堂～！！",
-  "en": "Keepin' secrets from me, Godooo!!",
+  "en": "What am I, a stranger, Godooo!?",
   "max": 18,
   "fixed": false,
   "box": "battle",
@@ -526,7 +526,7 @@
    "5048+504C"
   ],
   "jp": "バット１本残して消えおって～……",
-  "en": "Vanishin' with nothin' left but a single bat...",
+  "en": "Up and vanished, leavin' just a bat behind...",
   "max": 32,
   "fixed": false,
   "box": "battle",
@@ -982,7 +982,7 @@
    "5CBC+5CC0"
   ],
   "jp": "そして……本当のことを……",
-  "en": "And... about the truth...",
+  "en": "And... the truth...",
   "max": 26,
   "fixed": false,
   "box": "battle",
@@ -1346,7 +1346,7 @@
    "6494+6498"
   ],
   "jp": "ヘキサムーンのあるこの宇宙とも",
-  "en": "Far away in time and space, both from this universe",
+  "en": "There exists another universe, far removed",
   "max": 30,
   "fixed": false,
   "box": "battle",
@@ -1359,7 +1359,7 @@
    "64AC+64B0"
   ],
   "jp": "地球のある宇宙とも、時間と空間を遙かに隔てた",
-  "en": "that holds Hexamoon and from the one that holds",
+  "en": "in time and space from both this universe,",
   "max": 44,
   "fixed": false,
   "box": "battle",
@@ -1372,7 +1372,7 @@
    "64C4+64C8"
   ],
   "jp": "別の宇宙が存在する。",
-  "en": "Earth, there exists another universe.",
+  "en": "home to Hexamoon, and the one Earth lies in.",
   "max": 20,
   "fixed": false,
   "box": "battle",
@@ -1815,7 +1815,7 @@
    "6DD8+6DDC"
   ],
   "jp": "でも……新宇宙の創造とヘキサムーン……",
-  "en": "But... a new universe being created, and Hexamoon...",
+  "en": "But... the creation of a new universe",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -1828,7 +1828,7 @@
    "6DF0+6DF4"
   ],
   "jp": "どんな関係があるというのですか？",
-  "en": "How are the two connected?",
+  "en": "What does that have to do with Hexamoon?",
   "max": 32,
   "fixed": false,
   "box": "battle",
@@ -1841,7 +1841,7 @@
    "6E58+6E5C"
   ],
   "jp": "そうです。いくらガーディアンといえども",
-  "en": "Yes. Even for the Guardians,",
+  "en": "Yes. I cannot believe even the Guardians",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -1854,7 +1854,7 @@
    "6E70+6E74"
   ],
   "jp": "それ程の力があるとは思えません。",
-  "en": "I cannot believe they have such power.",
+  "en": "possess that much power.",
   "max": 32,
   "fixed": false,
   "box": "battle",
@@ -2010,7 +2010,7 @@
    "726C+7270"
   ],
   "jp": "そしてそこで生まれたのが、ヴァ・ハーラと我々。",
-  "en": "And born in that universe... were Va-Hara and we.",
+  "en": "Va-Hara and our people were born there.",
   "max": 46,
   "fixed": false,
   "box": "battle",
@@ -2608,7 +2608,7 @@
    "81AC+81B0"
   ],
   "jp": "わかりません。プリンセスの兄上の意識が",
-  "en": "I do not know. How much of your brother's mind",
+  "en": "I do not know how much of your brother's mind",
   "max": 38,
   "fixed": false,
   "box": "battle",
@@ -2738,7 +2738,7 @@
    "84A8+84AC"
   ],
   "jp": "我々はガンダルバ……はるか彼方……太古の時より",
-  "en": "We are the Gandharva... From a far-off place, since",
+  "en": "We are the Gandharva, a clan from afar...",
   "max": 46,
   "fixed": false,
   "box": "battle",
@@ -2751,7 +2751,7 @@
    "84C0+84C4"
   ],
   "jp": "ヴァ・ハーラと戦うことを宿命付けられた一族。",
-  "en": "time immemorial, a clan fated to fight Va-Hara.",
+  "en": "fated since time immemorial to fight Va-Hara.",
   "max": 44,
   "fixed": false,
   "box": "battle",

@@ -136,7 +136,7 @@
    "3B58+3B5C"
   ],
   "jp": "えぇ、いい場所を紹介してもらって",
-  "en": "Yes. It was such a help",
+  "en": "Yes. I'm so glad someone",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -149,7 +149,7 @@
    "3B70+3B74"
   ],
   "jp": "本当に助かったわ。",
-  "en": "to be introduced to a nice spot like this.",
+  "en": "recommended such a lovely place to us.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
@@ -162,7 +162,7 @@
    "3BE8+3BEC"
   ],
   "jp": "紹介？紹介って……",
-  "en": "Introduced? Introduced by who...?",
+  "en": "Recommended it? Who...?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
@@ -474,7 +474,7 @@
    "43C4+43C8"
   ],
   "jp": "知って、八木さんから紹介していただいたの。",
-  "en": "to stay on our getaway, and she introduced us.",
+  "en": "to stay on our getaway and suggested this inn.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -526,7 +526,7 @@
    "44EC+44F0"
   ],
   "jp": "夏はバイトで忙しいって言ったでしょ？先輩。",
-  "en": "I told you I'm busy with a summer job, didn't I?{br}Senpai.",
+  "en": "I told you my job keeps me busy{br}all summer, didn't I, Sen-pai!?",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -1257,7 +1257,7 @@
    "5470+5474"
   ],
   "jp": "大地……オンセンって気持ちいいですね～。",
-  "en": "Daichi... hot springs do feel lovely, do they nooot?",
+  "en": "Daichi... Isn't this 'hot spring' lovelyyy?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -1583,7 +1583,7 @@
    "5A04+5A08"
   ],
   "jp": "さてと、ミューズの奴、どこにいることやら……",
-  "en": "Now then, where could that Muse have got to...?",
+  "en": "Now, where the heck did Muse get to...?",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -1661,7 +1661,7 @@
    "5D2C+5D30"
   ],
   "jp": "何か言いました？先輩？",
-  "en": "Did you say something, Senpai?",
+  "en": "Did you say something, Sen-pai!?",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -1856,7 +1856,7 @@
    "61DC+61E0"
   ],
   "jp": "いいんだが～……",
-  "en": "Never miiind, but...",
+  "en": "Actually, while I've got ya...",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -1869,7 +1869,7 @@
    "6298+629C"
   ],
   "jp": "え？せ、先輩？な、何か？？",
-  "en": "Huh? S-Senpai? Wh-What is it??",
+  "en": "Huh? S-Sen-pai! Wh-What is it??",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -1895,7 +1895,7 @@
    "62F0+62F4"
   ],
   "jp": "葦浦さんにここを紹介したんだ？",
-  "en": "introducin' Ashiura-san to this place?",
+  "en": "recommendin' this place to Ashiura-san?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -1908,7 +1908,7 @@
    "6330+6334"
   ],
   "jp": "え？あ、い、嫌だな～先輩、狙いだなんて、",
-  "en": "Huh? Ah, oh, c'mooon, Senpai. What was I after?",
+  "en": "Huh? Oh, c-come on, Sen-pai! What was I after?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -1947,7 +1947,7 @@
    "6400+6404"
   ],
   "jp": "も～先輩、人のこと疑わないで下さいよ～。",
-  "en": "Oh, Senpaaai, please don't be so suspiciouuus.",
+  "en": "Oh, Sen-pai! Don't be so suspiciouuus!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -1960,7 +1960,7 @@
    "6418+641C"
   ],
   "jp": "私はただ、ここを紹介してあげれば旅行の費用が",
-  "en": "I only thought that if I introduced you to this",
+  "en": "I just thought that if I recommended this inn,",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -1973,7 +1973,7 @@
    "6430+6434"
   ],
   "jp": "安く上げられるんじゃないかって思っただけで……",
-  "en": "place, it might make your trip a bit cheaper...",
+  "en": "you might save a little on your trip...",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -2025,7 +2025,7 @@
    "6514+6518"
   ],
   "jp": "わかりました……先輩。",
-  "en": "I understand... Senpai.",
+  "en": "I understand... Sen-pai!",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -2038,7 +2038,7 @@
    "66A0+66A4"
   ],
   "jp": "ったく、ミューズの奴、どこ行ったんだ？",
-  "en": "Sheesh, where'd that Muse go?",
+  "en": "Sheesh, where'd Muse run off to?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -2506,7 +2506,7 @@
    "7394+7398"
   ],
   "jp": "やれ～！カイチョーをやっつけちまえ～！",
-  "en": "Get hiiim! Beat up Mister Presideeent!",
+  "en": "Go, gooo! Beat Mister President!",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -3487,7 +3487,7 @@
    "8C20+8C24"
   ],
   "jp": "ち、違う！誤解だ！誤解なんだ！",
-  "en": "N-No! It's a mistake! It's all a mistake!",
+  "en": "N-No! You got it wrong! You got it all wrong!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -3630,7 +3630,7 @@
    "90F0+90F4"
   ],
   "jp": "え、えぇ……あのぉ……",
-  "en": "Y-Yes... Ummm...",
+  "en": "W-Well... Ummm...",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -3878,7 +3878,7 @@
    "97B0+97B4"
   ],
   "jp": "あ、あの……お風呂場の掃除ですけど……",
-  "en": "U-Um... It is cleaning the bath, but...",
+  "en": "U-Um... I have to clean the baths next...",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -3904,7 +3904,7 @@
    "9830+9834"
   ],
   "jp": "あ、い、いえ、いいですから、そんな！",
-  "en": "Ah, n-no, it is all right, you must not!",
+  "en": "Ah, n-no! Please do not trouble yourself!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -4008,7 +4008,7 @@
    "9B24+9B28"
   ],
   "jp": "そのスキャンダル写真でひと儲けしようと思って、",
-  "en": "I introduced them to our inn hoping to make",
+  "en": "I recommended our inn hoping to make",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -4281,7 +4281,7 @@
    "A01C+A020"
   ],
   "jp": "反逆王の手にかかっている人々がいるんです。",
-  "en": "people are suffering at the Rebel King's hands.",
+  "en": "people are dying at the Rebel King's hands.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -4411,7 +4411,7 @@
    "A314+A318"
   ],
   "jp": "先輩はもう帰っていいですよ。",
-  "en": "so you can go on back now, Senpai.",
+  "en": "so you can head on back now, Sen-pai!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -4463,7 +4463,7 @@
    "A3C4+A3C8"
   ],
   "jp": "先輩が一緒だとミューズさん気を遣って",
-  "en": "With you around, Senpai, Muse-san has to be",
+  "en": "Sen-pai! How's Muse-san supposed to work",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -4476,7 +4476,7 @@
    "A3DC+A3E0"
   ],
   "jp": "働きにくいでしょ？",
-  "en": "so considerate that she can't get any work done.",
+  "en": "when she's so busy worrying about you?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
@@ -4892,7 +4892,7 @@
    "AFFC+B000"
   ],
   "jp": "おめ～は何だ？さっきからよ～！",
-  "en": "What's your probleeem? You've been at it all day!",
+  "en": "What's with all the cracks lately, huh!?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -4918,7 +4918,7 @@
    "B0B4+B0B8"
   ],
   "jp": "な！な！な～んだと～！",
-  "en": "Wh-Wh-Whaddaya saaay!?",
+  "en": "Wh-Wh-What'd ya just saaay!?",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -5607,7 +5607,7 @@
    "C3B0+C3B4"
   ],
   "jp": "雰囲気に酔ってるんです。",
-  "en": "They're drunk on the mood.",
+  "en": "It's the party spirit going to their heads.",
   "max": 24,
   "fixed": false,
   "box": "dialogue",

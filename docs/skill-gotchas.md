@@ -9,4 +9,9 @@
 - pipeline.md (Extract): alignment bytes after the first NUL can contain stale nonzero data. Debug records can also put labels at odd offsets (+9 in a 44-byte record here).
 - pipeline.md (Width gate): prefix TSV headers with # for boxes.py. Plain column names count as another text group.
 - platform-ps1.md: the same renderer uses different widths for the swap-disc and card prompts. Log window dimensions at the parser and check the rightmost ink.
+- translation.md (Review): codex writes findings in many layouts. Give the exact one-line form in the brief (`id` - why - `id`: `New English`), so a parser can turn the report into a `batches.py fix` file; loose wording cost half the first reports.
+- translation.md (Review): each codex review needs about 0.4 GB; six at once beside a speech model ran a 16 GB PC out of memory and left an empty report file. Treat a 0-byte report as missing.
+- translation.md (Voiced FMV): faster-whisper with a current PyAV fails on its own file reader; pass it a numpy array read with `wave`. large-v3 ran out of memory, large-v3-turbo and kotoba-whisper fit. A 30 s window drops lines after a silence (use overlapping 10 s pieces), and an initial prompt of names makes the model print those names in silence: confirm on short crops without a prompt.
+- batches.py: a glossary row for a word that starts with an honorific's kana (ヘキサムーンくんだり) must be cut to name + honorific (ヘキサムーンくん) to switch that rule off.
+- graphics.md (Parallel redraws): archives hold byte-identical copies of a picture under other ids; write each redraw under every copy's name (7 of 72 here).
 - platform-ps1.md: check references even to long zero runs in the EXE. The 4 KiB candidate here has three live addresses at its start.

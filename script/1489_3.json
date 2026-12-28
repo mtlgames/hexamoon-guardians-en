@@ -161,7 +161,7 @@
    "880+884"
   ],
   "jp": "１３：ますい動作チェック用",
-  "en": "13: Masui's run check",
+  "en": "13: Masui's function test",
   "max": 26,
   "fixed": false,
   "box": "debug",
@@ -640,7 +640,7 @@
    "27D8+27DC"
   ],
   "jp": "第{H200}回目のスクロール",
-  "en": "Scroll No. {H200}",
+  "en": "Scroll count: {H200}",
   "max": 32,
   "fixed": false,
   "box": "debug",

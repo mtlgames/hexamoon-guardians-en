@@ -317,7 +317,7 @@
    "2FBC+2FC0"
   ],
   "jp": "こっちは別にいいけれど……クラスの方、",
-  "en": "I don't mind you being here... but is your class",
+  "en": "I don't mind, but can your class manage",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -330,7 +330,7 @@
    "2FD4+2FD8"
   ],
   "jp": "実行委員長なしで大丈夫なの？",
-  "en": "going to be okay without its committee chair?",
+  "en": "without its festival committee chair?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -551,7 +551,7 @@
    "3478+347C"
   ],
   "jp": "こ、こんな時に実行委員長と補佐役は",
-  "en": "A-At a time like this, where'd our committee chair",
+  "en": "Wh-Where did our festival committee chair",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -564,7 +564,7 @@
    "3490+3494"
   ],
   "jp": "どこ行ってんだ～！",
-  "en": "and his assistant gooo!?",
+  "en": "and his assistant gooo!? Now of all times!",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
@@ -688,7 +688,7 @@
    "38E0+38E4"
   ],
   "jp": "寮内？……",
-  "en": "'In the Dorm'...?",
+  "en": "'Dorm Life'...?",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
@@ -701,7 +701,7 @@
    "38F8+38FC"
   ],
   "jp": "寮内……新婚生活～！？",
-  "en": "'In the Dorm... Newlywed Life'!?",
+  "en": "'Dorm Life... as Newlyweds'!?",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -870,7 +870,7 @@
    "3D64+3D68"
   ],
   "jp": "では、自己紹介がてら報告を聞こうか？",
-  "en": "Then let us have their reports, and with them,{br}their introductions.",
+  "en": "Gentlemen, kindly introduce yourselves{br}as you give your reports.",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -896,7 +896,7 @@
    "3DD8+3DDC"
   ],
   "jp": "会長からリストをいただいた『月』の字のつく",
-  "en": "The president gave us a list of places with 'moon'",
+  "en": "The president listed places with the 'moon' kanji.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -909,7 +909,7 @@
    "3DF0+3DF4"
   ],
   "jp": "土地の立体模型は、６割程度完成しております。",
-  "en": "in the name. Our relief maps are 60 percent done.",
+  "en": "Our scale models are about 60 percent complete.",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -1013,7 +1013,7 @@
    "3F5C+3F60"
   ],
   "jp": "芹沢部長、屋上のパラボラアンテナ、",
-  "en": "Serizawa-san, the parabolic antenna",
+  "en": "Club Head Serizawa! The parabolic antenna",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -1065,7 +1065,7 @@
    "4034+4038"
   ],
   "jp": "この間、我々の秘密を公表したのは正解だったよ。",
-  "en": "Making our secret public was the right decision.",
+  "en": "We were wise to tell the school our secret.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -1664,7 +1664,7 @@
    "4E40+4E44"
   ],
   "jp": "帰って来たらこってりしぼってやるからな！",
-  "en": "When I get back, I'm gonna wring you dry!",
+  "en": "When I get back, I'm gonna chew you out!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -2008,7 +2008,7 @@
    "5550+5554"
   ],
   "jp": "えぇ……ま、まさか……",
-  "en": "Yes... I-It cannot be...",
+  "en": "Oh... S-Surely not...",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -2645,7 +2645,7 @@
    "6414+6418"
   ],
   "jp": "……どうするんでしたっけ？",
-  "en": "...How did one do that, again?",
+  "en": "...Now, how did that go again?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -3206,7 +3206,7 @@
    "7244+7248"
   ],
   "jp": "イシュタル。",
-  "en": "Ishtar.",
+  "en": "Ishtar?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
@@ -3414,7 +3414,7 @@
    "75D0+75D4"
   ],
   "jp": "ウラニア……思わぬチャンスをくれたな……",
-  "en": "Urania... You have handed me quite the chance...",
+  "en": "Urania... You've given me an unexpected opening...",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -3518,7 +3518,7 @@
    "7840+7844"
   ],
   "jp": "およしなさい。戦慣れした武将に",
-  "en": "Do not. Against a battle-hardened warrior,",
+  "en": "I would not try it. Against a seasoned warrior,",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -4665,7 +4665,7 @@
    "8FF8+8FFC"
   ],
   "jp": "♪男度胸の１枚岩、咲いてみせよう、",
-  "en": "♪A man's nerve is one solid rock, so let it bloom,",
+  "en": "♪A man's grit is rock solid! Watch me make",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -4678,7 +4678,7 @@
    "9010+9014"
   ],
   "jp": "♪汗の花～、あぁ、男、男、男命の……",
-  "en": "♪flowers of sweat! Ahh, man, man, a man's life...",
+  "en": "♪flowers of sweat bloom! Ah, man, man, a man's life...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",

@@ -31,7 +31,7 @@
    "EC0+EC4"
   ],
   "jp": "ヤヌスゲートの制御が叶わぬのを逆手に取ったか！",
-  "en": "We cannot control the Janus Gate, and they used it!",
+  "en": "We can't control the Janus Gate. They used that!",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -266,7 +266,7 @@
    "11C8+11CC"
   ],
   "jp": "いっそ敵にくれてやっても良かった。そうだな？",
-  "en": "You'd have let the enemy keep them. Am I right?",
+  "en": "You'd even have handed them over. Am I right?",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -305,7 +305,7 @@
    "1248+124C"
   ],
   "jp": "あの呪縛がある限り、いずれ全てはお前の物。",
-  "en": "While that curse holds, it all falls to you someday.",
+  "en": "As long as that curse holds, you'll get it all.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -357,7 +357,7 @@
    "12E0+12E4"
   ],
   "jp": "……だが知っていたのか？その相手が誰なのか！",
-  "en": "...But did you know? Who you were doing it to!",
+  "en": "...But did you know who you were cursing!?",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -370,7 +370,7 @@
    "12F8+12FC"
   ],
   "jp": "お前は知っていてあの邪悪な呪いをかけたのか！？",
-  "en": "Did you know, and still cast that vile curse!?",
+  "en": "You knew and cast that vile curse anyway!?",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -409,7 +409,7 @@
    "1378+137C"
   ],
   "jp": "何故変わった？何のための心変わりだ！？",
-  "en": "Why did you change?{br}What was this change of heart for!?",
+  "en": "Why'd you change?{br}What were you trying to achieve!?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -569,7 +569,7 @@
    "1550+1554"
   ],
   "jp": "……答え如何では……斬る！",
-  "en": "...Depending on your answer... I cut you down!",
+  "en": "...Give me the wrong answer... and I'll cut you down!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -595,7 +595,7 @@
    "15CC+15D0"
   ],
   "jp": "新兵時代、訓練中に貴様に受けたこの傷……",
-  "en": "This scar you gave me in training, as recruits...",
+  "en": "You gave me this scar back in recruit training...",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -751,7 +751,7 @@
    "17F0+17F4"
   ],
   "jp": "生まれ変わったのだよ……私は……",
-  "en": "I was reborn, you see... That is what I am...",
+  "en": "I... have been reborn...",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -894,7 +894,7 @@
    "1B2C+1B30"
   ],
   "jp": "……そ、そうなる前に……俺の手で……シンを！",
-  "en": "...B-Before it comes to that...{br}with my own hands... Shin, I'll...!",
+  "en": "...B-Before it comes to that...{br}I'll have to stop Shin myself...!",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -920,7 +920,7 @@
    "1C30+1C34"
   ],
   "jp": "何だ？イシュタル。",
-  "en": "What is it? Ishtar.",
+  "en": "What is it, Ishtar?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
@@ -1024,7 +1024,7 @@
    "1EE0+1EE4"
   ],
   "jp": "シン様の一族に代々伝わる物とか……",
-  "en": "You told me it has been handed down in your family...",
+  "en": "I understand it is a family heirloom...",
   "max": 34,
   "fixed": false,
   "box": "dialogue",

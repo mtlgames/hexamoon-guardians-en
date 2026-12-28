@@ -330,7 +330,7 @@
    "43AC+43B0"
   ],
   "jp": "そうですか？それじゃあお言葉に甘えて……",
-  "en": "Are you sure? Then I will accept your kindness...",
+  "en": "Are you sure? Then I will take you up on that...",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -945,7 +945,7 @@
    "55B4+55B8"
   ],
   "jp": "心を落ち着かせた大地ってのも変な気がするけど。",
-  "en": "A Daichi with a calm heart just feels weird, though.",
+  "en": "Daichi, all calm and serene? That's just weird.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -2134,7 +2134,7 @@
    "7910+7914"
   ],
   "jp": "今日は、針仕事ですから……大地にはちょっと……",
-  "en": "Today is needlework...{br}so for you, Daichi, it may be a little...",
+  "en": "We are sewing today, Daichi...{br}It might be a little difficult for you...",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -2226,7 +2226,7 @@
    "7BBC+7BC0"
   ],
   "jp": "部屋の掃除は進んでるんですか？",
-  "en": "Is the cleaning of your room coming along?",
+  "en": "Have you made any progress cleaning your room?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -2634,7 +2634,7 @@
    "892C+8930"
   ],
   "jp": "荷物持ち、荷物持ち。さ、行こうぜ。",
-  "en": "I'm your bag carrier. C'mon, let's go.",
+  "en": "The bags! I'll carry 'em. C'mon, let's go.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -4430,7 +4430,7 @@
    "B90C+B910"
   ],
   "jp": "先輩！",
-  "en": "Senpai!",
+  "en": "Sen-pai!",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
@@ -4443,7 +4443,7 @@
    "BA18+BA1C"
   ],
   "jp": "先輩、いい顔！もう１枚！",
-  "en": "Senpai, great face! One more!",
+  "en": "Sen-pai, great face! One more!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -4482,7 +4482,7 @@
    "BB20+BB24"
   ],
   "jp": "嫌だな～先輩、仕事ですよ、し・ご・と。",
-  "en": "Oh, pleeease, Senpai, this is work. W-O-R-K.",
+  "en": "Oh, pleeease, Sen-pai, this is work. W-O-R-K.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -4638,7 +4638,7 @@
    "BE48+BE4C"
   ],
   "jp": "いやっほ～！今日の先輩！話わかる～！",
-  "en": "Yahoooo! You're so reasonable today, Senpaiii!",
+  "en": "Yahoooo! You're so reasonable today, Sen-paiii!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",

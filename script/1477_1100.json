@@ -643,7 +643,7 @@
    "2828+282C"
   ],
   "jp": "は、早く……ドル……ガイ……ヤーを……！",
-  "en": "H-Hurry... Call... Dol...gai...yar...!",
+  "en": "H-Hurry... Dol...gai...yar...!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -995,7 +995,7 @@
    "312C+3130"
   ],
   "jp": "みんな……必ず……助け……に……",
-  "en": "Everyone... I will come... and save you... I swear...",
+  "en": "Everyone... I swear... I will... save you...",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -1702,7 +1702,7 @@
    "3F14+3F18"
   ],
   "jp": "うっかりしてました。",
-  "en": "It was just... oops.",
+  "en": "I... I dropped the ball.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -1715,7 +1715,7 @@
    "3F8C+3F90"
   ],
   "jp": "うっかりじゃないだろう！",
-  "en": "'Oops' is no excuse!",
+  "en": "You 'dropped the ball'!?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -1728,7 +1728,7 @@
    "3FA4+3FA8"
   ],
   "jp": "うっかりで済めば八兵衛はいらん！",
-  "en": "If 'oops' were enough, clowns would be out of work!",
+  "en": "Shall I issue you a catcher's mitt!?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -1949,7 +1949,7 @@
    "433C+4340"
   ],
   "jp": "それもうっかりしてまして……",
-  "en": "That was another... oops...",
+  "en": "I dropped the ball on that one, too...",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -1975,7 +1975,7 @@
    "4388+438C"
   ],
   "jp": "うっかりで済むと思っているのかね？",
-  "en": "Do you suppose that 'oops' will settle the matter?",
+  "en": "Do you think 'I dropped the ball' will suffice?",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -2196,7 +2196,7 @@
    "46AC+46B0"
   ],
   "jp": "我が校に延びる３００段もの階段を",
-  "en": "She had to climb three hundred steps",
+  "en": "If she climbed all three hundred steps",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -2209,7 +2209,7 @@
    "46C4+46C8"
   ],
   "jp": "いきなり登ったのでは無理もありますまい。",
-  "en": "on arrival. Small wonder she is exhausted.",
+  "en": "upon arrival, her fatigue is hardly surprising.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -2690,7 +2690,7 @@
    "4F60+4F64"
   ],
   "jp": "彼らの出現を予見していた生徒会長、台場は、",
-  "en": "Daiba, the student council president, foresaw it all.",
+  "en": "Daiba, the student council president, knew",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -2703,7 +2703,7 @@
    "4F78+4F7C"
   ],
   "jp": "はたして何を知るというのか？",
-  "en": "Just how much does he know?",
+  "en": "they were coming. What else does he know?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",

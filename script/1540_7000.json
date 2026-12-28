@@ -175,7 +175,7 @@
    "3CA0+3CA4"
   ],
   "jp": "おう！いや～いいね～この解放感！",
-  "en": "Yeah! Maaan, it's greaaat, this feelin' of freedom!",
+  "en": "Yeah! Maaan, it feels good to be free!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -214,7 +214,7 @@
    "3D68+3D6C"
   ],
   "jp": "当然……サボる！１分でも１秒でも早く",
-  "en": "I'm skippin' it... obviously! I wanna say so long",
+  "en": "Of course I'm... skippin' it! I can't get",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -227,7 +227,7 @@
    "3D80+3D84"
   ],
   "jp": "校舎からオサラバしたい気分だぜ！",
-  "en": "to this buildin' the first second I can!",
+  "en": "outta this school fast enough!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -474,7 +474,7 @@
    "4308+430C"
   ],
   "jp": "将来は教育ママになりそうじゃ～。",
-  "en": "She'll make some kid a drill sergeant of a mooom.",
+  "en": "Her kids had better get straight A's, I tell ya!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -682,7 +682,7 @@
    "47B0+47B4"
   ],
   "jp": "何かいつもと様子が違うみたいね……",
-  "en": "It doesn't sound like her usual self, does it...",
+  "en": "She doesn't sound like herself, does she...?",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -1639,7 +1639,7 @@
    "64F4+64F8"
   ],
   "jp": "多くてさ……つい好奇心を刺激されちゃうの。",
-  "en": "They just tickle my curiosity, you know?",
+  "en": "My curiosity just gets the better of me!",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -1704,7 +1704,7 @@
    "6750+6754"
   ],
   "jp": "ミューズの奴……何で逃げるんだ？",
-  "en": "That Muse... Why's she runnin' away?",
+  "en": "What's with Muse? Why's she runnin' away?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -1717,7 +1717,7 @@
    "6790+6794"
   ],
   "jp": "手に何か持ってたみたいだけど、何かしら？",
-  "en": "She had something in her hand. What was it?",
+  "en": "Looked like she was holding something. What was it?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -2185,7 +2185,7 @@
    "7478+747C"
   ],
   "jp": "そうよ、トライアースには私達ヘキサムーンの",
-  "en": "That's right. Tri-Earth might have things that",
+  "en": "That's right. Some things here on Tri-Earth",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -2198,7 +2198,7 @@
    "7490+7494"
   ],
   "jp": "人間には合わない物があるのかもしれないし……",
-  "en": "don't agree with us people of Hexamoon...",
+  "en": "might not agree with those of us from Hexamoon...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -2796,7 +2796,7 @@
    "82A4+82A8"
   ],
   "jp": "わわわ、冗談じゃ、冗談～！",
-  "en": "Wawawa, just a joke, a jooooke!",
+  "en": "Whoa, whoa! I was jokin'! Just jokin'!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -2900,7 +2900,7 @@
    "84BC+84C0"
   ],
   "jp": "うふっ、お肌にいい温泉にでもゆっくりつかれば",
-  "en": "Ohoho. A nice long soak in a good hot spring",
+  "en": "Ohoho. A nice long soak in a hot spring",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -2913,7 +2913,7 @@
    "84D4+84D8"
   ],
   "jp": "イチコロでしょうけどね。",
-  "en": "would clear that right up, though.",
+  "en": "that's good for your skin would clear it right up.",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -2952,7 +2952,7 @@
    "8620+8624"
   ],
   "jp": "あら？あんた達温泉も知らないの？",
-  "en": "My, my. You girls don't even know hot springs?",
+  "en": "My, my. You've never even heard of hot springs?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -3602,7 +3602,7 @@
    "9680+9684"
   ],
   "jp": "え……えぇ……そうね。",
-  "en": "Y... Yes... That is so.",
+  "en": "Y... Yes... I suppose so.",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -3953,7 +3953,7 @@
    "9F98+9F9C"
   ],
   "jp": "前回の戦闘でロストガーディアンは出揃った。",
-  "en": "In the last battle, every Lost Guardian appeared.",
+  "en": "By the end of the last battle, we had seen",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -3966,7 +3966,7 @@
    "9FB0+9FB4"
   ],
   "jp": "しかもその内の５体は我々が有している。",
-  "en": "What is more, five of them are in our hands.",
+  "en": "every Lost Guardian. Five are now in our hands.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -4444,7 +4444,7 @@
    "AE48+AE4C"
   ],
   "jp": "何の話してたんですか？先輩？",
-  "en": "What were you talking about, Senpai?",
+  "en": "What were you talking about, Sen-pai!?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -4496,7 +4496,7 @@
    "AFC0+AFC4"
   ],
   "jp": "それで、その話をよ。",
-  "en": "is gonna be a hot spring. We were talkin' about it.",
+  "en": "is at a hot spring. We were talkin' about it.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -4691,7 +4691,7 @@
    "B528+B52C"
   ],
   "jp": "そうやって俺達を油断させておいて……",
-  "en": "You're not just tryin' to lull us into...",
+  "en": "You're just tryin' to get us to drop our guard...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -4756,7 +4756,7 @@
    "B650+B654"
   ],
   "jp": "もう、先輩ったら、ホント失礼しちゃうな～。",
-  "en": "Honestly, Senpai, how ruuude!",
+  "en": "Oh, Sen-pai! How ruuude!",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -5123,7 +5123,7 @@
    "C0F4+C0F8"
   ],
   "jp": "嫌だと言って、おとなしく帰る男じゃあるまい？",
-  "en": "You are not a man to leave quietly{br}if I say I do mind, are you?",
+  "en": "Even if I said no, you would hardly{br}go away quietly, would you?",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -5357,7 +5357,7 @@
    "C668+C66C"
   ],
   "jp": "いや、クロスロード鉄鋼兵団、鬼の指揮官にしては",
-  "en": "For the demon commander of the Crossroads Steel Corps,",
+  "en": "Awfully kind words for the tough-as-nails",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -5370,7 +5370,7 @@
    "C680+C684"
   ],
   "jp": "ずいぶん優しい言葉をかけてくれるじゃないか？",
-  "en": "those are awfully kind words, aren't they?",
+  "en": "commander of the Crossroads Steel Corps, eh?",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -5435,7 +5435,7 @@
    "C890+C894"
   ],
   "jp": "……俺ではグチの相手にもならんか。",
-  "en": "...I guess I'm no good even for griping to.",
+  "en": "...You can't even vent to an old friend?",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -5513,7 +5513,7 @@
    "C9F8+C9FC"
   ],
   "jp": "あったのだ？『硬直した体制の再構築』？",
-  "en": "'Rebuilding a rigid order'? Did we not simply",
+  "en": "'Reforming a stagnant system'? Did we not simply",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -5786,7 +5786,7 @@
    "CF08+CF0C"
   ],
   "jp": "いい性格だな。",
-  "en": "What a fine character you have.",
+  "en": "You're a real piece of work.",
   "max": 14,
   "fixed": false,
   "box": "dialogue",

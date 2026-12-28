@@ -18,7 +18,7 @@
    "2008+200C"
   ],
   "jp": "……はぁ、貴重な休みを寝て過ごしちまった。",
-  "en": "...Haah, I slept my whole precious day off away.",
+  "en": "...Man, I slept through my precious day off.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -557,7 +557,7 @@
    "2B94+2B98"
   ],
   "jp": "な、なんでってよ……",
-  "en": "Wh-Why not, you ask...",
+  "en": "Wh-Why not...? Well, uh...",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -908,7 +908,7 @@
    "3208+320C"
   ],
   "jp": "たとえ相手が豪腕ディアナとはいえ、",
-  "en": "Diana may be the strongest arm around,",
+  "en": "Diana may have arms of steel,",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -1493,7 +1493,7 @@
    "3D2C+3D30"
   ],
   "jp": "はい、それでは男子と女子でペアを組んで～。",
-  "en": "All right, boys and girls, let's form pairs!",
+  "en": "All right, one boy and one girl per pair!",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -1637,7 +1637,7 @@
    "4094+4098"
   ],
   "jp": "あねご～！あっしと生涯のデュエットを！",
-  "en": "Bosss! Sing the duet of a lifetime with me!",
+  "en": "Bosss! Be my duet partner for life!",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -2257,7 +2257,7 @@
    "4D80+4D84"
   ],
   "jp": "何をするのか……その……",
-  "en": "What it is that we will do... um...",
+  "en": "Um... I am not quite sure...",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -2270,7 +2270,7 @@
    "4D98+4D9C"
   ],
   "jp": "よ、よく……わからないんですけど……",
-  "en": "I... I do not really... understand, but...",
+  "en": "wh-what we are supposed to do, but...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -2590,7 +2590,7 @@
    "54E0+54E4"
   ],
   "jp": "あたいと大地が組めば敵はな～い！",
-  "en": "With you and me together, Daichi,{br}we'll have no enemies left!",
+  "en": "Team up with me, Daichi,{br}and no enemy stands a chance!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -3332,7 +3332,7 @@
    "65B8+65BC"
   ],
   "jp": "……疲れたわね～。",
-  "en": "...I'm exhausteddd.",
+  "en": "...I'm sooo tired.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",

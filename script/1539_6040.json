@@ -161,7 +161,7 @@
    "2DB8+2DBC"
   ],
   "jp": "こっちに来て俺を勇気づけてはくれないか？",
-  "en": "Won't you come over here and give me courage?",
+  "en": "Care to come over here and steady my nerves?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -357,7 +357,7 @@
    "3388+338C"
   ],
   "jp": "何に乗ってもダメよ！",
-  "en": "It's no use, whatever we ride!",
+  "en": "We won't make it no matter what we take!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -409,7 +409,7 @@
    "348C+3490"
   ],
   "jp": "やっぱり臨海学校に参加するのは",
-  "en": "Maybe it was askin' too much after all,",
+  "en": "Maybe comin' to seaside school",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -422,7 +422,7 @@
    "34A4+34A8"
   ],
   "jp": "無理があったかの～。",
-  "en": "us comin' along to seaside school...",
+  "en": "was a bit of a stretch after all, eh?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -461,7 +461,7 @@
    "3574+3578"
   ],
   "jp": "……手って言われてもぉ。",
-  "en": "...Some way, he saaays...",
+  "en": "...Some way? Like whaaat?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -552,7 +552,7 @@
    "3834+3838"
   ],
   "jp": "……やらなきゃ、セレンを助けてあげられない。",
-  "en": "...If I don't, we can't save Selene.",
+  "en": "...If Lu doesn't, we can't save Selene.",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -923,7 +923,7 @@
    "3F9C+3FA0"
   ],
   "jp": "せ……先輩達は？",
-  "en": "Wh... Where did my senpais go?",
+  "en": "Wh... Where'd Sen-pai and the others go?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -1575,7 +1575,7 @@
    "4F3C+4F40"
   ],
   "jp": "やるかミューズ？",
-  "en": "Shall we do it, Muse?",
+  "en": "Wanna give it a shot, Muse?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -2356,7 +2356,7 @@
    "642C+6430"
   ],
   "jp": "ペンテウスと水中戦用の敵か。",
-  "en": "Pentheus, plus an enemy built for underwater...",
+  "en": "Pentheus and a unit built for underwater combat.",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -3189,7 +3189,7 @@
    "73E8+73EC"
   ],
   "jp": "あ……し……音？",
-  "en": "Ah... A... sound?",
+  "en": "F... Footsteps?",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
@@ -3527,7 +3527,7 @@
    "7918+791C"
   ],
   "jp": "失態は刺し違えてでも取り戻してみせる！！",
-  "en": "I shall redeem this blunder, even if I must{br}take them down with me!!",
+  "en": "I shall atone for my failure, even if I must{br}take them down with me!!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -3605,7 +3605,7 @@
    "7A4C+7A50"
   ],
   "jp": "……任せてちょうだいって。",
-  "en": "...Just leave it to me, I tell you.",
+  "en": "...Just leave it to me, okay?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -4762,7 +4762,7 @@
    "9860+9864"
   ],
   "jp": "料理には料理長が手を出させてくれないので……",
-  "en": "The Head Chef will not let me touch the cooking...",
+  "en": "The Head Chef will not let me do any cooking...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -4918,7 +4918,7 @@
    "9C58+9C5C"
   ],
   "jp": "謎と神秘に満ちたトライアースの料理をぜひ！",
-  "en": "Oh, do let us try the cuisine of Tri-Earth,{br}so full of riddles and mystery!",
+  "en": "I've just got to sample the mysteries{br}of Tri-Earth cuisine!",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -5036,7 +5036,7 @@
    "A0A4+A0A8"
   ],
   "jp": "目標！臨海学校が終るまでに各自１０品",
-  "en": "Your goal! By the end of seaside school, each of",
+  "en": "Your goal! By the end of seaside school,",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -5049,7 +5049,7 @@
    "A0BC+A0C0"
   ],
   "jp": "レパートリーを持つこと！",
-  "en": "you will have a repertoire of ten dishes!",
+  "en": "each of you will know how to make ten dishes!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",

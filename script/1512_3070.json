@@ -274,7 +274,7 @@
    "2584+2588"
   ],
   "jp": "きっと気持ちが伝わったんです。",
-  "en": "I am sure your feelings reached her.",
+  "en": "I am sure she knows how much you care.",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -287,7 +287,7 @@
    "261C+2620"
   ],
   "jp": "べ、別に、良くしたってつもりはねぇんだけどな。",
-  "en": "I-It's not like I was tryin' to be good to ya.",
+  "en": "I-I didn't think I'd done anythin' special.",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -512,7 +512,7 @@
    "2C10+2C14"
   ],
   "jp": "ヘキサムーンのお料理……",
-  "en": "With the cooking of Hexamoon...",
+  "en": "I will treat you to a feast...",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -525,7 +525,7 @@
    "2C28+2C2C"
   ],
   "jp": "一杯ごちそうしますからね。",
-  "en": "I will treat you to a whole feast of it.",
+  "en": "with all sorts of dishes from Hexamoon.",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -1086,7 +1086,7 @@
    "4C10+4C14"
   ],
   "jp": "おめぇだから不安なんだよ……",
-  "en": "It's 'cause it's you that I'm worried...",
+  "en": "You're the reason I'm worried...",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -1533,7 +1533,7 @@
    "3B6C+3B70"
   ],
   "jp": "大体ミューズは……異せか……じゃなかった……",
-  "en": "Besides, Muse is an other wor... I mean...",
+  "en": "Besides, Muse is from another wor... I mean...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -1547,7 +1547,7 @@
    "541C+5420"
   ],
   "jp": "留学生だぞ？ンなこと考えたって仕方ね～だろ。",
-  "en": "an exchange student!{br}No point in thinkin' about that stuff.",
+  "en": "she's an exchange student!{br}No point in thinkin' about that stuff.",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -1999,7 +1999,7 @@
    "4448+444C"
   ],
   "jp": "みんな……って、他のプリンセス達とか？",
-  "en": "All... You mean with the other princesses?",
+  "en": "By 'we'... you mean the other princesses?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -2025,7 +2025,7 @@
    "4498+449C"
   ],
   "jp": "さぞかし騒いだこったろうな……おまえは。",
-  "en": "Bet it was one hell of a racket...{br}on your end, anyway.",
+  "en": "Bet you made one hell of a racket...{br}You did, anyway.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -2129,7 +2129,7 @@
    "45D0+45D4"
   ],
   "jp": "怒るな……ったく単純な奴だぜ。",
-  "en": "so don't get mad... Sheesh, what a simple girl.",
+  "en": "so don't get mad... Man, you're easy to read.",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -2741,7 +2741,7 @@
    "539C+53A0"
   ],
   "jp": "生徒会にディアナの世話を頼まれてるだけだよ！",
-  "en": "The student council asked me to look after Diana!",
+  "en": "I'm just lookin' after Diana for the council!",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -2767,7 +2767,7 @@
    "5404+5408"
   ],
   "jp": "大体ディアナは……異せか……じゃなかった……",
-  "en": "Besides, Diana is an other wor... I mean...",
+  "en": "Besides, Diana's from another wor... I mean...",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -3185,7 +3185,7 @@
    "5DD0+5DD4"
   ],
   "jp": "なんか……いっつも面倒かけてよ～。",
-  "en": "It's like... I'm always puttin' you to trouble.",
+  "en": "It's just... I'm always givin' you grief.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -3625,7 +3625,7 @@
    "64D8+64DC"
   ],
   "jp": "……面目ねぇ。",
-  "en": "...I owe ya one.",
+  "en": "...Man, I've got no excuse.",
   "max": 14,
   "fixed": false,
   "box": "dialogue",

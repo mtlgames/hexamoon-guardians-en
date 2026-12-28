@@ -31,7 +31,7 @@
    "3374+3378"
   ],
   "jp": "今日のホームルームは１学期の学年委員を決める。",
-  "en": "Today we're picking class representatives!",
+  "en": "Let's pick our first-term class representatives!",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -264,7 +264,7 @@
    "45F4+45F8"
   ],
   "jp": "学校生活とか行事とかの世話をする係ってトコか？",
-  "en": "I guess it's the person who takes care of{br}school life and events and stuff?",
+  "en": "I guess they help out with everyday stuff{br}at school and help run events?",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -603,7 +603,7 @@
    "3C34+3C38"
   ],
   "jp": "……私、イインのお仕事させていただきます！",
-  "en": "...Please allow me to take on the work{br}of a representative!",
+  "en": "...Please allow me to take on the work{br}of a 'representative'!",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -710,7 +710,7 @@
    "4974+4978"
   ],
   "jp": "留学生である彼女にここまで言わせて、",
-  "en": "You let an exchange student go this far,",
+  "en": "An exchange student has to beg to help,",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -724,7 +724,7 @@
    "498C+4990"
   ],
   "jp": "諸君らは恥ずかしくないのか～！？",
-  "en": "and you're not ashamed of yourselveees!?",
+  "en": "and you're not ashamed of yourselves!?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -953,7 +953,7 @@
    "3FD4+3FD8"
   ],
   "jp": "下心丸出しじゃねぇか！！",
-  "en": "Their ulterior motives are hangin' right out!!",
+  "en": "Oh, c'mon! They're all just after Muse!!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -1332,7 +1332,7 @@
    "46EC+46F0"
   ],
   "jp": "我等が平和を脅かす行事！試験！罰当番！",
-  "en": "Our peace is under threat! Events! Exams! Detention!",
+  "en": "Threats to our peace! Events! Exams! Extra duty!",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -1410,7 +1410,7 @@
    "479C+47A0"
   ],
   "jp": "いくらディアナが……",
-  "en": "Not even Diana would...",
+  "en": "Even Diana can't be...",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -1436,7 +1436,7 @@
    "47EC+47F0"
   ],
   "jp": "単純……だからって……？",
-  "en": "She's simple... But this simple...?",
+  "en": "...that gullible... can she?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -1866,7 +1866,7 @@
    "4EEC+4EF0"
   ],
   "jp": "それでなくてたって、手のかかるのを３人も",
-  "en": "Besides, I've already got three handfuls",
+  "en": "Besides, I've got three people to look after,",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -1879,7 +1879,7 @@
    "4F04+4F08"
   ],
   "jp": "面倒みなきゃいけないんだもん。",
-  "en": "that I need to look after.",
+  "en": "and every one's a handful!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -1892,7 +1892,7 @@
    "4F2C+4F30"
   ],
   "jp": "３人？ミューズとディアナで２人だろ？",
-  "en": "Three? Muse and Diana makes two, right?",
+  "en": "Three? Muse and Diana make two, right?",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -2637,7 +2637,7 @@
    "5AD0+5AD4"
   ],
   "jp": "水臭い話は抜きじゃ。",
-  "en": "No need to be a stranger with me.",
+  "en": "Come now, lad. You can tell me.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -2754,7 +2754,7 @@
    "5D20+5D24"
   ],
   "jp": "おぬし……何か悪さをして、",
-  "en": "You didn't... do somethin' bad, did you,",
+  "en": "Did you... get up to some mischief,",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -2767,7 +2767,7 @@
    "5D38+5D3C"
   ],
   "jp": "それをネタに脅されとるんじゃないのか？",
-  "en": "and now they're blackmailin' you with it?",
+  "en": "and now they're blackmailin' you over it?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -3274,7 +3274,7 @@
    "6758+675C"
   ],
   "jp": "フェミニストと言うんじゃ～。",
-  "en": "The word is 'chivalrous,' I tell ya.",
+  "en": "That's 'gentleman' to you, lad!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -3483,7 +3483,7 @@
    "7288+728C"
   ],
   "jp": "先に上がっといて何抜かしやがる！",
-  "en": "You're already out, so shut your trap!",
+  "en": "You went out first! Look who's talkin'!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -4367,7 +4367,7 @@
    "793C+7940"
   ],
   "jp": "いけませんな～大事な授業を放り出しては。",
-  "en": "One mustn't throw away one's precious lessons.",
+  "en": "One must never neglect one's studies.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -4549,7 +4549,7 @@
    "7BD0+7BD4"
   ],
   "jp": "大地も入りませんか？",
-  "en": "Will you not join us, Daichi?",
+  "en": "Would you like to join us, Daichi?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
@@ -4679,7 +4679,7 @@
    "7F04+7F08"
   ],
   "jp": "え？し、しおがつ？……えっと……",
-  "en": "Huh? Y-Yew Near's? ...Let me see...",
+  "en": "Huh? 'Y-Yew Near's'? ...Let me see...",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -4835,7 +4835,7 @@
    "8230+8234"
   ],
   "jp": "トライアースにも学校にも……決まりってのが",
-  "en": "Tri-Earth, school, all of it... there're just",
+  "en": "Tri-Earth's got way too many rules,",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -4848,7 +4848,7 @@
    "8248+824C"
   ],
   "jp": "多すぎるよ。なんて面倒くさい世界なんだ！",
-  "en": "too many rules. What a pain of a world!",
+  "en": "and so does school! This world's such a pain!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
@@ -5194,7 +5194,7 @@
    "8970+8974"
   ],
   "jp": "これ以上、つまんない心配させたくないからね……",
-  "en": "I don't wanna give 'em any more dumb worries...",
+  "en": "I don't wanna make 'em worry over nothin'...",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -5472,7 +5472,7 @@
    "9038+903C"
   ],
   "jp": "ディ、ディアナ！……錯乱しないで！",
-  "en": "D-Diana! ...Do not lose your mind!",
+  "en": "D-Diana! ...Please, calm down!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",

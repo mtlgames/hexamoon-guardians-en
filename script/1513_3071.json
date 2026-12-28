@@ -44,7 +44,7 @@
    "BD0+BD4"
   ],
   "jp": "この間はどうも……先輩！",
-  "en": "Hello again after the other day... Senpai!",
+  "en": "Thanks for the other day... Sen-pai!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -202,7 +202,7 @@
    "F2C+F30"
   ],
   "jp": "……はじめまして先輩。",
-  "en": "...Pleased to meet you, Senpai.",
+  "en": "...Pleased to meet you, Sen-pai!",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
@@ -514,7 +514,7 @@
    "1404+1408"
   ],
   "jp": "これ……何なんですか？先輩……",
-  "en": "What... could this be? Senpai...",
+  "en": "What... is this, Sen-pai...?",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
@@ -540,7 +540,7 @@
    "1488+148C"
   ],
   "jp": "先輩、何かを知ってるんじゃないですか？",
-  "en": "Senpai, don't you know something about it?",
+  "en": "Sen-pai, you know something about this, right?",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -907,7 +907,7 @@
    "1C78+1C7C"
   ],
   "jp": "さぁ！先輩本当のことを教えて下さい！",
-  "en": "Come on! Tell me the truth, Senpai!",
+  "en": "Come on! Tell me the truth, Sen-pai!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -972,7 +972,7 @@
    "1DAC+1DB0"
   ],
   "jp": "校内に残っている生徒は、慌てず先生か生徒会の",
-  "en": "If you are still in the building, please stay calm",
+  "en": "Students on campus, stay calm and stay put",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -985,7 +985,7 @@
    "1DC4+1DC8"
   ],
   "jp": "指示があるまでその場で待機して下さい。",
-  "en": "and wait for a teacher or the student council.",
+  "en": "until a teacher or the council gives the word.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -1050,7 +1050,7 @@
    "1FD4+1FD8"
   ],
   "jp": "火災警報は我々のカモフラージュだ。",
-  "en": "The fire alarm is camouflage on our part.",
+  "en": "We sounded the fire alarm as a diversion.",
   "max": 34,
   "fixed": false,
   "box": "dialogue",

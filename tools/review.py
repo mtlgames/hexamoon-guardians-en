@@ -33,7 +33,7 @@ def rows(text):
 
 def review(kind, source, spec):
     report = source.with_suffix(".md") if kind == "batch" else ROOT / "work/qa/story/reports" / f"{source.stem}.md"
-    if report.exists() and report.stat().st_mtime > source.stat().st_mtime:
+    if report.exists() and report.stat().st_size and report.stat().st_mtime > source.stat().st_mtime:
         return source.stem, "kept"
     report.parent.mkdir(parents=True, exist_ok=True)
     text = source.read_text(encoding="utf-8")

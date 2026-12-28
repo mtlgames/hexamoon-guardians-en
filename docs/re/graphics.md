@@ -2,7 +2,15 @@
 
 Survey of 2026-12-28: all 1,307 distinct TIMs in the unpacked archive (`tools/gfx_survey.py`; the numbers below
 are rows of its `index.tsv`, which names the files holding each image) and both discs' movies
-(`tools/movie_sheets.py`). Status column: phases 6-8 fill it. D5: translate all of it.
+(`tools/movie_sheets.py`). D5: translate all of it.
+
+**Status (phase 6, 2026-12-28):** every row below is redrawn. The words, places and fonts are in `gfx/*.json`
+(`tools/gfx.py`), the name plates (88) in `gfx/plates.txt` and the "From File" tag (1253) in `tools/gfx_plates.py`; both
+tools write whole TIM files to `build/gfx/` for the build to import, under the name of every identical copy in the
+archive. Six pictures stay Japanese, with the reason in `gfx/rooms.json`: 615 and 623 (a calligraphy scroll cut in half by the
+edge of the picture), 641, 646, 651 and 659 (half a letter in a fold of the cow costume). `tools/phase6_check.py` compares the
+rows of this table with the specs. Also seen while drawing: 334's speech bubble 2割 (now 20%), and a half-folded pennant in
+348 with two broken strokes, no readable letter.
 
 ## Images
 
@@ -32,8 +40,9 @@ are rows of its `index.tsv`, which names the files holding each image) and both 
 | 348 | 祭 | festival booth sign | Festival |
 | 545 | 更(衣室) | changing booth sign | Changing Room |
 | 960, 1044 | ホータイ · ガンマへ あばよ | bandage roll label, note tied to a bat | Bandage · So long, Gamma |
-| 577, 803, 615, 623 | 男 · 月光… | calligraphy scrolls | background art |
-| 641, 646, 651, 659 | ド (uncertain) | red mark in a gag cel | sound effect |
+| 577, 803 | 男 | Daichi's calligraphy poster (his "I'm a man!") | MAN |
+| 615, 623 | 月光… | half-visible calligraphy scroll | kept |
+| 641, 646, 651, 659 | ド (uncertain) | red mark in a gag cel | kept |
 
 Background lettering too small to read (classroom notice boards 154, 234, 252, 253, 432, 433, 770; ice-cream
 shop menu 466; bus plate 588; banners 1038; booklet 1113): no legible Japanese to translate.
@@ -52,7 +61,16 @@ All 61 distinct movies viewed (one frame every 2 s); both discs' copies of the s
 
 Other lettering is English or decorative (computer screens, company logos).
 
-Speech in the movies has not been surveyed (no speech-to-text installed). Phase 6 has to list which movies have
-spoken lines and subtitle them (skill default for voiced FMVs).
+The brush kanji of MOV00021 are spoken as they appear and stay as art under the subtitles "Final Demon Battle..." and "Dragon
+God Slash!". The kana line of MOV99999 repeats the English logo above it (decisions.md D12).
+
+### Speech
+
+`script/movies.tsv` holds the 59 spoken lines of 21 movies: start and end in seconds, speaker (read off the frames), how
+sure the hearing is, Japanese, English. Source: `tools/transcribe.py` (two speech models over the whole movies, one again on
+10 s windows), then short crops of every doubtful spot. All 61 movies were transcribed; the others hold music, effects
+and wordless shouts only. "ご視聴ありがとうございました", "お疲れ様でした" and "ごめん" are the models' inventions in silence. Rows marked
+"likely" were heard clearly by one model only, or completed from the picture and the script's spelling of an attack.
+Putting the subtitles on screen is phase 7 (`docs/status.md`).
 
 The executable holds no TIM images.

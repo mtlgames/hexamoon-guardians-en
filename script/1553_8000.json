@@ -292,7 +292,7 @@
    "3178+317C"
   ],
   "jp": "知らずとも……気付いてはいたのでしょうね。",
-  "en": "She may not have known...{br}but I do believe she had noticed.",
+  "en": "She may not have known for certain...{br}but I do believe she suspected as much.",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -1185,7 +1185,7 @@
    "4488+448C"
   ],
   "jp": "夏場の温泉旅館なんてヒマなんだから。",
-  "en": "A hot spring inn's got nothing to do{br}in summer, anyway.",
+  "en": "Summer's the slow season for hot spring inns.",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
@@ -1419,7 +1419,7 @@
    "4D8C+4D90"
   ],
   "jp": "あなたはご存じのはずです！",
-  "en": "You must know it already!",
+  "en": "Surely you know who is among them!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
@@ -1432,7 +1432,7 @@
    "4DA4+4DA8"
   ],
   "jp": "あの中に姫が、ミューズ姫がいらっしゃることを！",
-  "en": "That the princess, that Princess Muse{br}is among them!",
+  "en": "The princess... Princess Muse herself!",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -1783,7 +1783,7 @@
    "56DC+56E0"
   ],
   "jp": "あの山で、出会ったあの子とこの夏は……",
-  "en": "Up in those hills, that girl I met and I,{br}this summer, we...",
+  "en": "That girl I met up in the mountains...{br}This summer, she and I...",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -2238,7 +2238,7 @@
    "5FCC+5FD0"
   ],
   "jp": "知らぬ者においそれと素性は明かせない。",
-  "en": "I do not lightly reveal myself to strangers.",
+  "en": "I do not readily tell strangers who I am.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
@@ -2342,7 +2342,7 @@
    "6118+611C"
   ],
   "jp": "相応の覚悟を決めて来ることです。",
-  "en": "come with the proper resolve.",
+  "en": "be prepared for the consequences.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -2408,7 +2408,7 @@
    "62F4+62F8"
   ],
   "jp": "うかつに私の背中に立たないこと。",
-  "en": "Do not carelessly stand behind me.",
+  "en": "Think twice before stepping behind me.",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
@@ -2931,7 +2931,7 @@
    "6F10+6F14"
   ],
   "jp": "今日の３時から生徒会室で、忘れないようにね。",
-  "en": "It's at three today in the council room.{br}Don't forget, okay?",
+  "en": "It's at three today in the student council room.{br}Don't forget, okay?",
   "max": 44,
   "fixed": false,
   "box": "dialogue",
@@ -3308,7 +3308,7 @@
    "7888+788C"
   ],
   "jp": "怒り爆発させる場面じゃない？",
-  "en": "and blow his top right about now.",
+  "en": "and blow your top right about now?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
@@ -3451,7 +3451,7 @@
    "7B98+7B9C"
   ],
   "jp": "女子の実行委員はまだ決まってないみたいだから、",
-  "en": "They still haven't picked the girls' member,",
+  "en": "Looks like the girls still need a representative,",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -3516,7 +3516,7 @@
    "7E38+7E3C"
   ],
   "jp": "そういや、女子の実行委員を選ぶんだっけか？",
-  "en": "Come to think of it, I gotta pick the girls' member?",
+  "en": "Oh yeah, I gotta pick the girls' representative?",
   "max": 42,
   "fixed": false,
   "box": "dialogue",
@@ -3581,7 +3581,7 @@
    "8024+8028"
   ],
   "jp": "で、女子の委員はミューズどうかなって思って……",
-  "en": "So I thought of you for the girls' member, Muse...",
+  "en": "So, Muse, how about representing the girls...?",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
@@ -3984,7 +3984,7 @@
    "8A84+8A88"
   ],
   "jp": "よっしゃ、じゃあ行くか？",
-  "en": "All right, shall we go?",
+  "en": "All right, ready to roll?",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
@@ -4323,7 +4323,7 @@
    "9284+9288"
   ],
   "jp": "ルーとセレンは１年Ｃ組代表で～す！",
-  "en": "Lu and Selene are the reps for Class 1-C!",
+  "en": "Lu and Selene are Class 1-C's representatives!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
@@ -4869,7 +4869,7 @@
    "A144+A148"
   ],
   "jp": "バ、バカヤロ！",
-  "en": "D-Dummy!",
+  "en": "Y-You idiot!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
