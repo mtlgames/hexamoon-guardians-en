@@ -11,6 +11,14 @@ import insert
 import latin
 
 
+def test_repack_moves_pictures_and_rewrites_the_index():
+    head = struct.pack("<IIIIII", 3 << 16, 0, 1, 24, 2, 32)
+    record = head + b"aaaaaa\0\0" + b"bbbb"
+    out = insert.repack(record, [(24, 6, b"AAAAAAA"), (32, 4, None)])
+    assert len(out) == len(record) + 0 and out[24:31] == b"AAAAAAA" and out[32:36] == b"bbbb"
+    assert struct.unpack_from("<II", out, 16) == (2, 32)
+
+
 def test_optimal_parse_round_trips_and_is_no_longer_than_greedy():
     far = bytes(range(256)) * 2 + b"XqrY" + bytes(900) + b"ZqrW"  # "qr" alone repeats, 904 bytes back
     data = far + bytes((n * 7 + n // 11) % 13 for n in range(3000))

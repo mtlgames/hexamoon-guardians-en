@@ -203,16 +203,39 @@ def pictures(data):
         else:
             assert len(old) == len(new), path.name
             out[i] = new
-    for (i, at, length), new in inside:
-        record = bytearray(out.get(i, archive.raw(data, index[i])))
-        old = archive.raw(data, index[i])[at:at + length]
-        packed = ike.compress(new, old, room=length)
-        assert len(ike.decompress(old)) == len(new)
-        if len(packed) > length:
-            raise ValueError(f"record {i} at {at:X}: the picture packs to {len(packed)} bytes, {length} there")
-        record[at:at + length] = packed.ljust(length, b"\0")
+    for i in sorted({site[0] for site, _ in inside}):
+        original = archive.raw(data, index[i])
+        streams = {}  # offset: (length there, our packed stream)
+        for (record, at, length), new in inside:
+            if record == i:
+                old = original[at:at + length]
+                assert len(ike.decompress(old)) == len(new)
+                streams[at] = length, ike.compress(new, old, room=length)
+        record = bytearray(out.get(i, original))
+        if all(len(packed) <= length for length, packed in streams.values()):
+            for at, (length, packed) in streams.items():
+                record[at:at + length] = packed.ljust(length, b"\0")
+        else:
+            every = sorted({(at, length) for p in nested.values() for r, at, length in p if r == i})
+            record = repack(record, [(at, length, streams.get(at, (0, None))[1]) for at, length in every])
         out[i] = bytes(record)
     return out
+
+
+def repack(record, streams):
+    """A record that is an index of (number, offset) pairs and then its pictures, 4-byte aligned (the credits,
+    record 3579), with [(offset, length, new packed stream or None)] laid out again. The record keeps its length."""
+    for k, (at, _, _) in enumerate(streams, 1):
+        if struct.unpack_from("<II", record, 8 * k) != (k, at):
+            raise ValueError(f"a picture at {at:X} does not fit where it is, and the record has no index of it")
+    out = bytearray(record[:streams[0][0]])
+    for k, (at, length, packed) in enumerate(streams, 1):
+        out += bytes(-len(out) % 4)
+        struct.pack_into("<I", out, 8 * k + 4, len(out))
+        out += record[at:at + length] if packed is None else packed
+    if len(out) > len(record):
+        raise ValueError(f"the pictures of the record need {len(out)} bytes, {len(record)} there")
+    return out.ljust(len(record), b"\0")
 
 
 def draw():
@@ -220,7 +243,7 @@ def draw():
     if GFX.exists():
         for path in GFX.glob("*.bin"):
             path.unlink()
-    for tool in ("gfx.py", "gfx_plates.py", "gfx_battle.py"):
+    for tool in ("gfx.py", "gfx_plates.py", "gfx_battle.py", "gfx_credits.py"):
         subprocess.run([sys.executable, "-X", "utf8", ROOT / "tools" / tool], cwd=ROOT, check=True)
 
 

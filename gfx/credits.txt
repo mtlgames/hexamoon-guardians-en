@@ -1,0 +1,318 @@
+# Ending credits (tools/gfx_credits.py): 320x240 cards inside record 3579. "@picture" starts a card; each line is
+# x, y, anchor (l/m/r), size and English, x and y in half pixels of the card. Readings are Hepburn (decisions D2).
+@8147
+310	252	r	26	Daichi Godo :
+326	252	l	26	Kenichi Suzumura
+310	306	r	26	Muse :
+326	306	l	26	Yukiko Mitsunaka
+310	410	r	26	Mutsumi Hazuki :
+326	410	l	26	Yuka Imai
+@8148
+310	202	r	26	Diana :
+326	202	l	26	Yumi Kakazu
+310	254	r	26	Artemis :
+326	254	l	26	Satsuki Yukino
+310	306	r	26	Lune :
+326	306	l	26	Naoko Takano
+310	360	r	26	Selene :
+326	360	l	26	Maria Yamamoto
+310	412	r	26	Kaguya :
+326	412	l	26	Kikuko Inoue
+@8149
+310	204	r	26	Shin :
+326	204	l	26	Yasunori Matsumoto
+310	256	r	26	Ishtar :
+326	256	l	26	Akiko Hiramatsu
+310	308	r	26	Urania :
+326	308	l	26	Takeharu Onishi
+310	412	r	26	Va-Hara :
+326	412	l	26	Norio Wakamoto
+@8150
+310	256	r	26	Mitsuru Daiba :
+326	256	l	26	Nobuo Tobita
+310	308	r	26	Yayoi Ashiura :
+326	308	l	26	Junko Noda
+310	360	r	26	Genjiro Iwama :
+326	360	l	26	Masaki Aizawa
+310	412	r	26	Hitomi Yagi :
+326	412	l	26	Atsuko Enomoto
+@8151
+310	154	r	26	Kama-sensei :
+326	154	l	26	Takuma Suzuki
+310	204	r	26	Jersey :
+326	204	l	26	?
+310	256	r	26	Kyuzo :
+326	256	l	26	Hiroyuki Yoshino
+310	308	r	26	Kotani :
+326	308	l	26	Shinichi Nakamura
+310	360	r	26	Yagami :
+326	360	l	26	Akinori Sudo
+310	412	r	26	Inukuma :
+326	412	l	26	Hiroshi Iida
+@8153
+374	96	r	25	Producer
+626	130	r	26	Yasushi Watanabe
+374	192	r	25	Original Plan & Storyboards
+626	224	r	26	Atsuhiko Sugita
+320	256	r	25	Character Design /
+374	288	r	25	Event Art Direction
+626	320	r	26	Noritaka Suzuki
+312	352	r	25	Design Work
+374	384	r	25	Supervisor
+626	416	r	26	Kazuki So
+@8154
+376	224	r	25	Composition & Setting Research
+626	258	r	26	Akira Tanizaki
+376	320	r	25	Screenplay
+626	354	r	26	Toshizo Nemoto
+626	386	r	26	Shunpei Narai
+626	418	r	26	Kuniharu Miyake
+@8155
+374	224	r	25	Opening /
+376	256	r	25	Battle Movie Director
+626	288	r	26	Yasuchika Nagaoka
+374	352	r	25	Face Animation /
+376	384	r	25	Story Movie Director
+626	416	r	26	Jun Kawagoe
+@8156
+374	160	r	25	Game Director
+626	192	r	26	Kuniharu Miyake
+374	256	r	25	Planner
+626	290	r	26	Kunihiko Kimura
+374	352	r	25	Programmers
+626	386	r	26	Jun Masui
+626	418	r	26	Mitsugu Hara
+@8157
+374	224	r	25	Graphics
+626	256	r	26	Daigoro Kikuta
+626	288	r	26	Takahito Amada
+626	320	r	26	Masakazu Takeishi
+374	386	r	25	Game Production Management
+626	418	r	26	Takao Ike
+@8158
+374	256	r	25	Chief Animation Director
+626	290	r	26	Naoyuki Konno
+374	354	r	25	Assistant Animation Directors
+626	386	r	26	Hideaki Matsuoka
+626	418	r	26	Kazuhiro Sasaki
+@8159
+320	96	r	25	Key Animation
+416	130	r	21	Naoyuki Konno
+416	162	r	21	Takamitsu Kondo
+416	194	r	21	Ken Otsuka
+416	226	r	21	Eiji Abiko
+416	258	r	21	Masakatsu Sasaki
+416	290	r	21	Hiroshi Konno
+416	322	r	21	Mitsuru Ishihara
+416	354	r	21	Koji Masaki
+416	386	r	21	Ryo Inoguchi
+416	418	r	21	Kenji Shinohara
+628	130	r	21	Hideaki Matsuoka
+628	162	r	21	Hisashi Saito
+628	194	r	21	Kazuhiro Sasaki
+628	226	r	21	Shinsuke Ishikawa
+628	258	r	21	Tatsuo Yamada
+628	290	r	21	Yuichi Tanaka
+628	322	r	21	Yoshihiro Watanabe
+628	354	r	21	Jun Nakai
+628	386	r	21	Kojiro Taiga
+628	418	r	21	Goichi Iwahata
+@8160
+376	258	r	25	Animation Cooperation
+626	290	r	26	Anime R
+626	322	r	26	Studio Mark
+626	354	r	26	Anime House
+626	386	r	26	Studio Argo
+626	418	r	26	Last House
+@8161
+374	256	r	25	In-betweens
+626	290	r	26	Izumi Masui
+626	322	r	26	Hiroko Matsumoto
+626	354	r	26	Keiko Tanino
+626	386	r	26	Kazuyo Tominaga
+626	418	r	26	Hiromichi Mashiko
+@8162
+376	64	r	25	In-between Cooperation
+626	96	r	26	Anime R
+626	128	r	26	Anime Torotoro
+626	160	r	26	Anime House
+626	192	r	26	Anime Roman
+626	224	r	26	Imagin
+626	256	r	26	AIC
+626	288	r	26	SDC
+626	320	r	26	FAI
+626	352	r	26	Garan
+626	384	r	26	Studio Argo
+626	416	r	26	Studio Victory
+@8163
+626	96	r	26	Studio Gouache
+626	128	r	26	Studio Theta
+626	160	r	26	Studio Boomerang
+626	192	r	26	Studio Bogey
+626	224	r	26	Studio Mark
+626	256	r	26	Studio One Pack
+626	288	r	26	Tokyo Animation Center
+626	320	r	26	Bee Train
+626	352	r	26	Production I.G Niigata
+626	384	r	26	Last House
+626	416	r	26	Musashino Production
+@8164
+374	96	r	25	Art Director
+626	128	r	26	Toshiro Nozaki
+374	192	r	25	Art
+626	224	r	26	Studio HooBow
+374	288	r	25	Director of Photography
+626	320	r	26	Takanori Muramatsu
+374	386	r	25	Colour Design
+626	418	r	26	Sachiko Harada
+@8165
+374	128	r	25	Digital Paint
+626	192	r	26	Studio OX
+626	224	r	26	Takanori Muramatsu
+626	256	r	26	Akiko Tomono
+626	288	r	26	Aiko Kawasaki
+626	320	r	26	AIC Digital
+626	352	r	26	FAI
+626	384	r	26	MI
+626	416	r	26	Jeck E
+@8166
+626	160	r	26	Studio Taj
+626	192	r	26	Tanto
+626	224	r	26	TDI
+626	256	r	26	Telecom Animation Film
+626	288	r	26	Tokyo Kids
+626	320	r	26	Visual Workshop
+626	352	r	26	Rare Trick
+626	384	r	26	Musashino Production
+626	416	r	26	Hangzhou Feilong Animation Co., Ltd.
+@8167
+320	96	r	25	Animation
+374	128	r	25	Producer
+626	160	r	26	Fumikazu Matsumoto
+374	224	r	25	Production Desk
+626	258	r	26	Kiyoaki Terashima
+626	290	r	26	Yu Takeuchi
+374	354	r	25	Production Coordinators
+626	386	r	26	Keigo Kamiyama
+626	418	r	26	Hiroshi Kataoka
+@8168
+318	102	m	22	Opening Theme
+318	136	m	34	"Moon Gazer"
+334	200	m	27	Vocals: Oshu Kabuto
+334	240	m	27	Lyrics: HEXAMOON GUARDIANS
+334	280	m	27	Music: Koji Makaino
+334	320	m	27	Arrangement: TEXAS BLONDS
+334	360	m	27	Producer: Yuichi Sakaguchi
+334	400	m	25	Opening theme production: Rakkyo Group
+@8169
+318	94	m	22	Ending Theme
+318	128	m	34	"Kira Kira Kirari"
+318	188	m	27	Vocals: Shiawase Croissant
+318	228	m	27	Lyrics: Midori Kawana
+318	268	m	27	Music: Midori Kawana
+318	308	m	27	Arrangement: Tsukasa Nagoya
+318	352	m	22	Shiawase Croissant "Shiawase-san"
+508	378	m	20	FSCA-10096
+318	406	m	22	First Smile Entertainment
+@8170
+374	160	r	25	Music Production
+626	192	r	26	T's MUSIC
+374	254	r	25	Sound Direction
+626	288	r	26	Yoshiyuki Kadooka
+374	350	r	25	Music
+626	384	r	26	Yasutaka Hatade
+626	416	r	26	Yumi Asada
+@8171
+374	192	r	25	Sound Data
+626	224	r	26	Hiroyuki Hamada
+374	288	r	25	Sound Effects
+626	320	r	26	Manabu Fujiki
+374	386	r	25	Voice Data Cooperation
+626	416	r	26	Lightlink Music
+@8172
+374	160	r	25	Audio Director
+626	192	r	26	Hideyuki Tanaka
+374	256	r	25	Audio Production
+626	290	r	26	AUDIO Tanaka
+320	352	r	25	Casting
+374	384	r	25	Coordination
+626	418	r	26	Masahiko Takahashi (CPU)
+@8173
+374	64	r	25	Effects
+626	96	r	26	Yasuyuki Konno
+374	144	r	25	Mixer
+626	176	r	26	Yoshio Ohara
+374	224	r	25	Engineer
+626	256	r	26	Chikako Abe
+374	304	r	25	Recording Studio
+626	336	r	26	TABAC
+374	384	r	25	Recording Scripts
+626	416	r	26	Platanus
+@8174
+320	64	r	25	Assistant
+376	96	r	25	Producer
+626	128	r	26	Hikaru Tomimatsu
+376	192	r	25	Publicity
+626	224	r	26	Naoki Abe
+376	288	r	25	Marketing
+626	320	r	26	Ei Miyamoto
+626	352	r	26	Masamichi Uchida
+626	384	r	26	Kenji Yanagisawa
+626	416	r	26	Wakayuki Ueda
+@8175
+374	128	r	25	Title Logo Design
+626	160	r	26	Masayoshi Kojima (HPC)
+348	224	r	25	Package & Software
+374	256	r	25	Manual Production
+626	288	r	26	Aki Ito (SMC)
+348	352	r	25	Package & Software
+374	384	r	25	Manual Design
+626	416	r	26	Ryuzo Nagase (SMC)
+@8176
+374	262	r	25	Test Play
+626	294	r	26	Yohei Fukuda
+626	326	r	26	Jun Tsubota
+626	358	r	26	Yukiko Oba
+626	390	r	26	Seiki Sato
+@8178
+626	160	r	23	Bunka Hoso "Hexamoon Guardians:
+626	192	r	23	Kikuko and Maria's Wish upon the Moon"
+626	256	r	26	Kikuko Inoue
+626	288	r	26	Maria Yamamoto
+626	352	r	24	Yoshiyuki Katayose (Bunka Hoso)
+626	384	r	24	Otakkii Sasaki (JCM)
+626	416	r	24	Takashi Ifukube (The News)
+@8179
+374	90	r	25	Reporters
+626	122	r	26	Makoto Matsubara
+626	154	r	26	Naoki Watanabe
+626	186	r	26	Noriko Hikita
+626	282	r	24	Named "Hekisan", short for
+626	314	r	24	"Hexamoon Guardians", by
+626	378	r	24	pen name "Umibe de Osanpo"
+@8180
+590	184	r	25	Dengeki Comics EX
+590	216	r	25	"Hexamoon Guardians"
+590	288	r	25	MediaWorks
+590	320	r	25	"Comic Dengeki Daioh" editors
+626	386	r	26	Jun Umezawa
+626	418	r	26	Naoki Iijima
+@8181
+626	92	r	26	Masayoshi Okawa
+626	124	r	22	(First Smile Entertainment)
+626	168	r	26	Makoto Ito
+626	200	r	22	(First Smile Entertainment)
+626	244	r	26	Masahiro Fukaya
+626	276	r	24	(HPC)
+626	320	r	26	Mitsuyoshi Higashiyama
+626	352	r	26	Ain Yamashita
+626	384	r	26	Susumu Yamamoto
+626	416	r	26	Masashi Seiki
+@8182
+320	148	m	26	Production
+320	224	m	26	Increment P
+320	268	m	26	Studio OX
+320	312	m	26	Zero System
+@8183
+320	180	m	25	Planned and produced by
+320	224	m	26	Increment P
