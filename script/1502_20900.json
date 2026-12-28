@@ -47,11 +47,11 @@
    "D2C+D30"
   ],
   "jp": "{T1}うまいところへ潜り込んでくれた。",
-  "en": "",
+  "en": "{T1}They have crawled right where I want them.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,11 +60,11 @@
    "D74+D78"
   ],
   "jp": "{T1}機関兵！",
-  "en": "",
+  "en": "{T1}Engine crew!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,11 +73,11 @@
    "D84+D88"
   ],
   "jp": "２番リアクターのコントロールバルブを全部開け！",
-  "en": "",
+  "en": "Open every control valve on Reactor Two!",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,11 +100,11 @@
    "DE4+DE8"
   ],
   "jp": "ピキ！？ピキピキピキキ！",
-  "en": "",
+  "en": "Bzt!? Bzt bzt bzzt!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,11 +113,11 @@
    "E44+E48"
   ],
   "jp": "{T1}かまわん！伝説のロスト・ガーディアン……",
-  "en": "",
+  "en": "{T1}Do it! If one lung of the Hellseeker",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -126,11 +126,11 @@
    "E54+E58"
   ],
   "jp": "ヘルシーカーの片肺と引き換えに仕留められるなら",
-  "en": "",
+  "en": "can buy the deaths of the legendary Lost Guardians,",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,11 +139,11 @@
    "E64+E68"
   ],
   "jp": "安いものだ。バルブを開け！",
-  "en": "",
+  "en": "it comes cheap. Open the valves!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,11 +152,11 @@
    "EC4+EC8"
   ],
   "jp": "ピキ！！",
-  "en": "",
+  "en": "Bzt!!",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,11 +165,11 @@
    "F70+F74"
   ],
   "jp": "{T1}ここで終らせてみせる。",
-  "en": "",
+  "en": "{T1}I will end it here.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,11 +178,11 @@
    "F80+F84"
   ],
   "jp": "例え……『月』の軍団を犠牲にしてでも………",
-  "en": "",
+  "en": "Even if it costs me... my Legion of 'the Moon'...",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,11 +216,11 @@
    "1068+106C"
   ],
   "jp": "なんか、暑くねぇか？",
-  "en": "",
+  "en": "Is it just me, or is it hot in here?",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,11 +229,11 @@
    "1120+1124"
   ],
   "jp": "{N04}{T1}ねぇねぇ、コレなに？",
-  "en": "",
+  "en": "{N04}{T1}Hey, hey, what's this thingy?",
   "max": 25,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,11 +242,11 @@
    "11E4+11E8"
   ],
   "jp": "{N05}{T1}ヘルシーカーのサブリアクター……よね？",
-  "en": "",
+  "en": "{N05}{T1}The Hellseeker's sub-reactor... right?",
   "max": 43,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,11 +255,11 @@
    "12A8+12AC"
   ],
   "jp": "{N02}{T1}赤ランプがいっぱい点いてるぜ？",
-  "en": "",
+  "en": "{N02}{T1}It's got a whole lotta red lamps lit up.",
   "max": 35,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,11 +268,11 @@
    "136C+1370"
   ],
   "jp": "{N03}{T1}制御弁が全部開いてしまっているのよ。{br}赤ランプはその警告……",
-  "en": "",
+  "en": "{N03}{T1}Every one of the control valves is open.{br}The red lamps are the warning...",
   "max": 64,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,11 +281,11 @@
    "1430+1434"
   ],
   "jp": "{N01}{T1}暴走してる……ってことですか？",
-  "en": "",
+  "en": "{N01}{T1}Do you mean... it is running wild?",
   "max": 35,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,11 +294,11 @@
    "14F4+14F8"
   ],
   "jp": "{N06}{T1}爆発するわ。臨界を超えると。",
-  "en": "",
+  "en": "{N06}{T1}It will explode. Once it goes critical.",
   "max": 33,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,11 +307,11 @@
    "15C0+15C4"
   ],
   "jp": "おいっ！！",
-  "en": "",
+  "en": "Hey!!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,11 +320,11 @@
    "1678+167C"
   ],
   "jp": "{N05}{T1}冗談じゃないわ！{br}大地！早くぶっ壊して！",
-  "en": "",
+  "en": "{N05}{T1}This is no joke!{br}Daichi! Hurry up and smash it!",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,11 +333,11 @@
    "173C+1740"
   ],
   "jp": "{N04}{T1}そ～んな事したら、爆発しちゃうんじゃないのぉ？",
-  "en": "",
+  "en": "{N04}{T1}But if ya dooo that, won't it go boom?",
   "max": 51,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,11 +346,11 @@
    "1800+1804"
   ],
   "jp": "{N05}{T1}今ならまだ大した事にはならないわ！{br}臨界に達しちゃったら、私達も黒コゲだけど。",
-  "en": "",
+  "en": "{N05}{T1}Right now, it wouldn't be too bad!{br}Once it goes critical, we'll all be burnt to a crisp.",
   "max": 82,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,11 +359,11 @@
    "18C4+18C8"
   ],
   "jp": "{N02}{T1}ザコはどうする？{br}かなりの数だぜ……",
-  "en": "",
+  "en": "{N02}{T1}What about the small fry?{br}There's a heck of a lot of 'em...",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,11 +372,11 @@
    "1988+198C"
   ],
   "jp": "{N03}{T1}えぇ、爆発直前までの時間をかせぐつもりでしょう。{br}全滅させる必要はありません。{br}ここはサブリアクターの破壊を優先しましょう。",
-  "en": "",
+  "en": "{N03}{T1}Yes, they mean to stall us until it explodes.{br}There is no need to wipe them out.{br}Let us make destroying the sub-reactor our priority.",
   "max": 127,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,11 +385,11 @@
    "1A4C+1A50"
   ],
   "jp": "{N02}{T1}じゃ、奴等を無視して突き進むのか？",
-  "en": "",
+  "en": "{N02}{T1}So we just ignore 'em and push through?",
   "max": 39,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,11 +398,11 @@
    "1B10+1B14"
   ],
   "jp": "{N06}{T1}はい。{br}でも、それを邪魔するものに容赦はいりません。{br}全力で排除するのみです。",
-  "en": "",
+  "en": "{N06}{T1}Yes.{br}But show no mercy to those who get in our way.{br}Eliminate them with all our strength.",
   "max": 81,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,11 +411,11 @@
    "1BDC+1BE0"
   ],
   "jp": "よし、まずはサブリアクターの破壊だ！",
-  "en": "",
+  "en": "Okay, first we bust up that sub-reactor!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,11 +424,11 @@
    "1BEC+1BF0"
   ],
   "jp": "みんな気合い入れろよ！！",
-  "en": "",
+  "en": "Everybody, put your backs into it!!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,11 +437,11 @@
    "1D28+1D2C"
   ],
   "jp": "{N05}{T1}みんな聞いて！{br}爆発までのリミットを計算してみたの。{br}１８分……これがサブリアクターの限界みたい。",
-  "en": "",
+  "en": "{N05}{T1}Everyone, listen!{br}I calculated how long until it explodes.{br}18 minutes... That's all the sub-reactor can take.",
   "max": 101,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,11 +450,11 @@
    "1DF4+1DF8"
   ],
   "jp": "こっちには伝説のガーディアンが６体もいるんだぜ。",
-  "en": "",
+  "en": "We've got six legendary Guardians on our side.",
   "max": 48,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,11 +463,11 @@
    "1E04+1E08"
   ],
   "jp": "そんだけありゃ余裕、余裕！",
-  "en": "",
+  "en": "With that many, it's a cakewalk!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,11 +476,11 @@
    "1E14+1E18"
   ],
   "jp": "勝負は始まったばかりだ！行くぜ！！",
-  "en": "",
+  "en": "The fight's only just started! Let's go!!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,11 +489,11 @@
    "1ED4+1ED8"
   ],
   "jp": "{N05}{T1}あと１０分よ！{br}みんなガンバッテ！",
-  "en": "",
+  "en": "{N05}{T1}10 minutes left!{br}Hang in there, everyone!",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,11 +502,11 @@
    "1FA0+1FA4"
   ],
   "jp": "{N05}{T1}……あと５分。",
-  "en": "",
+  "en": "{N05}{T1}...5 minutes left.",
   "max": 19,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,11 +515,11 @@
    "2064+2068"
   ],
   "jp": "{N02}{T1}なーに暗い顔してんだよ！{br}あと５分もあるんだぜ？{br}諦めるには早すぎるだろーが！！",
-  "en": "",
+  "en": "{N02}{T1}What's with the looong face!?{br}We've still got five whole minutes!{br}That's way too soon to give up!!",
   "max": 83,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,11 +528,11 @@
    "2128+212C"
   ],
   "jp": "{N05}{T1}……でも。",
-  "en": "",
+  "en": "{N05}{T1}...But...",
   "max": 15,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,11 +541,11 @@
    "21EC+21F0"
   ],
   "jp": "{N02}{T1}地球の偉い人の言葉でな、{br}『野球は２アウトから』って言葉があるんだ。",
-  "en": "",
+  "en": "{N02}{T1}Some big shot on Earth had a sayin':{br}'Baseball starts with two outs.'",
   "max": 72,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,11 +554,11 @@
    "2234+2238"
   ],
   "jp": "{T1}なんでも、{br}勝負はギリギリまで捨てちゃいけないんだとよ。",
-  "en": "",
+  "en": "{T1}Means ya don't throw in the towel{br}till the very last second, or so they say.",
   "max": 57,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,11 +567,11 @@
    "22F8+22FC"
   ],
   "jp": "{N05}{T1}……ディアナ{br}うん。そうだよね。",
-  "en": "",
+  "en": "{N05}{T1}...Diana.{br}Yeah. You're right.",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,11 +593,11 @@
    "264C+2650"
   ],
   "jp": "これで全部片付いたな！",
-  "en": "",
+  "en": "That's the last of 'em!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,11 +606,11 @@
    "265C+2660"
   ],
   "jp": "あとは敵の親玉をぶっ飛ばしゃ終りだな？",
-  "en": "",
+  "en": "Now we just gotta clobber the head honcho, right?",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,11 +619,11 @@
    "26BC+26C0"
   ],
   "jp": "{N01}{T1}えぇ……",
-  "en": "",
+  "en": "{N01}{T1}Yes...",
   "max": 13,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,11 +632,11 @@
    "2790+2794"
   ],
   "jp": "{N14}{T1}ふっふっふっ……{br}これで我が『月』の軍団を倒したつもりか？",
-  "en": "",
+  "en": "{N14}{T1}Heh heh heh...{br}You think my Legion of 'the Moon' is beaten?",
   "max": 62,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,11 +645,11 @@
    "285C+2860"
   ],
   "jp": "くっ！……この野郎！",
-  "en": "",
+  "en": "Ngh! ...Why, you!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,11 +658,11 @@
    "28BC+28C0"
   ],
   "jp": "{N01}{T1}大地、気をつけて！{br}付近に多数の熱源反応が……",
-  "en": "",
+  "en": "{N01}{T1}Daichi, be careful!{br}I sense a great many heat sources nearby...",
   "max": 50,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,11 +671,11 @@
    "2A8C+2A90"
   ],
   "jp": "{N01}{T1}……大地！",
-  "en": "",
+  "en": "{N01}{T1}...Daichi!",
   "max": 15,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,11 +684,11 @@
    "2B08+2B0C"
   ],
   "jp": "くっそ！",
-  "en": "",
+  "en": "Damn it!",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,11 +697,11 @@
    "2B18+2B1C"
   ],
   "jp": "うじゃうじゃ……うじゃうじゃ……！",
-  "en": "",
+  "en": "Swarms of 'em... Swarms and swarms!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,11 +710,11 @@
    "2BD0+2BD4"
   ],
   "jp": "{N02}{T1}あ～！ったく！いい加減にしろ！",
-  "en": "",
+  "en": "{N02}{T1}Aaagh! C'mon! Give it a rest already!",
   "max": 35,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,11 +723,11 @@
    "2C94+2C98"
   ],
   "jp": "{N04}{T1}ふえ～ん！もう嫌だ～！",
-  "en": "",
+  "en": "{N04}{T1}Waaah! Lu's had enooough!",
   "max": 27,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,11 +736,11 @@
    "2D58+2D5C"
   ],
   "jp": "{N05}{T1}……徹底的に物量作戦に出る気ね！",
-  "en": "",
+  "en": "{N05}{T1}...They mean to bury us in sheer numbers!",
   "max": 37,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,11 +749,11 @@
    "2E24+2E28"
   ],
   "jp": "くそっ！このままじゃ埒があかねぇぜ！",
-  "en": "",
+  "en": "Damn! We're gettin' nowhere like this!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,11 +762,11 @@
    "2E84+2E88"
   ],
   "jp": "{N01}{T1}大地！……どうします！？",
-  "en": "",
+  "en": "{N01}{T1}Daichi! ...What shall we do!?",
   "max": 29,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,11 +775,11 @@
    "2F48+2F4C"
   ],
   "jp": "{N02}{T1}やるかい？",
-  "en": "",
+  "en": "{N02}{T1}Wanna do it?",
   "max": 15,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,11 +788,11 @@
    "300C+3010"
   ],
   "jp": "{N03}{T1}仕方ありませんわねぇ……",
-  "en": "",
+  "en": "{N03}{T1}I suppose there is no other way...",
   "max": 29,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,11 +801,11 @@
    "30D0+30D4"
   ],
   "jp": "{N04}{T1}ルー、もうガマンできな～い！",
-  "en": "",
+  "en": "{N04}{T1}Lu can't hold it in anymooore!",
   "max": 33,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,11 +814,11 @@
    "3194+3198"
   ],
   "jp": "{N05}{T1}その方が効率的ね。",
-  "en": "",
+  "en": "{N05}{T1}It would be more efficient.",
   "max": 23,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,11 +827,11 @@
    "3260+3264"
   ],
   "jp": "おいおい、一体何の話をしてるんだ！",
-  "en": "",
+  "en": "Whoa, whoa, what the heck are you talkin' about!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,11 +840,11 @@
    "3270+3274"
   ],
   "jp": "やるって何のことだ？",
-  "en": "",
+  "en": "Wanna do what?",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,11 +853,11 @@
    "3328+332C"
   ],
   "jp": "{N06}{T1}鉄鋼魔龍ドラゴンガイヤー……",
-  "en": "",
+  "en": "{N06}{T1}The Steel Demon Dragon, Dragongaiyar...",
   "max": 33,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,11 +866,11 @@
    "33F4+33F8"
   ],
   "jp": "ドラゴン……ガイヤー？",
-  "en": "",
+  "en": "Dragon... gaiyar?",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,11 +879,11 @@
    "34AC+34B0"
   ],
   "jp": "{N05}{T1}６体のガーディアンによる最終合体……{br}自らの肉体を引き裂いた伝説の巨神……{br}その本来の姿よ！",
-  "en": "",
+  "en": "{N05}{T1}The final union of all six Guardians...{br}The giant god of legend who tore his own body apart...{br}This is his true form!",
   "max": 95,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,11 +892,11 @@
    "3578+357C"
   ],
   "jp": "合体！？６体全部が！？",
-  "en": "",
+  "en": "A union!? All six of 'em!?",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,11 +905,11 @@
    "35D8+35DC"
   ],
   "jp": "{N01}{T1}できるはずです……{br}６体のガーディアンが揃った今、{br}今ならできるはずです！！",
-  "en": "",
+  "en": "{N01}{T1}We should be able to do it...{br}Now that all six Guardians are together,{br}now, we can do it!!",
   "max": 79,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,11 +918,11 @@
    "3654+3658"
   ],
   "jp": "よ～し！いっちょやるか！",
-  "en": "",
+  "en": "Awriiight! Let's give it a shot!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,11 +931,11 @@
    "369C+36A0"
   ],
   "jp": "{N38}おぉ！",
-  "en": "",
+  "en": "{N38}Yeah!",
   "max": 9,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,11 +944,11 @@
    "36FC+3700"
   ],
   "jp": "見せてもらうぜ！",
-  "en": "",
+  "en": "Show me what ya got!",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,11 +957,11 @@
    "370C+3710"
   ],
   "jp": "伝説の魔神、ドラゴンガイヤーの力ってやつを！！",
-  "en": "",
+  "en": "The power of the legendary demon god, Dragongaiyar!!",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,11 +983,11 @@
    "3A68+3A6C"
   ],
   "jp": "うおおおおおおお！",
-  "en": "",
+  "en": "Uoooooooooh!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

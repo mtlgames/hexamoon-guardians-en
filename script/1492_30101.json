@@ -22,11 +22,11 @@
    "904+908"
   ],
   "jp": "基本",
-  "en": "",
+  "en": "Base",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -35,11 +35,11 @@
    "91C+920"
   ],
   "jp": "動作",
-  "en": "",
+  "en": "Move",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -49,11 +49,11 @@
    "F14+F18"
   ],
   "jp": "戻る",
-  "en": "",
+  "en": "Back",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -78,11 +78,11 @@
    "AEC+AF0"
   ],
   "jp": "大地　　　　　　イシュタル　　　　　ＡＣ",
-  "en": "",
+  "en": "Daichi     Ishtar                     AC",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,11 +91,11 @@
    "B04+B08"
   ],
   "jp": "ミューズ　　　　ジャージ　　　　　　ＡＤ",
-  "en": "",
+  "en": "Muse      Jersey                     AD",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -104,11 +104,11 @@
    "B1C+B20"
   ],
   "jp": "ディアナ　　　　３部長　　　　　　　ＡＥ",
-  "en": "",
+  "en": "Diana      3 Club Heads             AE",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,11 +117,11 @@
    "B34+B38"
   ],
   "jp": "アルテミス　　　いない　　　　　　　ＡＦ",
-  "en": "",
+  "en": "Artemis   Nobody                    AF",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,11 +130,11 @@
    "B4C+B50"
   ],
   "jp": "ルーン　　　　　釜　　　　　　　　　ＡＧ",
-  "en": "",
+  "en": "Lune       Kama                      AG",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,11 +143,11 @@
    "B64+B68"
   ],
   "jp": "セレン　　　　　級友Ａ　　　　　　　ＡＨ",
-  "en": "",
+  "en": "Selene    Classmate A              AH",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -156,11 +156,11 @@
    "B7C+B80"
   ],
   "jp": "カグヤ　　　　　級友Ｂ　　　　　　　ＡＩ",
-  "en": "",
+  "en": "Kaguya    Classmate B              AI",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,11 +169,11 @@
    "B94+B98"
   ],
   "jp": "睦　　　　　　　級友Ｃ　　　　　　　ＡＪ",
-  "en": "",
+  "en": "Mutsumi  Classmate C              AJ",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,11 +182,11 @@
    "BAC+BB0"
   ],
   "jp": "台場　　　　　　級友Ｄ　　　　　　　ＡＫ",
-  "en": "",
+  "en": "Daiba      Classmate D              AK",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -195,11 +195,11 @@
    "BC4+BC8"
   ],
   "jp": "葦浦　　　　　　級友Ｅ　　　　　　　ＡＬ",
-  "en": "",
+  "en": "Ashiura   Classmate E              AL",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -208,11 +208,11 @@
    "BDC+BE0"
   ],
   "jp": "ガンマ　　　　　級友Ｆ　　　　　　　戻る",
-  "en": "",
+  "en": "Gamma    Classmate F              Back",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -221,11 +221,11 @@
    "BF4+BF8"
   ],
   "jp": "八木　　　　　　級友Ｇ",
-  "en": "",
+  "en": "Yagi       Classmate G",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -234,11 +234,11 @@
    "C0C+C10"
   ],
   "jp": "シン　　　　　　級友Ｈ",
-  "en": "",
+  "en": "Shin       Classmate H",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,11 +247,11 @@
    "C24+C28"
   ],
   "jp": "ウラニア　　　　級友Ｉ",
-  "en": "",
+  "en": "Urania    Classmate I",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,11 +279,11 @@
    "1930+1934"
   ],
   "jp": "は、ありません。",
-  "en": "",
+  "en": ": none.",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,11 +298,11 @@
    "22B0+22B4"
   ],
   "jp": "反転の{continue}",
-  "en": "",
+  "en": "Flip {continue}",
   "max": 7,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,11 +312,11 @@
    "1FD0+1FD4"
   ],
   "jp": "への行き。",
-  "en": "",
+  "en": ": entry.",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,11 +326,11 @@
    "20FC+2100"
   ],
   "jp": "への行きは、ありません。",
-  "en": "",
+  "en": ": no entry.",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,11 +340,11 @@
    "21B0+21B4"
   ],
   "jp": "からの戻り",
-  "en": "",
+  "en": ": return",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,11 +354,11 @@
    "2280+2284"
   ],
   "jp": "からの戻りは、ありません。",
-  "en": "",
+  "en": ": no return.",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,11 +368,11 @@
    "22C8+22CC"
   ],
   "jp": "素　がない",
-  "en": "",
+  "en": "No Plain",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -381,11 +381,11 @@
    "23FC"
   ],
   "jp": "素",
-  "en": "",
+  "en": "Pl",
   "max": 2,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -394,11 +394,11 @@
    "2400"
   ],
   "jp": "肯定",
-  "en": "",
+  "en": "Yes",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -407,11 +407,11 @@
    "2404"
   ],
   "jp": "否定",
-  "en": "",
+  "en": "No",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -420,11 +420,11 @@
    "2408"
   ],
   "jp": "真顔",
-  "en": "",
+  "en": "Firm",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -433,11 +433,11 @@
    "240C"
   ],
   "jp": "積極",
-  "en": "",
+  "en": "Keen",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,11 +446,11 @@
    "2410"
   ],
   "jp": "消極",
-  "en": "",
+  "en": "Meek",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -459,11 +459,11 @@
    "2414"
   ],
   "jp": "意外",
-  "en": "",
+  "en": "Huh?",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -472,11 +472,11 @@
    "2418"
   ],
   "jp": "微笑",
-  "en": "",
+  "en": "Grin",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,11 +485,11 @@
    "241C"
   ],
   "jp": "不機嫌",
-  "en": "",
+  "en": "Grumpy",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -498,11 +498,11 @@
    "2420"
   ],
   "jp": "照れ",
-  "en": "",
+  "en": "Shy",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,11 +511,11 @@
    "2424"
   ],
   "jp": "情けない",
-  "en": "",
+  "en": "Pitiful",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -524,11 +524,11 @@
    "2428"
   ],
   "jp": "あ然",
-  "en": "",
+  "en": "Gape",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -537,11 +537,11 @@
    "242C"
   ],
   "jp": "笑い",
-  "en": "",
+  "en": "Haha",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -550,11 +550,11 @@
    "2430"
   ],
   "jp": "泣き",
-  "en": "",
+  "en": "Cry",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -563,11 +563,11 @@
    "2434"
   ],
   "jp": "驚き",
-  "en": "",
+  "en": "Gasp",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -576,11 +576,11 @@
    "2438"
   ],
   "jp": "怒り",
-  "en": "",
+  "en": "Mad",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -589,11 +589,11 @@
    "243C"
   ],
   "jp": "しゅう恥",
-  "en": "",
+  "en": "Ashamed",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -602,11 +602,11 @@
    "2440"
   ],
   "jp": "慢心",
-  "en": "",
+  "en": "Smug",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -615,11 +615,11 @@
    "2444"
   ],
   "jp": "激怒",
-  "en": "",
+  "en": "Rage",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -628,11 +628,11 @@
    "2448"
   ],
   "jp": "号泣",
-  "en": "",
+  "en": "Wail",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -641,11 +641,11 @@
    "244C"
   ],
   "jp": "恐怖",
-  "en": "",
+  "en": "Fear",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,11 +654,11 @@
    "2450"
   ],
   "jp": "めいてい",
-  "en": "",
+  "en": "Drunk",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,11 +667,11 @@
    "2454"
   ],
   "jp": "挑発",
-  "en": "",
+  "en": "Dare",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -680,11 +680,11 @@
    "2458"
   ],
   "jp": "混乱",
-  "en": "",
+  "en": "Daze",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -693,11 +693,11 @@
    "245C"
   ],
   "jp": "感激",
-  "en": "",
+  "en": "Awed",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -706,22 +706,22 @@
    "2460"
   ],
   "jp": "その他",
-  "en": "",
+  "en": "Other",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "1492_30101_023F4",
   "ptr": [],
   "jp": "戻る",
-  "en": "",
+  "en": "Back",
   "max": 4,
   "fixed": true,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": "No direct pointer found. Keep in place until proven relocatable."
  },
  {
@@ -730,11 +730,11 @@
    "255C"
   ],
   "jp": "夏の制服",
-  "en": "",
+  "en": "School S",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -743,11 +743,11 @@
    "2564"
   ],
   "jp": "冬の制服",
-  "en": "",
+  "en": "School W",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -756,11 +756,11 @@
    "256C"
   ],
   "jp": "部屋着",
-  "en": "",
+  "en": "Lounge",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -769,11 +769,11 @@
    "2574"
   ],
   "jp": "戦闘服Ａ",
-  "en": "",
+  "en": "Battle A",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -782,11 +782,11 @@
    "257C"
   ],
   "jp": "戦闘服Ｂ",
-  "en": "",
+  "en": "Battle B",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -795,11 +795,11 @@
    "2584"
   ],
   "jp": "私服夏",
-  "en": "",
+  "en": "Own S",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -808,11 +808,11 @@
    "258C"
   ],
   "jp": "私服冬",
-  "en": "",
+  "en": "Own W",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,11 +821,11 @@
    "2594"
   ],
   "jp": "水着",
-  "en": "",
+  "en": "Swim",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -834,11 +834,11 @@
    "259C"
   ],
   "jp": "浴衣",
-  "en": "",
+  "en": "Robe",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,11 +847,11 @@
    "25A4"
   ],
   "jp": "体操着",
-  "en": "",
+  "en": "Gym",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -860,11 +860,11 @@
    "2560"
   ],
   "jp": "{R80}夏の制服{R00}{br}",
-  "en": "",
+  "en": "{R80}School S{R00}{br}",
   "max": 15,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -873,11 +873,11 @@
    "2568"
   ],
   "jp": "{R80}冬の制服{R00}{br}",
-  "en": "",
+  "en": "{R80}School W{R00}{br}",
   "max": 15,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -886,11 +886,11 @@
    "2570"
   ],
   "jp": "{R80}部屋着{R00}{br}",
-  "en": "",
+  "en": "{R80}Lounge{R00}{br}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -899,11 +899,11 @@
    "2578"
   ],
   "jp": "{R80}戦闘服Ａ{R00}{br}",
-  "en": "",
+  "en": "{R80}Battle A{R00}{br}",
   "max": 15,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -912,11 +912,11 @@
    "2580"
   ],
   "jp": "{R80}戦闘服Ｂ{R00}{br}",
-  "en": "",
+  "en": "{R80}Battle B{R00}{br}",
   "max": 15,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -925,11 +925,11 @@
    "2588"
   ],
   "jp": "{R80}私服夏{R00}{br}",
-  "en": "",
+  "en": "{R80}Own S{R00}{br}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -938,11 +938,11 @@
    "2590"
   ],
   "jp": "{R80}私服冬{R00}{br}",
-  "en": "",
+  "en": "{R80}Own W{R00}{br}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -951,11 +951,11 @@
    "2598"
   ],
   "jp": "{R80}水着{R00}{br}",
-  "en": "",
+  "en": "{R80}Swim{R00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -964,11 +964,11 @@
    "25A0"
   ],
   "jp": "{R80}浴衣{R00}{br}",
-  "en": "",
+  "en": "{R80}Robe{R00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,11 +977,11 @@
    "25A8"
   ],
   "jp": "{R80}体操着{R00}{br}",
-  "en": "",
+  "en": "{R80}Gym{R00}{br}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,11 +990,11 @@
    "2B10"
   ],
   "jp": "素　　　　　{continue}",
-  "en": "",
+  "en": "Plain       {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,11 +1003,11 @@
    "2B40"
   ],
   "jp": "肯定　　　　{continue}",
-  "en": "",
+  "en": "Yes         {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,11 +1016,11 @@
    "2B70"
   ],
   "jp": "否定　　　　{continue}",
-  "en": "",
+  "en": "No          {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,11 +1029,11 @@
    "2BA0"
   ],
   "jp": "真顔　　　　{continue}",
-  "en": "",
+  "en": "Firm       {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1042,11 +1042,11 @@
    "2BD0"
   ],
   "jp": "積極　　　　{continue}",
-  "en": "",
+  "en": "Keen        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1055,11 +1055,11 @@
    "2C00"
   ],
   "jp": "消極　　　　{continue}",
-  "en": "",
+  "en": "Meek       {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1068,11 +1068,11 @@
    "2C30"
   ],
   "jp": "意外　　　　{continue}",
-  "en": "",
+  "en": "Huh?       {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1081,11 +1081,11 @@
    "2B1C"
   ],
   "jp": "微笑　　　　{continue}",
-  "en": "",
+  "en": "Grin        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1094,11 +1094,11 @@
    "2B4C"
   ],
   "jp": "不機嫌　　　{continue}",
-  "en": "",
+  "en": "Grumpy    {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1107,11 +1107,11 @@
    "2B7C"
   ],
   "jp": "照れ　　　　{continue}",
-  "en": "",
+  "en": "Shy         {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1120,11 +1120,11 @@
    "2BAC"
   ],
   "jp": "情けない　　{continue}",
-  "en": "",
+  "en": "Pitiful     {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1133,11 +1133,11 @@
    "2BDC"
   ],
   "jp": "あ然　　　　{continue}",
-  "en": "",
+  "en": "Gape        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,11 +1146,11 @@
    "2C0C"
   ],
   "jp": "笑い　　　　{continue}",
-  "en": "",
+  "en": "Haha        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,11 +1159,11 @@
    "2C3C"
   ],
   "jp": "泣き　　　　{continue}",
-  "en": "",
+  "en": "Cry         {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,11 +1172,11 @@
    "2B28"
   ],
   "jp": "驚き　　　　{continue}",
-  "en": "",
+  "en": "Gasp        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1185,11 +1185,11 @@
    "2B58"
   ],
   "jp": "怒り　　　　{continue}",
-  "en": "",
+  "en": "Mad        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1198,11 +1198,11 @@
    "2B88"
   ],
   "jp": "しゅう恥　　{continue}",
-  "en": "",
+  "en": "Ashamed   {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1211,11 +1211,11 @@
    "2BB8"
   ],
   "jp": "慢心　　　　{continue}",
-  "en": "",
+  "en": "Smug       {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1224,11 +1224,11 @@
    "2BE8"
   ],
   "jp": "激怒　　　　{continue}",
-  "en": "",
+  "en": "Rage        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1237,11 +1237,11 @@
    "2C18"
   ],
   "jp": "号泣　　　　{continue}",
-  "en": "",
+  "en": "Wail        {continue}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1250,11 +1250,11 @@
    "2C48"
   ],
   "jp": "恐怖",
-  "en": "",
+  "en": "Fear",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1263,11 +1263,11 @@
    "2B34"
   ],
   "jp": "めいてい",
-  "en": "",
+  "en": "Drunk",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1276,11 +1276,11 @@
    "2B64"
   ],
   "jp": "挑発",
-  "en": "",
+  "en": "Dare",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1289,11 +1289,11 @@
    "2B94"
   ],
   "jp": "混乱",
-  "en": "",
+  "en": "Daze",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1302,11 +1302,11 @@
    "2BC4"
   ],
   "jp": "感激",
-  "en": "",
+  "en": "Awed",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,11 +1315,11 @@
    "2BF4"
   ],
   "jp": "その他",
-  "en": "",
+  "en": "Other",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1328,11 +1328,11 @@
    "2C24"
   ],
   "jp": "{R00}{G00}{B00}戻る",
-  "en": "",
+  "en": "{R00}{G00}{B00}Back",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1341,11 +1341,11 @@
    "2B14"
   ],
   "jp": "{B80}素{B00}　　　　　{continue}",
-  "en": "",
+  "en": "{B80}Plain{B00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1354,11 +1354,11 @@
    "2B44"
   ],
   "jp": "{B80}肯定{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Yes{B00}         {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1367,11 +1367,11 @@
    "2B74"
   ],
   "jp": "{B80}否定{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}No{B00}          {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1380,11 +1380,11 @@
    "2BA4"
   ],
   "jp": "{B80}真顔{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Firm{B00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1393,11 +1393,11 @@
    "2BD4"
   ],
   "jp": "{B80}積極{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Keen{B00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1406,11 +1406,11 @@
    "2C04"
   ],
   "jp": "{B80}消極{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Meek{B00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1419,11 +1419,11 @@
    "2C34"
   ],
   "jp": "{B80}意外{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Huh?{B00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1432,11 +1432,11 @@
    "2B20"
   ],
   "jp": "{B80}微笑{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Grin{B00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1445,11 +1445,11 @@
    "2B50"
   ],
   "jp": "{B80}不機嫌{B00}　　　{continue}",
-  "en": "",
+  "en": "{B80}Grumpy{B00}    {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1458,11 +1458,11 @@
    "2B80"
   ],
   "jp": "{B80}照れ{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Shy{B00}         {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,11 +1471,11 @@
    "2BB0"
   ],
   "jp": "{B80}情けない{B00}　　{continue}",
-  "en": "",
+  "en": "{B80}Pitiful{B00}     {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1484,11 +1484,11 @@
    "2BE0"
   ],
   "jp": "{B80}あ然{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Gape{B00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1497,11 +1497,11 @@
    "2C10"
   ],
   "jp": "{B80}笑い{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Haha{B00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1510,11 +1510,11 @@
    "2C40"
   ],
   "jp": "{B80}泣き{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Cry{B00}         {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1523,11 +1523,11 @@
    "2B2C"
   ],
   "jp": "{B80}驚き{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Gasp{B00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1536,11 +1536,11 @@
    "2B5C"
   ],
   "jp": "{B80}怒り{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Mad{B00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1549,11 +1549,11 @@
    "2B8C"
   ],
   "jp": "{B80}しゅう恥{B00}　　{continue}",
-  "en": "",
+  "en": "{B80}Ashamed{B00}   {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,11 +1562,11 @@
    "2BBC"
   ],
   "jp": "{B80}慢心{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Smug{B00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,11 +1575,11 @@
    "2BEC"
   ],
   "jp": "{B80}激怒{B00}　　　　{continue}",
-  "en": "",
+  "en": "{B80}Rage{B00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1588,11 +1588,11 @@
    "2C1C"
   ],
   "jp": "{B80}号泣　　　　{continue}",
-  "en": "",
+  "en": "{B80}Wail        {continue}",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1601,11 +1601,11 @@
    "2C4C"
   ],
   "jp": "{B80}恐怖{B00}{br}",
-  "en": "",
+  "en": "{B80}Fear{B00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1614,11 +1614,11 @@
    "2B38"
   ],
   "jp": "{B80}めいてい{B00}{br}",
-  "en": "",
+  "en": "{B80}Drunk{B00}{br}",
   "max": 15,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,11 +1627,11 @@
    "2B68"
   ],
   "jp": "{B80}挑発{B00}{br}",
-  "en": "",
+  "en": "{B80}Dare{B00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1640,11 +1640,11 @@
    "2B98"
   ],
   "jp": "{B80}混乱{B00}{br}",
-  "en": "",
+  "en": "{B80}Daze{B00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1653,11 +1653,11 @@
    "2BC8"
   ],
   "jp": "{B80}感激{B00}{br}",
-  "en": "",
+  "en": "{B80}Awed{B00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1666,11 +1666,11 @@
    "2BF8"
   ],
   "jp": "{B80}その他{B00}{br}",
-  "en": "",
+  "en": "{B80}Other{B00}{br}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1679,11 +1679,11 @@
    "2C28"
   ],
   "jp": "{R00}{G00}{B00}戻る",
-  "en": "",
+  "en": "{R00}{G00}{B00}Back",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1692,11 +1692,11 @@
    "2B18"
   ],
   "jp": "{R80}素{R00}　　　　　{continue}",
-  "en": "",
+  "en": "{R80}Plain{R00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,11 +1705,11 @@
    "2B48"
   ],
   "jp": "{R80}肯定{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Yes{R00}         {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1718,11 +1718,11 @@
    "2B78"
   ],
   "jp": "{R80}否定{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}No{R00}          {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1731,11 +1731,11 @@
    "2BA8"
   ],
   "jp": "{R80}真顔{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Firm{R00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1744,11 +1744,11 @@
    "2BD8"
   ],
   "jp": "{R80}積極{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Keen{R00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1757,11 +1757,11 @@
    "2C08"
   ],
   "jp": "{R80}消極{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Meek{R00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1770,11 +1770,11 @@
    "2C38"
   ],
   "jp": "{R80}意外{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Huh?{R00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,11 +1783,11 @@
    "2B24"
   ],
   "jp": "{R80}微笑{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Grin{R00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1796,11 +1796,11 @@
    "2B54"
   ],
   "jp": "{R80}不機嫌{R00}　　　{continue}",
-  "en": "",
+  "en": "{R80}Grumpy{R00}    {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1809,11 +1809,11 @@
    "2B84"
   ],
   "jp": "{R80}照れ{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Shy{R00}         {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1822,11 +1822,11 @@
    "2BB4"
   ],
   "jp": "{R80}情けない{R00}　　{continue}",
-  "en": "",
+  "en": "{R80}Pitiful{R00}     {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1835,11 +1835,11 @@
    "2BE4"
   ],
   "jp": "{R80}あ然{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Gape{R00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1848,11 +1848,11 @@
    "2C14"
   ],
   "jp": "{R80}笑い{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Haha{R00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1861,11 +1861,11 @@
    "2C44"
   ],
   "jp": "{R80}泣き{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Cry{R00}         {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1874,11 +1874,11 @@
    "2B30"
   ],
   "jp": "{R80}驚き{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Gasp{R00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1887,11 +1887,11 @@
    "2B60"
   ],
   "jp": "{R80}怒り{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Mad{R00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1900,11 +1900,11 @@
    "2B90"
   ],
   "jp": "{R80}しゅう恥{R00}　　{continue}",
-  "en": "",
+  "en": "{R80}Ashamed{R00}   {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1913,11 +1913,11 @@
    "2BC0"
   ],
   "jp": "{R80}慢心{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Smug{R00}       {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1926,11 +1926,11 @@
    "2BF0"
   ],
   "jp": "{R80}激怒{R00}　　　　{continue}",
-  "en": "",
+  "en": "{R80}Rage{R00}        {continue}",
   "max": 19,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,11 +1939,11 @@
    "2C20"
   ],
   "jp": "{R80}号泣　　　　{continue}",
-  "en": "",
+  "en": "{R80}Wail        {continue}",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1952,11 +1952,11 @@
    "2C50"
   ],
   "jp": "{R80}恐怖{R00}{br}",
-  "en": "",
+  "en": "{R80}Fear{R00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1965,11 +1965,11 @@
    "2B3C"
   ],
   "jp": "{R80}めいてい{R00}{br}",
-  "en": "",
+  "en": "{R80}Drunk{R00}{br}",
   "max": 15,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1978,11 +1978,11 @@
    "2B6C"
   ],
   "jp": "{R80}挑発{R00}{br}",
-  "en": "",
+  "en": "{R80}Dare{R00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1991,11 +1991,11 @@
    "2B9C"
   ],
   "jp": "{R80}混乱{R00}{br}",
-  "en": "",
+  "en": "{R80}Daze{R00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2004,11 +2004,11 @@
    "2BCC"
   ],
   "jp": "{R80}感激{R00}{br}",
-  "en": "",
+  "en": "{R80}Awed{R00}{br}",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2017,11 +2017,11 @@
    "2BFC"
   ],
   "jp": "{R80}その他{R00}{br}",
-  "en": "",
+  "en": "{R80}Other{R00}{br}",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2030,11 +2030,11 @@
    "2C2C"
   ],
   "jp": "{R00}{G00}{B00}戻る",
-  "en": "",
+  "en": "{R00}{G00}{B00}Back",
   "max": 13,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

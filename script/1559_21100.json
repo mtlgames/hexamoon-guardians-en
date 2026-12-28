@@ -45,11 +45,11 @@
    "768+76C"
   ],
   "jp": "{T2}やはり追って来たか！！",
-  "en": "",
+  "en": "{T2}So they did come after us!!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,11 +58,11 @@
    "778+77C"
   ],
   "jp": "これ以上シン様には近づけさせんぞ！！",
-  "en": "",
+  "en": "I will not let them any closer to Shin-sama!!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,11 +84,11 @@
    "A4C+A50"
   ],
   "jp": "{T2}ナメられたもんだねぇ。",
-  "en": "",
+  "en": "{T2}Guess they don't think much of us, huh.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,11 +110,11 @@
    "AC8+ACC"
   ],
   "jp": "{T1}この程度の鋼板、ドラゴンガイヤーには紙も同然。",
-  "en": "",
+  "en": "{T1}Plating like this is mere paper to Dragongaiyar.",
   "max": 48,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,11 +136,11 @@
    "B44+B48"
   ],
   "jp": "{T2}セレン、出力に変化は？",
-  "en": "",
+  "en": "{T2}Selene, any change in the output?",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,11 +162,11 @@
    "BC0+BC4"
   ],
   "jp": "{T1}問題ないよ、アル姉。",
-  "en": "",
+  "en": "{T1}No problem, Big Sis Al.",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,11 +175,11 @@
    "BD0+BD4"
   ],
   "jp": "むしろ上昇してるぐらい！",
-  "en": "",
+  "en": "If anything, it's going up!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,11 +201,11 @@
    "C4C+C50"
   ],
   "jp": "{T2}御願いします、大地。",
-  "en": "",
+  "en": "{T2}Please, Daichi.",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,11 +227,11 @@
    "CB8+CBC"
   ],
   "jp": "おうっ！任しときなって！",
-  "en": "",
+  "en": "You got it! Leave it to me!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,11 +240,11 @@
    "E60+E64"
   ],
   "jp": "シン様！！",
-  "en": "",
+  "en": "Shin-sama!!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,11 +253,11 @@
    "EA0+EA4"
   ],
   "jp": "……いいザマだな。",
-  "en": "",
+  "en": "...What a sorry sight.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,11 +266,11 @@
    "ED4+ED8"
   ],
   "jp": "脱出します。お支度を！",
-  "en": "",
+  "en": "We must escape. Please, make ready!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,11 +279,11 @@
    "F08+F0C"
   ],
   "jp": "脱出だと？",
-  "en": "",
+  "en": "Escape, you say?",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,11 +292,11 @@
    "F3C+F40"
   ],
   "jp": "ヘルシーカーを爆破します……",
-  "en": "",
+  "en": "I will blow up the Hellseeker...",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,11 +305,11 @@
    "F54+F58"
   ],
   "jp": "ドラゴンガイヤーもろとも！！",
-  "en": "",
+  "en": "and Dragongaiyar along with it!!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,11 +318,11 @@
    "F88+F8C"
   ],
   "jp": "フッ……女の浅知恵とはこの事だな。",
-  "en": "",
+  "en": "Hmph... So this is a woman's shallow wit.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,11 +331,11 @@
    "FBC+FC0"
   ],
   "jp": "シン様？",
-  "en": "",
+  "en": "Shin-sama?",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,11 +344,11 @@
    "FF0+FF4"
   ],
   "jp": "手ぬるいと言っている！",
-  "en": "",
+  "en": "I am telling you it is too soft!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,11 +357,11 @@
    "1008+100C"
   ],
   "jp": "あの化物がその程度で倒せると思うか！！",
-  "en": "",
+  "en": "Did you think that would bring down such a monster!!",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,11 +370,11 @@
    "103C+1040"
   ],
   "jp": "……し、しかし……！",
-  "en": "",
+  "en": "...B-But...!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -383,11 +383,11 @@
    "1070+1074"
   ],
   "jp": "『十字路』に誘い込め。",
-  "en": "",
+  "en": "Lure them to 'the Crossroads.'",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -396,11 +396,11 @@
    "10B0+10B4"
   ],
   "jp": "……シン……様？",
-  "en": "",
+  "en": "...Shin... sama?",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,11 +409,11 @@
    "10E4+10E8"
   ],
   "jp": "聞こえなかったか？",
-  "en": "",
+  "en": "Did you not hear me?",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,11 +422,11 @@
    "10FC+1100"
   ],
   "jp": "『十字路』だ！",
-  "en": "",
+  "en": "To 'the Crossroads'!",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,11 +435,11 @@
    "1130+1134"
   ],
   "jp": "……私に……『ウロボロスの顎』を開けと……",
-  "en": "",
+  "en": "...You wish me... to open the 'Jaws of Ouroboros'...",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,11 +448,11 @@
    "1164+1168"
   ],
   "jp": "お前に度重なる失敗を償う機会をやろうと言うのだ。",
-  "en": "",
+  "en": "I am giving you a chance to atone for your failures.",
   "max": 48,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,11 +461,11 @@
    "117C+1180"
   ],
   "jp": "ためらうことはあるまい。",
-  "en": "",
+  "en": "You have no cause to hesitate.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,11 +488,11 @@
    "11E4+11E8"
   ],
   "jp": "はっきり言わなくてはわからんのか？",
-  "en": "",
+  "en": "Must I spell it out for you?",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,11 +501,11 @@
    "11FC+1200"
   ],
   "jp": "わが栄光のために……『死ね』と言っている！",
-  "en": "",
+  "en": "For my glory... I am telling you to 'die'!",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,11 +514,11 @@
    "1254+1258"
   ],
   "jp": "ハッ！",
-  "en": "",
+  "en": "Yes, sir!",
   "max": 6,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,11 +527,11 @@
    "1288+128C"
   ],
   "jp": "そこかぁ！",
-  "en": "",
+  "en": "There you are!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -540,11 +540,11 @@
    "12C8+12CC"
   ],
   "jp": "い……いねぇ。逃げられたか！？",
-  "en": "",
+  "en": "N... Nobody here. Did they get away!?",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,11 +553,11 @@
    "1318+131C"
   ],
   "jp": "動体反応！下よ、大地！",
-  "en": "",
+  "en": "Movement! Below us, Daichi!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,11 +566,11 @@
    "1330+1334"
   ],
   "jp": "中央部に向かってる！",
-  "en": "",
+  "en": "It's heading for the center!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,11 +579,11 @@
    "1364+1368"
   ],
   "jp": "まぁ、大胆だこと。",
-  "en": "",
+  "en": "My, how bold.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,11 +592,11 @@
    "1398+139C"
   ],
   "jp": "露骨ね。",
-  "en": "",
+  "en": "How blatant.",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,11 +605,11 @@
    "13B0+13B4"
   ],
   "jp": "ワナ……いえ、誘っているのかしら？",
-  "en": "",
+  "en": "A trap... No, an invitation, perhaps?",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,11 +618,11 @@
    "13E4+13E8"
   ],
   "jp": "ワナで結構！",
-  "en": "",
+  "en": "A trap's fine by me!",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,11 +631,11 @@
    "13FC+1400"
   ],
   "jp": "乗ってやろうぜ、大地！",
-  "en": "",
+  "en": "Let's take 'em up on it, Daichi!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,11 +644,11 @@
    "1430+1434"
   ],
   "jp": "ぜ～んぜん負ける気しないもんね！",
-  "en": "",
+  "en": "Lu doesn't feel like losing at aaall!",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -657,11 +657,11 @@
    "1464+1468"
   ],
   "jp": "……行きましょう、大地。",
-  "en": "",
+  "en": "...Let us go, Daichi.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -670,11 +670,11 @@
    "147C+1480"
   ],
   "jp": "きっと、あの人です。",
-  "en": "",
+  "en": "I am sure... I know who it is.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -683,11 +683,11 @@
    "14B0+14B4"
   ],
   "jp": "あの人？",
-  "en": "",
+  "en": "Who?",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -696,11 +696,11 @@
    "14C8+14CC"
   ],
   "jp": "あのトンガリ頭のことか？",
-  "en": "",
+  "en": "You mean ol' Pointy-Head?",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -709,11 +709,11 @@
    "14FC+1500"
   ],
   "jp": "ええ……",
-  "en": "",
+  "en": "Yes...",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -722,11 +722,11 @@
    "1514+1518"
   ],
   "jp": "私は、行かなくてはならない。",
-  "en": "",
+  "en": "I have to go.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,11 +735,11 @@
    "152C+1530"
   ],
   "jp": "……そんな気がするんです。",
-  "en": "",
+  "en": "...I simply feel that I must.",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

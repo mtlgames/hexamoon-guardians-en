@@ -31,11 +31,11 @@
    "900+904"
   ],
   "jp": "{N00}……何だここは？",
-  "en": "",
+  "en": "{N00}...Where the heck are we?",
   "max": 19,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "958+95C"
   ],
   "jp": "{N05}{T1}ヘルシーカーの外周を囲むパイプの中よ。",
-  "en": "",
+  "en": "{N05}{T1}Inside a pipe that rings the Hellseeker.",
   "max": 43,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "968+96C"
   ],
   "jp": "動力炉に通じてるはず。",
-  "en": "",
+  "en": "It should lead to the reactor.",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "9CC+9D0"
   ],
   "jp": "{N06}{T2}センサーもスキャナーも効かない……",
-  "en": "",
+  "en": "{N06}{T2}Neither sensors nor scanners work here...",
   "max": 39,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "9DC+9E0"
   ],
   "jp": "この通路自体が１種のサーキットなのか……",
-  "en": "",
+  "en": "Is this passage itself a kind of Circuit...?",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "A40+A44"
   ],
   "jp": "{N01}{T1}気をつけてください、大地。",
-  "en": "",
+  "en": "{N01}{T1}Please be careful, Daichi.",
   "max": 31,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "A50+A54"
   ],
   "jp": "どこかに潜んでいるはずです……",
-  "en": "",
+  "en": "Something must be lurking here...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "ABC+AC0"
   ],
   "jp": "{N45}死臭……死臭ガ漂ウテオルゾ……",
-  "en": "",
+  "en": "{N45}The stench of death... It hangeth in the air...",
   "max": 33,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "ACC+AD0"
   ],
   "jp": "イシュタル様……死ノ安寧ハ間近デスゾ！！",
-  "en": "",
+  "en": "Ishtar-sama... the peace of death is nigh!!",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,11 +149,11 @@
    "101C+1020"
   ],
   "jp": "カ、カ、カ、カ、カ、カ、カ……！！",
-  "en": "",
+  "en": "Kah, kah, kah, kah, kah, kah, kah...!!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,11 +162,11 @@
    "B68+B6C"
   ],
   "jp": "新手！？でも……",
-  "en": "",
+  "en": "A new enemy!? But...",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,11 +175,11 @@
    "B9C+BA0"
   ],
   "jp": "ああ、間違いねえ。",
-  "en": "",
+  "en": "Yeah, no doubt about it.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,11 +188,11 @@
    "BB4+BB8"
   ],
   "jp": "とんがり頭は、あの隔壁の奥だ……",
-  "en": "",
+  "en": "Pointy-Head's behind that bulkhead...",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,11 +201,11 @@
    "BE8+BEC"
   ],
   "jp": "そうね。",
-  "en": "",
+  "en": "Indeed.",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,11 +214,11 @@
    "C00+C04"
   ],
   "jp": "でも、罠という線は濃厚になったわよ。",
-  "en": "",
+  "en": "But a trap now seems all the more likely.",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,11 +227,11 @@
    "C34+C38"
   ],
   "jp": "この隔壁を破り奥へと進むか、ここで退くか……",
-  "en": "",
+  "en": "Break through this bulkhead, or withdraw here...",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,11 +240,11 @@
    "C4C+C50"
   ],
   "jp": "いずれにせよ、道は２つです。",
-  "en": "",
+  "en": "Either way, there are two paths before us.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,11 +253,11 @@
    "E7C+E80"
   ],
   "jp": "どうする、ミューズ。",
-  "en": "",
+  "en": "What'll it be, Muse?",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,11 +266,11 @@
    "E94+E98"
   ],
   "jp": "みんなお前の返事をまってるぜ。",
-  "en": "",
+  "en": "Everybody's waitin' on your answer.",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,11 +279,11 @@
    "EC8+ECC"
   ],
   "jp": "私は……………このまま進みたい。",
-  "en": "",
+  "en": "I... I want to go on.",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,11 +292,11 @@
    "EE0+EE4"
   ],
   "jp": "行ってこの目で確かめたい。",
-  "en": "",
+  "en": "I want to go and see it with my own eyes.",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,11 +305,11 @@
    "EF8+EFC"
   ],
   "jp": "私は確かめなくてはいけないんです！",
-  "en": "",
+  "en": "I have to know for certain!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,11 +331,11 @@
    "100C+1010"
   ],
   "jp": "マダダヨ……マダハヤイ……",
-  "en": "",
+  "en": "Not yet... It is too soon...",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -360,11 +360,11 @@
    "10F8+10FC"
   ],
   "jp": "逃げた……のか？",
-  "en": "",
+  "en": "Did it... run away?",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,11 +387,11 @@
    "1158+115C"
   ],
   "jp": "ええ、恐らくは……",
-  "en": "",
+  "en": "Yes, I believe so...",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,11 +413,11 @@
    "13A4+13A8"
   ],
   "jp": "{T1}増援！？",
-  "en": "",
+  "en": "{T1}Reinforcements!?",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -426,11 +426,11 @@
    "13B4+13B8"
   ],
   "jp": "カグヤの悪い予感が的中したみたいよ。",
-  "en": "",
+  "en": "Looks like Kaguya's bad feeling was spot on.",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,11 +452,11 @@
    "1430+1434"
   ],
   "jp": "{T1}予想はしていた事だけど……",
-  "en": "",
+  "en": "{T1}I did expect as much...",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -465,11 +465,11 @@
    "1440+1444"
   ],
   "jp": "いざ現実となると、少々不安になるものね。",
-  "en": "",
+  "en": "but now that it is real, it is a little unsettling.",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -491,11 +491,11 @@
    "14BC+14C0"
   ],
   "jp": "{T1}大地、何やってんだよ！",
-  "en": "",
+  "en": "{T1}Daichi, what're ya doin'!?",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -504,11 +504,11 @@
    "14CC+14D0"
   ],
   "jp": "隔壁を破壊して奥へ進むことが目的だった筈だろっ！！",
-  "en": "",
+  "en": "We're s'posed to bust that bulkhead and move in!!",
   "max": 50,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -517,11 +517,11 @@
    "1538+153C"
   ],
   "jp": "すまねえ、ディアナ。",
-  "en": "",
+  "en": "Sorry, Diana.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -530,11 +530,11 @@
    "1548+154C"
   ],
   "jp": "調子に乗りすぎちまった。",
-  "en": "",
+  "en": "Guess I got carried away.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -543,11 +543,11 @@
    "172C+1730"
   ],
   "jp": "{T1}大地、大丈夫ですか？",
-  "en": "",
+  "en": "{T1}Daichi, are you all right?",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,11 +556,11 @@
    "173C+1740"
   ],
   "jp": "疲れてませんか？",
-  "en": "",
+  "en": "You are not tired, are you?",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,11 +569,11 @@
    "179C+17A0"
   ],
   "jp": "すまねえ、ミューズ。",
-  "en": "",
+  "en": "Sorry, Muse.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -582,11 +582,11 @@
    "17AC+17B0"
   ],
   "jp": "今度こそ隔壁をぶっ壊してやる。",
-  "en": "",
+  "en": "This time I'm bustin' that bulkhead for sure.",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -621,11 +621,11 @@
    "1994+1998"
   ],
   "jp": "大地、消耗戦は避けて隔壁の破壊を優先してください。",
-  "en": "",
+  "en": "Daichi, avoid a war of attrition. The bulkhead first.",
   "max": 50,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,11 +634,11 @@
    "19A4+19A8"
   ],
   "jp": "嫌な予感がします……",
-  "en": "",
+  "en": "I have a bad feeling about this...",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -647,11 +647,11 @@
    "1A78+1A7C"
   ],
   "jp": "隔壁っていうと、奥への通路を塞いでいるアレか？",
-  "en": "",
+  "en": "Bulkhead? You mean that thing blockin' the way in?",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -660,11 +660,11 @@
    "1A88+1A8C"
   ],
   "jp": "おう、任しときな！",
-  "en": "",
+  "en": "Yeah, leave it to me!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -673,11 +673,11 @@
    "1C14+1C18"
   ],
   "jp": "ちっ、思ったとおりだ！",
-  "en": "",
+  "en": "Tch, just like I thought!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -686,11 +686,11 @@
    "1C48+1C4C"
   ],
   "jp": "大地！",
-  "en": "",
+  "en": "Daichi!",
   "max": 6,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,11 +699,11 @@
    "1C7C+1C80"
   ],
   "jp": "わかってる、『消耗戦はさけろ』だろ？",
-  "en": "",
+  "en": "I know, I know, 'avoid a war of attrition,' right?",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -712,11 +712,11 @@
    "1C94+1C98"
   ],
   "jp": "目標はあくまで隔壁、気合いれろよ！！",
-  "en": "",
+  "en": "The bulkhead's our target! Put your backs into it!!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

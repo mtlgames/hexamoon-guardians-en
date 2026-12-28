@@ -5,11 +5,11 @@
    "7C0+7C4"
   ],
   "jp": "{hash00}{reset}１　：ＡＤＶモード起動",
-  "en": "",
+  "en": "{hash00}{reset}1 : Start ADV mode",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18,11 +18,11 @@
    "7D0+7D4"
   ],
   "jp": "２　：ＦＡＤＥテスト",
-  "en": "",
+  "en": "2 : FADE test",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "7E0+7E4"
   ],
   "jp": "３　：部分アニメーションテスト",
-  "en": "",
+  "en": "3 : Partial animation test",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "7F0+7F4"
   ],
   "jp": "４　：拡張スプライトテスト",
-  "en": "",
+  "en": "4 : Extended sprite test",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "800+804"
   ],
   "jp": "５　：く形スプライトテスト",
-  "en": "",
+  "en": "5 : Rectangle sprite test",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "810+814"
   ],
   "jp": "６　：文字テスト",
-  "en": "",
+  "en": "6 : Text test",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "820+824"
   ],
   "jp": "７　：全体アニメーションテスト１",
-  "en": "",
+  "en": "7 : Full animation test 1",
   "max": 32,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "830+834"
   ],
   "jp": "８　：全体アニメーションテスト２",
-  "en": "",
+  "en": "8 : Full animation test 2",
   "max": 32,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "840+844"
   ],
   "jp": "９　：サウンドテスト",
-  "en": "",
+  "en": "9 : Sound test",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "850+854"
   ],
   "jp": "１０：圧縮画像テスト",
-  "en": "",
+  "en": "10: Compression test",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "860+864"
   ],
   "jp": "１１：練習用",
-  "en": "",
+  "en": "11: Practice",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,11 +148,11 @@
    "870+874"
   ],
   "jp": "１２：切り替えテスト",
-  "en": "",
+  "en": "12: Switch test",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "880+884"
   ],
   "jp": "１３：ますい動作チェック用",
-  "en": "",
+  "en": "13: Masui's run check",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "108C+1090"
   ],
   "jp": "{hash00}{reset}○ボタン：ＦａｄｅＩｎ",
-  "en": "",
+  "en": "{hash00}{reset}○: FadeIn",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,11 +187,11 @@
    "109C+10A0"
   ],
   "jp": "×ボタン：ＦａｄｅＯｕｔ",
-  "en": "",
+  "en": "×: FadeOut",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,11 +205,11 @@
    "38C8+38CC"
   ],
   "jp": "スタート：メインメニュー",
-  "en": "",
+  "en": "Start: Main menu",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,11 +218,11 @@
    "14B4+14B8"
   ],
   "jp": "{hash00}{reset}○ボタン：横拡大",
-  "en": "",
+  "en": "{hash00}{reset}○: Widen",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,11 +231,11 @@
    "14C4+14C8"
   ],
   "jp": "□ボタン：横縮小",
-  "en": "",
+  "en": "□: Narrow",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -244,11 +244,11 @@
    "14D4+14D8"
   ],
   "jp": "△ボタン：縦拡大",
-  "en": "",
+  "en": "△: Taller",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -257,11 +257,11 @@
    "14E4+14E8"
   ],
   "jp": "×ボタン：縦縮小",
-  "en": "",
+  "en": "×: Shorter",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -273,11 +273,11 @@
    "2DB4+2DB8"
   ],
   "jp": "方向キー：移動",
-  "en": "",
+  "en": "D-pad: Move",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,11 +287,11 @@
    "2DE4+2DE8"
   ],
   "jp": "Ｒ１Ｒ２：右回転",
-  "en": "",
+  "en": "R1R2: Turn right",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -301,11 +301,11 @@
    "2DF4+2DF8"
   ],
   "jp": "Ｌ１Ｌ２：左回転",
-  "en": "",
+  "en": "L1L2: Turn left",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -315,11 +315,11 @@
    "2E04+2E08"
   ],
   "jp": "セレクト：表示リセット",
-  "en": "",
+  "en": "Select: Reset view",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -328,11 +328,11 @@
    "1AAC+1AB0"
   ],
   "jp": "{hash00}{reset}△ボタン：色選択",
-  "en": "",
+  "en": "{hash00}{reset}△: Set color",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -341,11 +341,11 @@
    "1ABC+1AC0"
   ],
   "jp": "×ボタン：色選択",
-  "en": "",
+  "en": "×: Set color",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,11 +354,11 @@
    "1ACC+1AD0"
   ],
   "jp": "○ボタン：輝度ＵＰ",
-  "en": "",
+  "en": "○: Brightness up",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,11 +367,11 @@
    "1ADC+1AE0"
   ],
   "jp": "□ボタン：輝度ＤＯＷＮ",
-  "en": "",
+  "en": "□: Brightness down",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,11 +380,11 @@
    "1AFC+1B00"
   ],
   "jp": "Ｒ１Ｒ２：拡大",
-  "en": "",
+  "en": "R1R2: Zoom in",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -393,11 +393,11 @@
    "1B0C+1B10"
   ],
   "jp": "Ｌ１Ｌ２：縮小",
-  "en": "",
+  "en": "L1L2: Zoom out",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -406,11 +406,11 @@
    "1B1C+1B20"
   ],
   "jp": "セレクト：半透明レート切替",
-  "en": "",
+  "en": "Select: Change blend rate",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -419,11 +419,11 @@
    "2428+242C"
   ],
   "jp": "{hash00}{reset}何かボタンを押してください",
-  "en": "",
+  "en": "{hash00}{reset}Press any button.",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -432,11 +432,11 @@
    "2438+243C"
   ],
   "jp": "スタートボタンを押すと{br}メインメニューに戻ります",
-  "en": "",
+  "en": "Press Start to return{br}to the main menu.",
   "max": 47,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,11 +445,11 @@
    "2604+2608"
   ],
   "jp": "○ボタン",
-  "en": "",
+  "en": "○",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -458,11 +458,11 @@
    "2620+2624"
   ],
   "jp": "×ボタン",
-  "en": "",
+  "en": "×",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,11 +471,11 @@
    "263C+2640"
   ],
   "jp": "□ボタン",
-  "en": "",
+  "en": "□",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -484,11 +484,11 @@
    "2658+265C"
   ],
   "jp": "△ボタン",
-  "en": "",
+  "en": "△",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -497,11 +497,11 @@
    "2674+2678"
   ],
   "jp": "上ボタン",
-  "en": "",
+  "en": "Up",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -510,11 +510,11 @@
    "2690+2694"
   ],
   "jp": "下ボタン",
-  "en": "",
+  "en": "Down",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,11 +523,11 @@
    "26AC+26B0"
   ],
   "jp": "右ボタン",
-  "en": "",
+  "en": "Right",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,11 +536,11 @@
    "26C8+26CC"
   ],
   "jp": "左ボタン",
-  "en": "",
+  "en": "Left",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,11 +549,11 @@
    "26E4+26E8"
   ],
   "jp": "Ｒ１ボタン",
-  "en": "",
+  "en": "R1",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -562,11 +562,11 @@
    "2700+2704"
   ],
   "jp": "Ｒ２ボタン",
-  "en": "",
+  "en": "R2",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -575,11 +575,11 @@
    "271C+2720"
   ],
   "jp": "Ｌ１ボタン",
-  "en": "",
+  "en": "L1",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -588,11 +588,11 @@
    "2738+273C"
   ],
   "jp": "Ｌ２ボタン",
-  "en": "",
+  "en": "L2",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -601,11 +601,11 @@
    "2754+2758"
   ],
   "jp": "セレクトボタン",
-  "en": "",
+  "en": "Select",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -614,11 +614,11 @@
    "2770+2774"
   ],
   "jp": "スタートボタン",
-  "en": "",
+  "en": "Start",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -627,11 +627,11 @@
    "278C+2790"
   ],
   "jp": "複数のボタン",
-  "en": "",
+  "en": "Many buttons",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,11 +640,11 @@
    "27D8+27DC"
   ],
   "jp": "第{H200}回目のスクロール",
-  "en": "",
+  "en": "Scroll No. {H200}",
   "max": 32,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,11 +653,11 @@
    "27E8+27EC"
   ],
   "jp": "今{hash10}{C201}{hash00}が押されました",
-  "en": "",
+  "en": "{hash10}{C201}{hash00} pressed",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,11 +666,11 @@
    "27F8+27FC"
   ],
   "jp": "乱数テスト０～９９９「{H202}」",
-  "en": "",
+  "en": "Random test 0-999 \"{H202}\"",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,11 +679,11 @@
    "2808+280C"
   ],
   "jp": "何かボタンを押してください",
-  "en": "",
+  "en": "Press any button.",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -692,11 +692,11 @@
    "2818+281C"
   ],
   "jp": "スタート{space}ボタン{space}を押すと{br}メインメニューに戻ります",
-  "en": "",
+  "en": "Press{space} Start{space} to return{br}to the main menu.",
   "max": 49,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -705,11 +705,11 @@
    "2828+282C"
   ],
   "jp": "[62]倍角テスト",
-  "en": "",
+  "en": "[62]2x test",
   "max": 11,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": "Font test. Preserve the original single-byte escapes."
  },
  {
@@ -731,11 +731,11 @@
    "2848+284C"
   ],
   "jp": "[68]半角テスト０１２３４５６７８９{br}[6E]",
-  "en": "",
+  "en": "[68]Half test 0123456789{br}[6E]",
   "max": 33,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": "Font test. Preserve the original single-byte escapes."
  },
  {
@@ -744,11 +744,11 @@
    "2DC4+2DC8"
   ],
   "jp": "△ボタン：拡大",
-  "en": "",
+  "en": "△: Zoom in",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -757,11 +757,11 @@
    "2DD4+2DD8"
   ],
   "jp": "×ボタン：縮小",
-  "en": "",
+  "en": "×: Zoom out",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -770,11 +770,11 @@
    "3360+3364"
   ],
   "jp": "{hash00}{reset}１　：スプライトテスト（上階層より移転）",
-  "en": "",
+  "en": "{hash00}{reset}1 : Sprite test (moved from above)",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -783,11 +783,11 @@
    "3370+3374"
   ],
   "jp": "２　：超絶っ！俺的電影遊ぎ場ぉぉぉっ！！",
-  "en": "",
+  "en": "2 : Awesome! My own movie playgrouuund!!",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -796,11 +796,11 @@
    "3380+3384"
   ],
   "jp": "３　：桝井動作チェック用",
-  "en": "",
+  "en": "3 : Masui's run check",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,11 +809,11 @@
    "3390+3394"
   ],
   "jp": "４　：頁動作チェック用",
-  "en": "",
+  "en": "4 : Page's run check",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,11 +822,11 @@
    "38A8+38AC"
   ],
   "jp": "{hash00}{reset}○ボタン：右の女の子を非表示",
-  "en": "",
+  "en": "{hash00}{reset}○: Hide girl on right",
   "max": 32,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,11 +835,11 @@
    "38B8+38BC"
   ],
   "jp": "×ボタン：左の女の子を非表示",
-  "en": "",
+  "en": "×: Hide girl on left",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

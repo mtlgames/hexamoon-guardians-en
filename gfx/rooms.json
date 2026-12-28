@@ -1,0 +1,21 @@
+{
+  "styles": {"brush": [{"fill": [32, 32, 48], "grow": 0.5}]},
+  "fonts": {"brush": {"font": "KaushanScript-Regular.ttf", "size": 40, "leading": -26}},
+  "images": [
+    {"row": 803, "file": "0939_200030", "jp": "男", "en": "MAN",
+     "clear": [{"poly": [[253, 30], [262, 18], [270, 13], [281, 13], [281, 70], [258, 73], [253, 60]], "ink": {"dark": 165}, "grow": 1}],
+     "text": [{"text": "M\nA\nN", "style": "brush", "quad": [[256, 22], [279, 13], [279, 70], [256, 72]]}]},
+    {"row": 577, "file": "0647_62040", "jp": "男", "en": "MAN",
+     "clear": [{"poly": [[269, 0], [304, 0], [304, 58], [280, 58], [278, 49], [275, 45], [269, 42]], "ink": {"dark": 165}, "grow": 1},
+               {"poly": [[267, 38], [281, 38], [281, 58], [279, 58], [279, 50], [276, 45], [272, 42], [267, 41]], "flat": [224, 224, 200]},
+               {"rect": [288, 55, 14, 4], "flat": [224, 224, 200]}],
+     "text": [{"text": "M\nA\nN", "style": "brush", "quad": [[272, 1], [303, -10], [303, 58], [272, 61]],
+               "under": [[[245, 36], [255, 39], [263, 41], [270, 44], [274, 46], [277, 50], [277, 59], [300, 59], [300, 90], [245, 90]]]}]},
+    {"row": 615, "file": "0686_70480", "jp": "月光…", "keep": "brush calligraphy on a hanging scroll, cut in half by the edge of the picture"},
+    {"row": 623, "file": "0694_70880", "jp": "月光…", "keep": "the same half-visible scroll at night"},
+    {"row": 641, "file": "0712_80191", "jp": "ド", "keep": "half a letter hidden in a fold of the cow costume, no readable word"},
+    {"row": 646, "file": "0717_80201", "jp": "ド", "keep": "as 641"},
+    {"row": 651, "file": "0722_80220", "jp": "ド", "keep": "as 641"},
+    {"row": 659, "file": "0730_80680", "jp": "ド", "keep": "as 641"}
+  ]
+}

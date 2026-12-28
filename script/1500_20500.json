@@ -74,11 +74,11 @@
    "11B8+11BC"
   ],
   "jp": "{T1}……う！",
-  "en": "",
+  "en": "{T1}...Ugh!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,11 +87,11 @@
    "11C8+11CC"
   ],
   "jp": "セレン！………あれは……セレンです！",
-  "en": "",
+  "en": "Selene! ...That is... That is Selene!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,11 +121,11 @@
    "1228+122C"
   ],
   "jp": "じゃ、やっぱりあれもガーディアン！？",
-  "en": "",
+  "en": "Then that's a Guardian too!?",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -134,11 +134,11 @@
    "1288+128C"
   ],
   "jp": "{T1}えぇ……鉄鋼羅漢ペンテウス！",
-  "en": "",
+  "en": "{T1}Yes... The Steel Arhat, Pentheus!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -147,11 +147,11 @@
    "1298+129C"
   ],
   "jp": "………手強い相手です。",
-  "en": "",
+  "en": "...A formidable opponent.",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,11 +160,11 @@
    "1354+1358"
   ],
   "jp": "{T2}イシュタル、いるな？ドルガイヤーは俺がやる！",
-  "en": "",
+  "en": "{T2}Ishtar, you there? I'll take Dolgaiyar!",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -173,11 +173,11 @@
    "136C+1370"
   ],
   "jp": "雑魚はおまえが好きにしろ！",
-  "en": "",
+  "en": "Do what you like with the small fry!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,11 +186,11 @@
    "13A0+13A4"
   ],
   "jp": "{T1}ふん、見ていろと言ったのはどこのどいつだ？",
-  "en": "",
+  "en": "{T1}Hmph. And who was it that told me to watch?",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,11 +199,11 @@
    "13D4+13D8"
   ],
   "jp": "{T2}ならそうしているがいい。",
-  "en": "",
+  "en": "{T2}Then go ahead and watch.",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -212,11 +212,11 @@
    "13EC+13F0"
   ],
   "jp": "俺が全部片づける。",
-  "en": "",
+  "en": "I'll clean up the lot.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -225,11 +225,11 @@
    "1420+1424"
   ],
   "jp": "{T1}い、いらぬとは言ってない！",
-  "en": "",
+  "en": "{T1}I-I never said I didn't want them!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -238,11 +238,11 @@
    "144C+1450"
   ],
   "jp": "{T1}マックール！行け！",
-  "en": "",
+  "en": "{T1}Mac Cool! Go!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -251,11 +251,11 @@
    "1480+1484"
   ],
   "jp": "御意。",
-  "en": "",
+  "en": "As you command.",
   "max": 6,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -264,11 +264,11 @@
    "14B4+14B8"
   ],
   "jp": "{T2}そうそう、人の厚意は素直に受けるものだ。",
-  "en": "",
+  "en": "{T2}There you go. Never turn down a kindness.",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -277,11 +277,11 @@
    "15E0+15E4"
   ],
   "jp": "くそっ！またあいつか！",
-  "en": "",
+  "en": "Damn! Him again!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -290,11 +290,11 @@
    "1650+1654"
   ],
   "jp": "{T1}こ、これは……！",
-  "en": "",
+  "en": "{T1}Th-This is...!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,11 +303,11 @@
    "16B0+16B4"
   ],
   "jp": "どうした、ミューズ！",
-  "en": "",
+  "en": "What's wrong, Muse!?",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -316,11 +316,11 @@
    "1710+1714"
   ],
   "jp": "{T1}大地！頭上に新手です！",
-  "en": "",
+  "en": "{T1}Daichi! A new enemy, overhead!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -329,11 +329,11 @@
    "1770+1774"
   ],
   "jp": "何！",
-  "en": "",
+  "en": "What!",
   "max": 4,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,11 +359,11 @@
    "185C+1860"
   ],
   "jp": "{T2}フッ、貴様がウラニアか？",
-  "en": "",
+  "en": "{T2}Hmph, so you are Urania?",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,11 +372,11 @@
    "186C+1870"
   ],
   "jp": "傭兵にしては良くやった。",
-  "en": "",
+  "en": "You have done well, for a mercenary.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,11 +385,11 @@
    "187C+1880"
   ],
   "jp": "後は私が引き受ける。下がってよし！",
-  "en": "",
+  "en": "I shall take over from here. You may withdraw!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,11 +424,11 @@
    "1958+195C"
   ],
   "jp": "{T2}……また妙なヤツをよこしたな。",
-  "en": "",
+  "en": "{T2}...They've sent another odd one.",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,11 +437,11 @@
    "19B8+19BC"
   ],
   "jp": "{T2}なんだ、その風車は。",
-  "en": "",
+  "en": "{T2}What's with the windmill?",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,11 +450,11 @@
    "19C8+19CC"
   ],
   "jp": "何かの役に立つのか？",
-  "en": "",
+  "en": "Is it good for anything?",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,11 +463,11 @@
    "1AA4+1AA8"
   ],
   "jp": "{T2}くっ……口の減らぬ男よ。",
-  "en": "",
+  "en": "{T2}Kh... You have a sharp tongue.",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,11 +476,11 @@
    "1AB4+1AB8"
   ],
   "jp": "よかろう、見せてやる。",
-  "en": "",
+  "en": "Very well, I shall show you the power",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,11 +489,11 @@
    "1AC4+1AC8"
   ],
   "jp": "この鉄鋼煉獄ティア・ナ・ノーグの力をな！",
-  "en": "",
+  "en": "of the Steel Purgatory, Tir na Nog!",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,11 +502,11 @@
    "1B0C+1B10"
   ],
   "jp": "{T2}手出しは許さん！",
-  "en": "",
+  "en": "{T2}I will brook no interference!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,11 +515,11 @@
    "1B1C+1B20"
   ],
   "jp": "手柄はすべて我が『世界』の軍団のものだ！",
-  "en": "",
+  "en": "All glory belongs to my Legion of 'the World'!",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,11 +528,11 @@
    "1B2C+1B30"
   ],
   "jp": "ふはははははは！",
-  "en": "",
+  "en": "Fuhahahahaha!",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,11 +541,11 @@
    "1C08+1C0C"
   ],
   "jp": "{T2}そうかい、そうかい。",
-  "en": "",
+  "en": "{T2}Is that so, is that so.",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,11 +554,11 @@
    "1C18+1C1C"
   ],
   "jp": "だとよ、ペンテウス。",
-  "en": "",
+  "en": "You heard the man, Pentheus.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,11 +567,11 @@
    "1C28+1C2C"
   ],
   "jp": "ここは、お手並み拝見と行こうぜ。",
-  "en": "",
+  "en": "Let's sit back and see what he's made of.",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,11 +580,11 @@
    "1C70+1C74"
   ],
   "jp": "{T2}お前さんも休んでりゃいい。",
-  "en": "",
+  "en": "{T2}You take a rest too.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,11 +593,11 @@
    "1C80+1C84"
   ],
   "jp": "目覚めたばかりだろう？",
-  "en": "",
+  "en": "You've only just woken up, right?",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -626,11 +626,11 @@
    "1D5C+1D60"
   ],
   "jp": "{T1}……了……解……",
-  "en": "",
+  "en": "{T1}...Under... stood...",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,11 +639,11 @@
    "1D6C+1D70"
   ],
   "jp": "スタンバイ…モード……",
-  "en": "",
+  "en": "Standby... mode...",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -652,11 +652,11 @@
    "1D7C+1D80"
   ],
   "jp": "……パワー…リザーブ………",
-  "en": "",
+  "en": "...Power... reserve...",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -665,11 +665,11 @@
    "1E58+1E5C"
   ],
   "jp": "{T2}さて、高みの見物としゃれ込むか。",
-  "en": "",
+  "en": "{T2}Now then, time to watch from the good seats.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -678,11 +678,11 @@
    "1F44+1F48"
   ],
   "jp": "{T2}出でよ！我が『世界』軍団よ！",
-  "en": "",
+  "en": "{T2}Come forth! My Legion of 'the World'!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,11 +691,11 @@
    "1F54+1F58"
   ],
   "jp": "今宵はドラグーンの首級をシン様にささげるのだ！",
-  "en": "",
+  "en": "Tonight we offer the Dragoon's head to Shin-sama!",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -717,11 +717,11 @@
    "1FB4+1FB8"
   ],
   "jp": "ピギギ！ピギギ！ピピギ！！",
-  "en": "",
+  "en": "Bzzt! Bzzt! Bz-bzzt!!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -730,11 +730,11 @@
    "2134+2138"
   ],
   "jp": "{T2}おっと！",
-  "en": "",
+  "en": "{T2}Whoops!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -743,11 +743,11 @@
    "2144+2148"
   ],
   "jp": "そうはいかんぜ、お姫様よ！",
-  "en": "",
+  "en": "Can't let you do that, princess!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -770,11 +770,11 @@
    "22F4+22F8"
   ],
   "jp": "{T2}ものには順序ってもんがある。",
-  "en": "",
+  "en": "{T2}There's an order to these things.",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -783,11 +783,11 @@
    "2304+2308"
   ],
   "jp": "お前さんの相手は、あっちの風車だ。",
-  "en": "",
+  "en": "Your opponent's that windmill over there.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -796,11 +796,11 @@
    "23E0+23E4"
   ],
   "jp": "{T1}邪魔をしないで！",
-  "en": "",
+  "en": "{T1}Do not get in my way!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,11 +809,11 @@
    "23F0+23F4"
   ],
   "jp": "お願い、セレンを……セレンを返して！",
-  "en": "",
+  "en": "Please, give Selene... give Selene back!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,11 +822,11 @@
    "24CC+24D0"
   ],
   "jp": "{T2}気持ちはわからんでもないが、",
-  "en": "",
+  "en": "{T2}It's not that I don't feel for you,",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,11 +835,11 @@
    "24DC+24E0"
   ],
   "jp": "こっちも仕事なんでね。",
-  "en": "",
+  "en": "but I've got a job to do.",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,11 +848,11 @@
    "24EC+24F0"
   ],
   "jp": "風車を倒したら、遊んでやるよ。",
-  "en": "",
+  "en": "Beat the windmill, and I'll play with you.",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,11 +861,11 @@
    "25B8+25BC"
   ],
   "jp": "またこいつか！",
-  "en": "",
+  "en": "This guy again!",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,11 +874,11 @@
    "25C8+25CC"
   ],
   "jp": "……どく気はなさそうだな。",
-  "en": "",
+  "en": "...Don't look like he's gonna move.",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -887,11 +887,11 @@
    "2698+269C"
   ],
   "jp": "{T2}わかったら回れ右しな。",
-  "en": "",
+  "en": "{T2}If you get the picture, turn around.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -900,11 +900,11 @@
    "26A8+26AC"
   ],
   "jp": "そら、風車が来るぜ！",
-  "en": "",
+  "en": "Look out, here comes the windmill!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -913,11 +913,11 @@
    "2784+2788"
   ],
   "jp": "{T1}セレン！！",
-  "en": "",
+  "en": "{T1}Selene!!",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -926,11 +926,11 @@
    "27E4+27E8"
   ],
   "jp": "ミューズ！そいつは後回しだ！",
-  "en": "",
+  "en": "Muse! Leave that one for later!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -939,11 +939,11 @@
    "27F4+27F8"
   ],
   "jp": "風車野郎が来る！！",
-  "en": "",
+  "en": "Windmill guy's comin'!!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -952,11 +952,11 @@
    "2854+2858"
   ],
   "jp": "{T1}で、でも、セレンが……！",
-  "en": "",
+  "en": "{T1}B-But, Selene is...!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -965,11 +965,11 @@
    "28B4+28B8"
   ],
   "jp": "どういう魂胆かわからねぇが、",
-  "en": "",
+  "en": "I dunno what he's up to,",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -978,11 +978,11 @@
    "28C4+28C8"
   ],
   "jp": "今んとこ、そいつに動く気はなさそうだ。",
-  "en": "",
+  "en": "but he ain't gonna make a move just yet.",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,11 +991,11 @@
    "28D4+28D8"
   ],
   "jp": "先に邪魔者を片づけちまおうぜ！",
-  "en": "",
+  "en": "Let's take out the one in our way first!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1004,11 +1004,11 @@
    "2934+2938"
   ],
   "jp": "{T1}……わかりました。",
-  "en": "",
+  "en": "{T1}...I understand.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1017,11 +1017,11 @@
    "2944+2948"
   ],
   "jp": "セレン……少しだけ辛抱しててね！",
-  "en": "",
+  "en": "Selene... please bear with it a little longer!",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1030,11 +1030,11 @@
    "2A20+2A24"
   ],
   "jp": "{T2}結構、結構。話のわかるお姫様で助かるぜ。",
-  "en": "",
+  "en": "{T2}Good, good. A princess who listens to reason.",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1043,11 +1043,11 @@
    "2A30+2A34"
   ],
   "jp": "ま、せいぜいがんばってくれ。",
-  "en": "",
+  "en": "Well, give it your best shot.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1056,11 +1056,11 @@
    "2A40+2A44"
   ],
   "jp": "俺は一服させてもらうぜ。",
-  "en": "",
+  "en": "I'm going to have myself a smoke.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1069,11 +1069,11 @@
    "2B70+2B74"
   ],
   "jp": "{T1}セレン、中にいるのはあなたなんでしょ？",
-  "en": "",
+  "en": "{T1}Selene, that is you in there, isn't it?",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1084,11 +1084,11 @@
    "33AC+33B0"
   ],
   "jp": "{T1}パスワードエラー……",
-  "en": "",
+  "en": "{T1}Password error...",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,11 +1098,11 @@
    "33BC+33C0"
   ],
   "jp": "任務……継続………",
-  "en": "",
+  "en": "Mission... continues...",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,11 +1112,11 @@
    "30A4+30A8"
   ],
   "jp": "{T1}どうして？",
-  "en": "",
+  "en": "{T1}Why?",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,11 +1126,11 @@
    "30B4+30B8"
   ],
   "jp": "私の声が聞こえていないの？",
-  "en": "",
+  "en": "Can you not hear my voice?",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,11 +1139,11 @@
    "2D3C+2D40"
   ],
   "jp": "{T1}セレン、少しの間だけ眠っていて！",
-  "en": "",
+  "en": "{T1}Selene, please sleep for just a little while!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,11 +1152,11 @@
    "2DB8+2DBC"
   ],
   "jp": "{T1}回避行動……サクセスフル……",
-  "en": "",
+  "en": "{T1}Evasive action... successful...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,11 +1165,11 @@
    "2E74+2E78"
   ],
   "jp": "{T1}かわされた！",
-  "en": "",
+  "en": "{T1}She dodged it!",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1192,11 +1192,11 @@
    "2F00+2F04"
   ],
   "jp": "損傷ゼロ……任務継続……",
-  "en": "",
+  "en": "Zero damage... Mission continues...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,11 +1205,11 @@
    "2F7C+2F80"
   ],
   "jp": "{T1}セレン！セレン、目を覚まして！！",
-  "en": "",
+  "en": "{T1}Selene! Selene, wake up!!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1218,11 +1218,11 @@
    "2F8C+2F90"
   ],
   "jp": "あなたは操られている！",
-  "en": "",
+  "en": "You are being controlled!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,11 +1231,11 @@
    "2F9C+2FA0"
   ],
   "jp": "お願い！私の知っているセレンに戻って！",
-  "en": "",
+  "en": "Please! Go back to being the Selene I know!",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1244,11 +1244,11 @@
    "3028+302C"
   ],
   "jp": "任務……継続……",
-  "en": "",
+  "en": "Mission... continues...",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1274,11 +1274,11 @@
    "3168+316C"
   ],
   "jp": "{T1}セレン、すぐに助けるから！",
-  "en": "",
+  "en": "{T1}Selene, Lu's gonna save you real soon!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1287,11 +1287,11 @@
    "3178+317C"
   ],
   "jp": "少しだけおとなしくしてて！",
-  "en": "",
+  "en": "Just hold still a teeny bit!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1300,11 +1300,11 @@
    "3218+321C"
   ],
   "jp": "{T1}かわされちゃったよ！",
-  "en": "",
+  "en": "{T1}Aww, she dodged it!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1313,11 +1313,11 @@
    "32A4+32A8"
   ],
   "jp": "損傷ゼロ……オールグリーン……",
-  "en": "",
+  "en": "Zero damage... All green...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1326,11 +1326,11 @@
    "3320+3324"
   ],
   "jp": "{T1}セレン、ルーだよ！",
-  "en": "",
+  "en": "{T1}Selene, it's Lu!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,11 +1339,11 @@
    "3330+3334"
   ],
   "jp": "聞こえてないの？",
-  "en": "",
+  "en": "Can't you hear Lu?",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1352,11 +1352,11 @@
    "35FC+3600"
   ],
   "jp": "{T2}やれやれ、あっけなかったな。",
-  "en": "",
+  "en": "{T2}Well, well. That was over quick.",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1365,11 +1365,11 @@
    "36D8+36DC"
   ],
   "jp": "{T1}大地！",
-  "en": "",
+  "en": "{T1}Daichi!",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1378,11 +1378,11 @@
    "3738+373C"
   ],
   "jp": "ああ、次はてめぇだ！",
-  "en": "",
+  "en": "Yeah, you're next, pal!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1391,11 +1391,11 @@
    "3748+374C"
   ],
   "jp": "覚悟しやがれ、青いの！！",
-  "en": "",
+  "en": "Get ready, you big blue lug!!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1404,11 +1404,11 @@
    "3824+3828"
   ],
   "jp": "{T1}る～るるる！",
-  "en": "",
+  "en": "{T1}Grrr-rrr!",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1417,11 +1417,11 @@
    "3834+3838"
   ],
   "jp": "セレンを……返せ～っ！",
-  "en": "",
+  "en": "Give Selene... baaack!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1430,11 +1430,11 @@
    "3910+3914"
   ],
   "jp": "{T2}……威勢のいいことだ。",
-  "en": "",
+  "en": "{T2}...Feisty, aren't we.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1443,11 +1443,11 @@
    "3920+3924"
   ],
   "jp": "さて、仕事、仕事。",
-  "en": "",
+  "en": "Well, back to work, back to work.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1456,11 +1456,11 @@
    "39D4+39D8"
   ],
   "jp": "{T2}ペンテウス！",
-  "en": "",
+  "en": "{T2}Pentheus!",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1469,11 +1469,11 @@
    "39E4+39E8"
   ],
   "jp": "起きろ、休憩は終りだ！！",
-  "en": "",
+  "en": "Wake up, break's over!!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1482,11 +1482,11 @@
    "3AC0+3AC4"
   ],
   "jp": "{T1}パスワード……確認……戦闘……モード……",
-  "en": "",
+  "en": "{T1}Password... confirmed... Combat... mode...",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,11 +1495,11 @@
    "3AD0+3AD4"
   ],
   "jp": "全ウエポン……イネーブル……",
-  "en": "",
+  "en": "All weapons... enabled...",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1508,11 +1508,11 @@
    "3AE0+3AE4"
   ],
   "jp": "ターゲット……サーチ……",
-  "en": "",
+  "en": "Target... search...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,11 +1521,11 @@
    "3B28+3B2C"
   ],
   "jp": "{T1}デリート……スタート………",
-  "en": "",
+  "en": "{T1}Deletion... initiated...",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1534,11 +1534,11 @@
    "3C58+3C5C"
   ],
   "jp": "{T1}うぅぅ！",
-  "en": "",
+  "en": "{T1}Uuugh!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1547,11 +1547,11 @@
    "3D34+3D38"
   ],
   "jp": "{T1}ルーン！",
-  "en": "",
+  "en": "{T1}Lune!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1560,11 +1560,11 @@
    "3D44+3D48"
   ],
   "jp": "強い……私たちだけでは、",
-  "en": "",
+  "en": "So strong... By ourselves,",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1573,11 +1573,11 @@
    "3D54+3D58"
   ],
   "jp": "ペンテウスのパワーにはかなわない……！",
-  "en": "",
+  "en": "we are no match for the power of Pentheus...!",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1586,11 +1586,11 @@
    "3E30+3E34"
   ],
   "jp": "{T2}大したもんだ、ペンテウス。",
-  "en": "",
+  "en": "{T2}Quite something, Pentheus.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1599,11 +1599,11 @@
    "3E40+3E44"
   ],
   "jp": "六分の力も出しちゃいないってのに。",
-  "en": "",
+  "en": "And you're not even at sixty percent.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1612,11 +1612,11 @@
    "3F1C+3F20"
   ],
   "jp": "{T1}こんな時……姉さんたちがいれば！！",
-  "en": "",
+  "en": "{T1}If only... Sister and the others were here!!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1625,11 +1625,11 @@
    "3FF8+3FFC"
   ],
   "jp": "{T2}力だけじゃない。",
-  "en": "",
+  "en": "{T2}It's not just the power.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1638,11 +1638,11 @@
    "4008+400C"
   ],
   "jp": "こいつぁ武器の塊だ。",
-  "en": "",
+  "en": "This thing's a walking arsenal.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,11 +1651,11 @@
    "4018+401C"
   ],
   "jp": "お姫様のオモチャにしとくのは勿体ないぜ。",
-  "en": "",
+  "en": "It's wasted as a princess's toy.",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1664,11 +1664,11 @@
    "40F4+40F8"
   ],
   "jp": "{T1}……セレン！",
-  "en": "",
+  "en": "{T1}...Selene!",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1677,11 +1677,11 @@
    "4154+4158"
   ],
   "jp": "……まずいぜ、こりゃあ。",
-  "en": "",
+  "en": "...This is bad, man.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1690,11 +1690,11 @@
    "4164+4168"
   ],
   "jp": "ちぃ～とばかし、甘く見てたかもな……",
-  "en": "",
+  "en": "Maybe we took this a liiittle too lightly...",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1703,11 +1703,11 @@
    "4344+4348"
   ],
   "jp": "{T2}ふむ、そろそろか……",
-  "en": "",
+  "en": "{T2}Hmm, it is nearly time...",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1716,11 +1716,11 @@
    "452C+4530"
   ],
   "jp": "{T2}皆の者、このまま一気に片をつけるぞ！",
-  "en": "",
+  "en": "{T2}All of you, let us finish this in one stroke!",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

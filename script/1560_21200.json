@@ -48,11 +48,11 @@
    "4E4+4E8"
   ],
   "jp": "{T2}ヘルシーカーの主動力炉……",
-  "en": "",
+  "en": "{T2}The Hellseeker's main reactor...",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,11 +61,11 @@
    "4F4+4F8"
   ],
   "jp": "重力子コライド・アクティベーター……",
-  "en": "",
+  "en": "The graviton collide activator...",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,11 +74,11 @@
    "53C+540"
   ],
   "jp": "{T2}通称……『ウロボロス』……",
-  "en": "",
+  "en": "{T2}Better known... as 'Ouroboros'...",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,11 +87,11 @@
    "54C+550"
   ],
   "jp": "フッ……ここが……私の……墓場か。",
-  "en": "",
+  "en": "Heh... So this... is to be... my grave.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,11 +116,11 @@
    "790+794"
   ],
   "jp": "オ待チ申シ上ゲテオリマシタゾ……",
-  "en": "",
+  "en": "Long have I awaited your coming, my lady...",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -129,11 +129,11 @@
    "7F0+7F4"
   ],
   "jp": "{T2}……トゥアーザ・デ・ダナーン？",
-  "en": "",
+  "en": "{T2}...Tuatha De Danann?",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -142,11 +142,11 @@
    "800+804"
   ],
   "jp": "ブラカンか……",
-  "en": "",
+  "en": "So it is Bracan...",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -155,11 +155,11 @@
    "860+864"
   ],
   "jp": "サヨウ……です・さーてぃーん……",
-  "en": "",
+  "en": "Even so... Dess... Thir-teeen...",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -168,11 +168,11 @@
    "870+874"
   ],
   "jp": "『死』ノぶらかんニゴザイマスル……",
-  "en": "",
+  "en": "Bracan of 'Death,' at your service...",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -181,11 +181,11 @@
    "8D0+8D4"
   ],
   "jp": "{T2}死神のお前が地獄への道先案内か……",
-  "en": "",
+  "en": "{T2}Death himself, to guide me down to hell...",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -194,11 +194,11 @@
    "8E0+8E4"
   ],
   "jp": "まさに……適任だな。",
-  "en": "",
+  "en": "You are... just right for the job.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -207,11 +207,11 @@
    "940+944"
   ],
   "jp": "『龍』ハ既ニ『十字路』ニ迷イ込ミオリマスル。",
-  "en": "",
+  "en": "The 'dragon' hath strayed into 'the Crossroads.'",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,11 +220,11 @@
    "950+954"
   ],
   "jp": "コノぶらかんガ、オ連レ申シマスルユエ……",
-  "en": "",
+  "en": "I, Bracan, shall lead it hither unto you...",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,11 +233,11 @@
    "9B0+9B4"
   ],
   "jp": "{T2}すまないな、死神。",
-  "en": "",
+  "en": "{T2}I am obliged to you, Death.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -246,11 +246,11 @@
    "9C0+9C4"
   ],
   "jp": "お前の世話になるとは思わなかったよ……",
-  "en": "",
+  "en": "I never thought I would need your services...",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,11 +259,11 @@
    "A20+A24"
   ],
   "jp": "クククク……モッタイナキオコトバ……",
-  "en": "",
+  "en": "Kuh kuh kuh... You are too gracious...",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -272,11 +272,11 @@
    "A30+A34"
   ],
   "jp": "命ノ息有ル肉ナルモノ悉クニ等シク死ノ安寧ヲ！",
-  "en": "",
+  "en": "To all flesh that draweth breath, the peace of death!",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -285,11 +285,11 @@
    "A40+A44"
   ],
   "jp": "カ、カ、カ、カ、カ、カ、カ……！！",
-  "en": "",
+  "en": "Kah, kah, kah, kah, kah, kah, kah...!!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,11 +298,11 @@
    "B2C+B30"
   ],
   "jp": "{T2}死の……安寧……",
-  "en": "",
+  "en": "{T2}The peace... of death...",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -311,11 +311,11 @@
    "B3C+B40"
   ],
   "jp": "そうかも……しれない……そうなのかも……",
-  "en": "",
+  "en": "Perhaps... that is so... Perhaps it is...",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

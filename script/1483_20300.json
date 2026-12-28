@@ -31,11 +31,11 @@
    "109C+10A0"
   ],
   "jp": "{T0}ふん、これでおしまいか？",
-  "en": "",
+  "en": "{T0}Hmph, is that all you've got?",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "10E0+10E4"
   ],
   "jp": "ピキピキピキ！ピキキ！",
-  "en": "",
+  "en": "Bzt bzt bzt! Bzzt!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "1114+1118"
   ],
   "jp": "{T0}来たか！",
-  "en": "",
+  "en": "{T0}Here they come!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "1164+1168"
   ],
   "jp": "{T1}我々はどうすればいい？",
-  "en": "",
+  "en": "{T1}What would you have us do?",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "1198+119C"
   ],
   "jp": "{T2}うん？……『吊るされた男』……か、",
-  "en": "",
+  "en": "{T2}Hm? ...'The Hanged Man'... is it?",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "11B0+11B4"
   ],
   "jp": "……いらん。",
-  "en": "",
+  "en": "...Don't need you.",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "11E4+11E8"
   ],
   "jp": "{T1}貴様を助けろとイシュタル様に言われている。",
-  "en": "",
+  "en": "{T1}Ishtar-sama has ordered me to assist you.",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "1218+121C"
   ],
   "jp": "{T2}助ける気なら手出しをするな……邪魔だ。",
-  "en": "",
+  "en": "{T2}If you want to help, stay out of it... You're in the way.",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,11 +148,11 @@
    "124C+1250"
   ],
   "jp": "{T1}ふん！……流れ者が！",
-  "en": "",
+  "en": "{T1}Hmph! ...Insolent drifter!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "12A8+12AC"
   ],
   "jp": "くそ！また先を越されちまった！",
-  "en": "",
+  "en": "Damn it! They beat us to it again!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "12C0+12C4"
   ],
   "jp": "ミューズ！あいつがわかるか！",
-  "en": "",
+  "en": "Muse! You know what that thing is!?",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,11 +200,11 @@
    "131C+1320"
   ],
   "jp": "ミューズ！",
-  "en": "",
+  "en": "Muse!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,11 +213,11 @@
    "1350+1354"
   ],
   "jp": "え、あ、はい、あの、すいません、",
-  "en": "",
+  "en": "Oh, ah, yes, um, I am sorry,",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,11 +226,11 @@
    "1368+136C"
   ],
   "jp": "あれは……鉄鋼剣士オシリウス！",
-  "en": "",
+  "en": "that is... Osirius, the Steel Swordsman!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,11 +239,11 @@
    "139C+13A0"
   ],
   "jp": "オシリウス！",
-  "en": "",
+  "en": "Osirius!",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,11 +252,11 @@
    "13B4+13B8"
   ],
   "jp": "てこたぁ、中にいるのはアル姉！？",
-  "en": "",
+  "en": "Then that's Big Sis Al inside!?",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,11 +265,11 @@
    "13E8+13EC"
   ],
   "jp": "……強えぇのか？",
-  "en": "",
+  "en": "...Is she tough?",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,11 +278,11 @@
    "141C+1420"
   ],
   "jp": "メチャメチャな！",
-  "en": "",
+  "en": "Like you wouldn't believe!",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,11 +291,11 @@
    "154C+1550"
   ],
   "jp": "……なんか聞こえねぇか？",
-  "en": "",
+  "en": "...Hey, you hear somethin'?",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,11 +304,11 @@
    "1580+1584"
   ],
   "jp": "い、いえ？別に？",
-  "en": "",
+  "en": "N-No? Not especially.",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,11 +317,11 @@
    "15B4+15B8"
   ],
   "jp": "……いや、俺の……ドルガイヤーの耳には",
-  "en": "",
+  "en": "...No, my ears... Dolgaiyar's ears",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,11 +330,11 @@
    "15CC+15D0"
   ],
   "jp": "何か聞こえて来るぜ……オシリウスの中からだ！",
-  "en": "",
+  "en": "are pickin' somethin' up... From inside Osirius!",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,11 +343,11 @@
    "1600+1604"
   ],
   "jp": "えぇ？",
-  "en": "",
+  "en": "What?",
   "max": 6,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,11 +356,11 @@
    "1634+1638"
   ],
   "jp": "すー……すー……すー………",
-  "en": "",
+  "en": "Zzz... Zzz... Zzz...",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,11 +369,11 @@
    "164C+1650"
   ],
   "jp": "く～、むにゃむにゃ……",
-  "en": "",
+  "en": "Zzzz, mnya mnya...",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,11 +395,11 @@
    "16A8+16AC"
   ],
   "jp": "ね……寝てるのか？",
-  "en": "",
+  "en": "Is... Is she asleep?",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -408,11 +408,11 @@
    "16C0+16C4"
   ],
   "jp": "……あんにゃろ～！なめやがってぇ！",
-  "en": "",
+  "en": "...Why, that little...! Ya think I'm a joke!?",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -421,11 +421,11 @@
    "16F4+16F8"
   ],
   "jp": "あっ！バカ！！待て！！",
-  "en": "",
+  "en": "Ah! You idiot!! Wait!!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -434,11 +434,11 @@
    "1758+175C"
   ],
   "jp": "ふ～危ねぇ危ねぇ……",
-  "en": "",
+  "en": "Phew, that was close...",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -447,11 +447,11 @@
    "1770+1774"
   ],
   "jp": "な、なんなんだあいつは？",
-  "en": "",
+  "en": "Wh-What's the deal with her?",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,11 +460,11 @@
    "17A4+17A8"
   ],
   "jp": "ぐ～………",
-  "en": "",
+  "en": "Zzz...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -473,11 +473,11 @@
    "17D8+17DC"
   ],
   "jp": "アルテミスは夢想剣の使い手です。",
-  "en": "",
+  "en": "Artemis is a master of the Dream Sword.",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -486,11 +486,11 @@
    "180C+1810"
   ],
   "jp": "……夢想剣？",
-  "en": "",
+  "en": "...Dream Sword?",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,11 +499,11 @@
    "1840+1844"
   ],
   "jp": "夢想剣は心を無にした状態で",
-  "en": "",
+  "en": "The Dream Sword is a style that shows its true worth",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,11 +512,11 @@
    "1858+185C"
   ],
   "jp": "始めてその真価を現わす剣法、つまり……",
-  "en": "",
+  "en": "only when the mind is empty. In other words...",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -525,11 +525,11 @@
    "188C+1890"
   ],
   "jp": "寝てる時こそ本領発揮ってわけか。",
-  "en": "",
+  "en": "She's at her best when she's asleep, huh?",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -538,11 +538,11 @@
    "18C0+18C4"
   ],
   "jp": "そういうことです。",
-  "en": "",
+  "en": "That is correct.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -551,11 +551,11 @@
    "198C+1990"
   ],
   "jp": "新手！？",
-  "en": "",
+  "en": "More of 'em!?",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,11 +564,11 @@
    "19B8+19BC"
   ],
   "jp": "見たこともない相手です！",
-  "en": "",
+  "en": "I have never seen this foe before!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -577,11 +577,11 @@
    "19E4+19E8"
   ],
   "jp": "待ち伏せてた！？",
-  "en": "",
+  "en": "They were lyin' in wait!?",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -590,11 +590,11 @@
    "19F4+19F8"
   ],
   "jp": "くそっ！あたいら……ハメられたみたいだな！",
-  "en": "",
+  "en": "Damn! Looks like we... got set up!",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -603,11 +603,11 @@
    "1A20+1A24"
   ],
   "jp": "さてと……久しぶりに楽しませてもらおうか。",
-  "en": "",
+  "en": "Well, now... It's been a while. Show me a good time.",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,11 +640,11 @@
    "1B68+1B6C"
   ],
   "jp": "{T2}フォルゴール！？",
-  "en": "",
+  "en": "{T2}Folgore!?",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,11 +653,11 @@
    "1B78+1B7C"
   ],
   "jp": "……邪魔だと言うに！",
-  "en": "",
+  "en": "...I told you, you're in the way!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -681,11 +681,11 @@
    "1BB4+1BB8"
   ],
   "jp": "{T1}クロスロード１１軍団の１。",
-  "en": "",
+  "en": "{T1}We are one of the eleven Legions of Crossroads.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -694,11 +694,11 @@
    "1BC4+1BC8"
   ],
   "jp": "『吊るされた男』の力、侮ってもらっては困る……",
-  "en": "",
+  "en": "Do not make light of the power of 'the Hanged Man'...",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -707,11 +707,11 @@
    "1BD4+1BD8"
   ],
   "jp": "ガーディアンを手にし武功を納めるのはこの私だ！",
-  "en": "",
+  "en": "The Guardian, and the glory, shall be mine!",
   "max": 46,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -720,11 +720,11 @@
    "1C38+1C3C"
   ],
   "jp": "囲まれちまった！",
-  "en": "",
+  "en": "They've got us surrounded!",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,11 +749,11 @@
    "1CEC+1CF0"
   ],
   "jp": "数で勝負ってわけか？",
-  "en": "",
+  "en": "Strength in numbers, is it?",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,11 +762,11 @@
    "1CFC+1D00"
   ],
   "jp": "えらく評価されちまったもんだ。",
-  "en": "",
+  "en": "Guess they think pretty highly of us.",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,11 +775,11 @@
    "1D0C+1D10"
   ],
   "jp": "行くぜミューズ！",
-  "en": "",
+  "en": "Let's go, Muse!",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -806,11 +806,11 @@
    "1D6C+1D70"
   ],
   "jp": "は、はい！",
-  "en": "",
+  "en": "Y-Yes!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -819,11 +819,11 @@
    "1EC0+1EC4"
   ],
   "jp": "{T2}おい、フォルゴール！",
-  "en": "",
+  "en": "{T2}Hey, Folgore!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -832,11 +832,11 @@
    "1ED0+1ED4"
   ],
   "jp": "マシントラブルだ。",
-  "en": "",
+  "en": "Machine trouble.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,11 +845,11 @@
    "1EE0+1EE4"
   ],
   "jp": "悪いが一旦退かせてもらうぜ！",
-  "en": "",
+  "en": "Sorry, but I'm pulling out for now!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,11 +858,11 @@
    "1F1C+1F20"
   ],
   "jp": "{T1}ふっ、好きにしろ。",
-  "en": "",
+  "en": "{T1}Hmph, do as you please.",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,11 +871,11 @@
    "1F2C+1F30"
   ],
   "jp": "ガーディアンの確保など、我が軍団でどうにでもなる。",
-  "en": "",
+  "en": "My Legion can secure the Guardian with ease.",
   "max": 50,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,11 +884,11 @@
    "1F90+1F94"
   ],
   "jp": "{T2}フォルゴール……",
-  "en": "",
+  "en": "{T2}Folgore...",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,11 +897,11 @@
    "1FA0+1FA4"
   ],
   "jp": "軍団長でありながら、自分の力量もわからぬとはな。",
-  "en": "",
+  "en": "A Legion commander, and blind to his own limits.",
   "max": 48,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,11 +910,11 @@
    "2090+2094"
   ],
   "jp": "{T1}ぐー……",
-  "en": "",
+  "en": "{T1}Zzz...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -923,11 +923,11 @@
    "209C+20A0"
   ],
   "jp": "{T2}アルテミス姉さん！{br}しっかりしてください！！",
-  "en": "",
+  "en": "{T2}Sister Artemis!{br}Please, pull yourself together!!",
   "max": 45,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -936,11 +936,11 @@
    "2108+210C"
   ],
   "jp": "{T1}むにゃ……むにゃ……",
-  "en": "",
+  "en": "{T1}Mnya... mnya...",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -949,11 +949,11 @@
    "2114+2118"
   ],
   "jp": "{T2}アル姉！いつまで寝てんだ！！{br}しっかりしてくれよ！",
-  "en": "",
+  "en": "{T2}Big Sis Al! How long ya gonna sleep!?{br}Snap out of it, will ya!?",
   "max": 51,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -963,11 +963,11 @@
    "26A0+26A4"
   ],
   "jp": "{T2}ほう、やるもんだな……",
-  "en": "",
+  "en": "{T2}Well, well. Not bad...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -977,11 +977,11 @@
    "26B0+26B4"
   ],
   "jp": "しばらく泳がせてみるか……",
-  "en": "",
+  "en": "Maybe I'll give them a little more rope...",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,11 +990,11 @@
    "2278+227C"
   ],
   "jp": "{T2}無謀だな……",
-  "en": "",
+  "en": "{T2}Reckless...",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,11 +1003,11 @@
    "22B4+22B8"
   ],
   "jp": "{T1}アルテミス姉さんは必ず救い出してみせます。",
-  "en": "",
+  "en": "{T1}I will save Sister Artemis, no matter what.",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,11 +1016,11 @@
    "2328+232C"
   ],
   "jp": "そ、そんな……",
-  "en": "",
+  "en": "N-No... It cannot be...",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,11 +1029,11 @@
    "2364+2368"
   ],
   "jp": "き、効いてねえのか！？",
-  "en": "",
+  "en": "I-It's not workin'!?",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1042,11 +1042,11 @@
    "2400+2404"
   ],
   "jp": "{T2}トライアースのドラグーン……",
-  "en": "",
+  "en": "{T2}So this is Tri-Earth's Dragoon...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1055,11 +1055,11 @@
    "2410+2414"
   ],
   "jp": "まんざらハッタリでもなさそうだな。",
-  "en": "",
+  "en": "Looks like the kid's not all bluff.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1068,11 +1068,11 @@
    "2420+2424"
   ],
   "jp": "少し泳がせてみるか……",
-  "en": "",
+  "en": "Maybe I'll give them a little more rope...",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1097,11 +1097,11 @@
    "247C+2480"
   ],
   "jp": "{T1}デカイの、あんた邪魔なんだよ！",
-  "en": "",
+  "en": "{T1}Hey, big guy, you're in my way!",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1110,11 +1110,11 @@
    "24B8+24BC"
   ],
   "jp": "{T2}悪いがこれも仕事でね。",
-  "en": "",
+  "en": "{T2}Sorry, but a job's a job.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,11 +1123,11 @@
    "252C+2530"
   ],
   "jp": "なっ、直撃したはずだぞ！",
-  "en": "",
+  "en": "Wha--!? That was a direct hit!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1136,11 +1136,11 @@
    "25C8+25CC"
   ],
   "jp": "{T2}ふっ、余興としてはまずまずといったとこか。",
-  "en": "",
+  "en": "{T2}Heh. Not a bad little opening act.",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1149,11 +1149,11 @@
    "25D8+25DC"
   ],
   "jp": "が、この程度では楽しめん。",
-  "en": "",
+  "en": "But it'll take more than that to entertain me.",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,11 +1162,11 @@
    "25E8+25EC"
   ],
   "jp": "もう少し身体を温めといてもらうか……",
-  "en": "",
+  "en": "I'll have you warm up a bit more first...",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1175,11 +1175,11 @@
    "2754+2758"
   ],
   "jp": "アルテミス姉さん！私です！ミューズです！！",
-  "en": "",
+  "en": "Sister Artemis! It is me! It is Muse!!",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1188,11 +1188,11 @@
    "276C+2770"
   ],
   "jp": "目を覚ましてください！",
-  "en": "",
+  "en": "Please, wake up!",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1201,11 +1201,11 @@
    "27A0+27A4"
   ],
   "jp": "ぐー……、ぐ……",
-  "en": "",
+  "en": "Zzz... Zz...",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1214,11 +1214,11 @@
    "281C+2820"
   ],
   "jp": "くっっっ！",
-  "en": "",
+  "en": "Nghhh!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1227,11 +1227,11 @@
    "2834+2838"
   ],
   "jp": "予想はしてたが、やっぱり力ずくか……",
-  "en": "",
+  "en": "I kinda figured, but it's gonna take force, huh...",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1240,11 +1240,11 @@
    "2868+286C"
   ],
   "jp": "やはり……それしか………",
-  "en": "",
+  "en": "So that is... the only way...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,11 +1253,11 @@
    "289C+28A0"
   ],
   "jp": "ううん……ミュ……ズ………？",
-  "en": "",
+  "en": "Mmm... M... Muse...?",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,11 +1279,11 @@
    "2D30+2D34"
   ],
   "jp": "{T0}なんという失態！",
-  "en": "",
+  "en": "{T0}What a disgrace!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1292,11 +1292,11 @@
    "2D40+2D44"
   ],
   "jp": "このままではシン様に顔向けできん！",
-  "en": "",
+  "en": "I can never face Shin-sama like this!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1305,11 +1305,11 @@
    "2DC0+2DC4"
   ],
   "jp": "{T1}ディアナ！",
-  "en": "",
+  "en": "{T1}Diana!",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1318,11 +1318,11 @@
    "2DD0+2DD4"
   ],
   "jp": "その鉄鋼兵はあなたと刺し違えるつもりです！",
-  "en": "",
+  "en": "That steel soldier means to take you down with it!",
   "max": 42,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1331,11 +1331,11 @@
    "2E0C+2E10"
   ],
   "jp": "{T2}大丈夫！",
-  "en": "",
+  "en": "{T2}No sweat!",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1344,11 +1344,11 @@
    "2E1C+2E20"
   ],
   "jp": "アル姉の前でヘマはやんないよ！",
-  "en": "",
+  "en": "I'm not gonna mess up in front of Big Sis Al!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1357,11 +1357,11 @@
    "2E58+2E5C"
   ],
   "jp": "{T2}アル姉が見てるとあっちゃ、",
-  "en": "",
+  "en": "{T2}Not with Big Sis Al watchin'!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1370,11 +1370,11 @@
    "2E68+2E6C"
   ],
   "jp": "気ぃ抜いた戦い方はできないね！！",
-  "en": "",
+  "en": "No way can I get sloppy now!!",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1383,11 +1383,11 @@
    "2F3C+2F40"
   ],
   "jp": "これで全部片付いたな……",
-  "en": "",
+  "en": "That's the last of 'em...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1396,11 +1396,11 @@
    "2F4C+2F50"
   ],
   "jp": "今がチャンスだ。",
-  "en": "",
+  "en": "Now's our chance.",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1409,11 +1409,11 @@
    "3000+3004"
   ],
   "jp": "オシリウスの動きが止まった！？",
-  "en": "",
+  "en": "Osirius stopped movin'!?",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1422,11 +1422,11 @@
    "3074+3078"
   ],
   "jp": "{T2}アルテミス姉さん！",
-  "en": "",
+  "en": "{T2}Sister Artemis!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1448,11 +1448,11 @@
    "30B0+30B4"
   ],
   "jp": "{T1}ううん……ミュ……ズ………？",
-  "en": "",
+  "en": "{T1}Mmm... M... Muse...?",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1461,11 +1461,11 @@
    "318C+3190"
   ],
   "jp": "{T2}まぁそんなもんだろう。",
-  "en": "",
+  "en": "{T2}Well, that's about what I expected.",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1474,11 +1474,11 @@
    "319C+31A0"
   ],
   "jp": "フォルゴール程度ではな……",
-  "en": "",
+  "en": "Folgore was never going to do better...",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1487,11 +1487,11 @@
    "31D8+31DC"
   ],
   "jp": "{T1}気をつけて大地！",
-  "en": "",
+  "en": "{T1}Be careful, Daichi!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1500,11 +1500,11 @@
    "31E8+31EC"
   ],
   "jp": "青い鉄鋼兵がまた現れました！",
-  "en": "",
+  "en": "The blue steel soldier has appeared again!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1513,11 +1513,11 @@
    "3224+3228"
   ],
   "jp": "{T2}準備運動はすんだかい？",
-  "en": "",
+  "en": "{T2}All warmed up?",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1526,11 +1526,11 @@
    "3234+3238"
   ],
   "jp": "なら、ぼちぼち俺も暴れさせてもらうぜ。",
-  "en": "",
+  "en": "Then it's about time I cut loose, too.",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1539,11 +1539,11 @@
    "32E0+32E4"
   ],
   "jp": "{T0}どうした？",
-  "en": "",
+  "en": "{T0}What's wrong?",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1552,11 +1552,11 @@
    "32F0+32F4"
   ],
   "jp": "休む暇があるなら闘って見せろ！！",
-  "en": "",
+  "en": "If you've got time to rest, get up and fight!!",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

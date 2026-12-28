@@ -18,11 +18,11 @@
    "254+258"
   ],
   "jp": "{N01}{T1}鉄鋼蒼鬼……",
-  "en": "",
+  "en": "{N01}{T1}The Steel Blue Ogre...",
   "max": 17,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "314+318"
   ],
   "jp": "{N13}{T2}力の差は歴然だ。",
-  "en": "",
+  "en": "{N13}{T2}The gap in power's plain as day.",
   "max": 21,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "324+328"
   ],
   "jp": "今なら逃がしてやってもいいんだぜ？",
-  "en": "",
+  "en": "Walk away now, and I might just let you go.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "3D8+3DC"
   ],
   "jp": "{N02}{T1}ふざけるな！",
-  "en": "",
+  "en": "{N02}{T1}Don't mess with us!",
   "max": 17,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "3E8+3EC"
   ],
   "jp": "調子にのってると痛い目みるよ！！",
-  "en": "",
+  "en": "Get too cocky and you're gonna get hurt!!",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "49C+4A0"
   ],
   "jp": "{N03}{T1}私達を怒らせた事を後悔させてあげます。",
-  "en": "",
+  "en": "{N03}{T1}We shall make you regret having angered us.",
   "max": 43,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "55C+560"
   ],
   "jp": "{N13}{T2}口の減らないお嬢ちゃん達だ……",
-  "en": "",
+  "en": "{N13}{T2}What mouthy little missies you are...",
   "max": 35,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "56C+570"
   ],
   "jp": "鉄鋼蒼鬼の実力、身を持って知るがいいさ。",
-  "en": "",
+  "en": "Learn firsthand what the Steel Blue Ogre can do.",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

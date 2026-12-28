@@ -18,11 +18,11 @@
    "488+48C"
   ],
   "jp": "どうりゃああ！",
-  "en": "",
+  "en": "Hiyaaaah!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "578+57C"
   ],
   "jp": "あ、あわわわわ……お、お客様……",
-  "en": "",
+  "en": "Oh, oh dear, oh dear... M-Ma'am...",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "5AC+5B0"
   ],
   "jp": "ん？何だよ？試し切りしていいって",
-  "en": "",
+  "en": "Huh? What? You told me",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "5C4+5C8"
   ],
   "jp": "言ったじゃないかよ？",
-  "en": "",
+  "en": "I could test the blade, didn't ya?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "5F8+5FC"
   ],
   "jp": "は、はい……ですから……こちらの木材をですね。",
-  "en": "",
+  "en": "Y-Yes... And for that...{br}we have this piece of wood here...",
   "max": 46,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "62C+630"
   ],
   "jp": "けっ！そんなモンでホントの切れ味が",
-  "en": "",
+  "en": "Pah! Like that thing's gonna show me",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "644+648"
   ],
   "jp": "わかるかっつ～の！どうりゃあ！",
-  "en": "",
+  "en": "how sharp it really is! Hiyaaah!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "6B4+6B8"
   ],
   "jp": "ふ、ふわわわわ～！だ{space}誰か止めてくれ～！",
-  "en": "",
+  "en": "Fwa-wa-waaah! Please,{space}somebody stop heeer!",
   "max": 39,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "728+72C"
   ],
   "jp": "ディアナ！",
-  "en": "",
+  "en": "Diana!",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "7B8+7BC"
   ],
   "jp": "ん？アル姉……それに大地？",
-  "en": "",
+  "en": "Huh? Big Sis Al... and Daichi?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,11 +148,11 @@
    "82C+830"
   ],
   "jp": "どうだアルテミス、あのディアナは本物か？",
-  "en": "",
+  "en": "What do ya think, Artemis?{br}Is that Diana the real one?",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "86C+870"
   ],
   "jp": "……試してみては？",
-  "en": "",
+  "en": "...Why not test her?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "8E4+8E8"
   ],
   "jp": "試す？",
-  "en": "",
+  "en": "Test her?",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,11 +187,11 @@
    "95C+960"
   ],
   "jp": "ふふ……わかってるでしょ？",
-  "en": "",
+  "en": "Hee hee... You know how, don't you?",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,11 +200,11 @@
    "9F4+9F8"
   ],
   "jp": "よっしゃ！",
-  "en": "",
+  "en": "You got it!",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,11 +213,11 @@
    "A4C+A50"
   ],
   "jp": "え、あ、おう、大地。",
-  "en": "",
+  "en": "Huh, oh, hey, Daichi.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,11 +226,11 @@
    "A64+A68"
   ],
   "jp": "あれ？なんで……",
-  "en": "",
+  "en": "Wait, how come you're...",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,11 +239,11 @@
    "AC0+AC4"
   ],
   "jp": "あひゃひゃれりろれら～！",
-  "en": "",
+  "en": "Ahyahya-lala-rero-rero-laaa!",
   "max": 24,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,11 +252,11 @@
    "B44+B48"
   ],
   "jp": "あ！と、止まった！？",
-  "en": "",
+  "en": "Ah! Sh-She stopped!?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,11 +265,11 @@
    "BB0+BB4"
   ],
   "jp": "な～にしやがんでい！",
-  "en": "",
+  "en": "What the heck was that for!?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,11 +278,11 @@
    "BF0+BF4"
   ],
   "jp": "どうやら本物らしいな。",
-  "en": "",
+  "en": "Looks like you're the real one.",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,11 +291,11 @@
    "C08+C0C"
   ],
   "jp": "話は後だ。とにかく一緒に来い！",
-  "en": "",
+  "en": "I'll explain later. Just come with us!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,11 +304,11 @@
    "C68+C6C"
   ],
   "jp": "５０１５テスト１",
-  "en": "",
+  "en": "5015 Test 1",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,11 +317,11 @@
    "CB8+CBC"
   ],
   "jp": "５０１５テスト２",
-  "en": "",
+  "en": "5015 Test 2",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,11 +330,11 @@
    "D08+D0C"
   ],
   "jp": "５０１５テスト３",
-  "en": "",
+  "en": "5015 Test 3",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,11 +343,11 @@
    "D58+D5C"
   ],
   "jp": "５０１５テスト４",
-  "en": "",
+  "en": "5015 Test 4",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,11 +356,11 @@
    "DA8+DAC"
   ],
   "jp": "５０１５テスト５",
-  "en": "",
+  "en": "5015 Test 5",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,11 +369,11 @@
    "E10+E14"
   ],
   "jp": "５０１５テスト６",
-  "en": "",
+  "en": "5015 Test 6",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,11 +382,11 @@
    "E78+E7C"
   ],
   "jp": "５０１５テスト７",
-  "en": "",
+  "en": "5015 Test 7",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -395,11 +395,11 @@
    "EE0+EE4"
   ],
   "jp": "５０１５テスト８",
-  "en": "",
+  "en": "5015 Test 8",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

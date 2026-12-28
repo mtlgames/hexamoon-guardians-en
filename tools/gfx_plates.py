@@ -11,6 +11,7 @@ import numpy as np
 from PIL import Image
 
 import extract
+import gfx
 import latin
 import tim
 
@@ -59,8 +60,7 @@ def main():
             cell[a, b] = INK
         px[y:y + 16, x:x + 64] = cell
     data[PIXELS:PIXELS + 128 * 256] = (px[:, 0::2] | px[:, 1::2] << 4).tobytes()
-    (ROOT / "build/gfx").mkdir(parents=True, exist_ok=True)
-    (ROOT / f"build/gfx/{FILE}.bin").write_bytes(data)
+    gfx.save(FILE, bytes(data))
     shot = tim.read_tim(bytes(data), 0, 2)[0]
     shot.resize((1024, 1024), Image.NEAREST).save(ROOT / "work/gfx/plates_en.png")
     print("52 name plates")
@@ -77,7 +77,7 @@ def file_label():
                 if bits >> row & 1:
                     at, shift = PIXELS + (top + row) * 128 + x // 2, x % 2 * 4
                     data[at] = data[at] & ~(15 << shift) | INK << shift
-    (ROOT / "build/gfx/1417_9999.bin").write_bytes(data)
+    gfx.save("1417_9999", bytes(data))
     tim.read_tim(bytes(data))[0].crop((0, 0, 64, 24)).resize((512, 192), Image.NEAREST).save(ROOT / "work/gfx/en/1253.png")
     print("1 label")
 

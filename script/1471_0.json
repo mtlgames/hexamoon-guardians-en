@@ -31,11 +31,11 @@
    "744+748"
   ],
   "jp": "ありえない",
-  "en": "",
+  "en": "Impossible",
   "max": 10,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  }
 ]

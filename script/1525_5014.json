@@ -18,11 +18,11 @@
    "370+374"
   ],
   "jp": "うわ～可愛い～～！",
-  "en": "",
+  "en": "Ooooh, so cuuute!",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "3A4+3A8"
   ],
   "jp": "ルーン！",
-  "en": "",
+  "en": "Lune!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "454+458"
   ],
   "jp": "あ？ダイチィ……？何やってんの？",
-  "en": "",
+  "en": "Huh? Daichiii...? What're you doing?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "494+498"
   ],
   "jp": "お、おまえ……ルーン……だよな？",
-  "en": "",
+  "en": "Y-You're... Lune... right?",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "4D4+4D8"
   ],
   "jp": "……えぇ？",
-  "en": "",
+  "en": "...Huh?",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "514+518"
   ],
   "jp": "生物部の４匹の子犬の名前……言ってみろ。",
-  "en": "",
+  "en": "The Biology Club's four puppies...{br}Tell me their names.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "554+558"
   ],
   "jp": "エウテルペ、メールポメネ、テルプシコラ、",
-  "en": "",
+  "en": "Euterpe, Melpomene, Terpsichore,",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "56C+570"
   ],
   "jp": "ポリヒュムネア。",
-  "en": "",
+  "en": "and Polyhymnia.",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "5E4+5E8"
   ],
   "jp": "よしよし本物だな。",
-  "en": "",
+  "en": "Okay, okay, you're the real one.",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "624+628"
   ],
   "jp": "なんなの～？",
-  "en": "",
+  "en": "What's going ooon?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,11 +148,11 @@
    "664+668"
   ],
   "jp": "いいから一緒に来い！",
-  "en": "",
+  "en": "Never mind, just come with me!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "67C+680"
   ],
   "jp": "いいか、絶対俺の側を離れるなよ！",
-  "en": "",
+  "en": "Listen, don't you dare leave my side!",
   "max": 32,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "6BC+6C0"
   ],
   "jp": "あ、ちょっと……うわぁ～！？",
-  "en": "",
+  "en": "Ah, wait a... Whoaaa!?",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,11 +187,11 @@
    "71C+720"
   ],
   "jp": "５０１４テスト１",
-  "en": "",
+  "en": "5014 Test 1",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,11 +200,11 @@
    "784+788"
   ],
   "jp": "５０１４テスト２",
-  "en": "",
+  "en": "5014 Test 2",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,11 +213,11 @@
    "7D4+7D8"
   ],
   "jp": "５０１４テスト３",
-  "en": "",
+  "en": "5014 Test 3",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,11 +226,11 @@
    "824+828"
   ],
   "jp": "５０１４テスト４",
-  "en": "",
+  "en": "5014 Test 4",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,11 +239,11 @@
    "874+878"
   ],
   "jp": "５０１４テスト５",
-  "en": "",
+  "en": "5014 Test 5",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,11 +252,11 @@
    "8C4+8C8"
   ],
   "jp": "５０１４テスト６",
-  "en": "",
+  "en": "5014 Test 6",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,11 +265,11 @@
    "914+918"
   ],
   "jp": "５０１４テスト７",
-  "en": "",
+  "en": "5014 Test 7",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,11 +278,11 @@
    "964+968"
   ],
   "jp": "５０１４テスト８",
-  "en": "",
+  "en": "5014 Test 8",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

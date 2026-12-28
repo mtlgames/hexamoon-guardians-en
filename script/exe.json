@@ -6,11 +6,11 @@
    "5510+5550"
   ],
   "jp": "ＰＲＩＮＴＲ：口パク",
-  "en": "",
+  "en": "PRINTR: lip sync",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,11 +188,11 @@
    "7824+78B0"
   ],
   "jp": "ＶＩＳ：色数が不正です",
-  "en": "",
+  "en": "VIS: invalid color count",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,11 +214,11 @@
    "79BC+7A48"
   ],
   "jp": "ＶＩＳＦ：色数が不正です",
-  "en": "",
+  "en": "VISF: invalid color count",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,11 +266,11 @@
    "7BCC+7C78"
   ],
   "jp": "ＶＩＳＳ：色数が不正です",
-  "en": "",
+  "en": "VISS: invalid color count",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -533,11 +533,11 @@
    "D4C8+D4D0"
   ],
   "jp": "ファイルＩＤが不正です：ｈｄＦｉｌｅＳｅａｒｃｈ",
-  "en": "",
+  "en": "Invalid file ID: hdFileSearch",
   "max": 48,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -663,11 +663,11 @@
    "ECC0+ECC8"
   ],
   "jp": "ＣＤが変",
-  "en": "",
+  "en": "Bad CD",
   "max": 8,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1510,11 +1510,11 @@
    "120E4+120EC"
   ],
   "jp": "ＢＧＭ二重読みこみ",
-  "en": "",
+  "en": "BGM loaded twice",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1523,11 +1523,11 @@
    "12438+12440"
   ],
   "jp": "ＳＹＳＳＥ二重読みこみ",
-  "en": "",
+  "en": "SYSSE loaded twice",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1536,11 +1536,11 @@
    "12518+12520"
   ],
   "jp": "ＢＴＬＳＥ二重読みこみ",
-  "en": "",
+  "en": "BTLSE loaded twice",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1549,11 +1549,11 @@
    "12BB8+12BC0"
   ],
   "jp": "ＡＤＶＳＥ二重読みこみ",
-  "en": "",
+  "en": "ADVSE loaded twice",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,11 +1562,11 @@
    "13288+13290"
   ],
   "jp": "ＢｔｌＬｏｃａｌＳＥ二重読みこみ",
-  "en": "",
+  "en": "BtlLocalSE loaded twice",
   "max": 32,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1790,11 +1790,11 @@
    "1C220+1C228"
   ],
   "jp": "ｈｄＶＭｏｖＶｒａｍ：画像高さ",
-  "en": "",
+  "en": "hdVMovVram: image height",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1803,11 +1803,11 @@
    "1C2B0+1C2B8"
   ],
   "jp": "ｈｄＶＭｏｖＶｒａｍ：画像幅",
-  "en": "",
+  "en": "hdVMovVram: image width",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1885,11 +1885,11 @@
    "1ED38+1ED40"
   ],
   "jp": "名前が不正",
-  "en": "",
+  "en": "Invalid name",
   "max": 10,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1898,11 +1898,11 @@
    "1EE08+1EEBC"
   ],
   "jp": "文字列をスタックに積めません",
-  "en": "",
+  "en": "Cannot push string onto stack",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1912,11 +1912,11 @@
    "1F040+1F048"
   ],
   "jp": "文字変数が不正です",
-  "en": "",
+  "en": "Invalid character variable",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1925,11 +1925,11 @@
    "220E0+220E8"
   ],
   "jp": "ｂｔｔＤｅｌｅｔｅＵｎｉｔ：居ない",
-  "en": "",
+  "en": "bttDeleteUnit: not found",
   "max": 34,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,11 +2026,11 @@
    "23910+23930"
   ],
   "jp": "ｂｔＳｅｔＳｔａｇｅＰａｒａｍ：多い",
-  "en": "",
+  "en": "btSetStageParam: too many",
   "max": 36,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2051,11 +2051,11 @@
    "23950+23958"
   ],
   "jp": "ｂｔＳｅｔＳｔａｇｅＰａｒａｍ：居ない",
-  "en": "",
+  "en": "btSetStageParam: not found",
   "max": 38,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2087,11 +2087,11 @@
    "2D9E8+2D9F0"
   ],
   "jp": "ｂｔＣａｓｈＣｈｋ：画像が無い",
-  "en": "",
+  "en": "btCashChk: no image",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2214,11 +2214,11 @@
    "2A1FC+2A200"
   ],
   "jp": "{N01}{T2}大地、気をつけてください。{br}鉄鋼烈風の名は伊達ではありません。",
-  "en": "",
+  "en": "{N01}{T2}Daichi, please be careful.{br}The Steel Gale did not earn that name for nothing.",
   "max": 66,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2227,11 +2227,11 @@
    "2A204+2A20C"
   ],
   "jp": "{N02}{T1}……ミ……ュ………ズ……",
-  "en": "",
+  "en": "{N02}{T1}...M... Mu... se...",
   "max": 29,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2254,11 +2254,11 @@
    "2A3DC+2A3E0"
   ],
   "jp": "{N41}{T1}伝説は所詮伝説。{br}我が愛機スカトバッハの力とくと見よ！",
-  "en": "",
+  "en": "{N41}{T1}A legend is only a legend.{br}Behold the power of my beloved Scathach!",
   "max": 58,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2267,11 +2267,11 @@
    "2A3E4+2A3EC"
   ],
   "jp": "{N01}{T2}誰であろうと、邪魔はさせません。",
-  "en": "",
+  "en": "{N01}{T2}Whoever you are, I will not let you interfere.",
   "max": 37,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2280,11 +2280,11 @@
    "2A464+2A468"
   ],
   "jp": "{N41}{T1}伝説とは世迷いごとを……{br}現実を教えてやろう！",
-  "en": "",
+  "en": "{N41}{T1}Legends? Mere babble...{br}Allow me to teach you reality!",
   "max": 50,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2293,11 +2293,11 @@
    "2A46C+2A474"
   ],
   "jp": "{N02}{T2}ザグレウスをなめんなあ！",
-  "en": "",
+  "en": "{N02}{T2}Don't you mess with Zagreus!",
   "max": 29,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2306,11 +2306,11 @@
    "2A4EC+2A4F0"
   ],
   "jp": "{N03}{T1}ぐー……",
-  "en": "",
+  "en": "{N03}{T1}Zzz...",
   "max": 13,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2319,11 +2319,11 @@
    "2A4F4+2A4FC"
   ],
   "jp": "{N01}{T2}アルテミス姉さん！{br}しっかりしてください！！",
-  "en": "",
+  "en": "{N01}{T2}Sister Artemis!{br}Please, pull yourself together!!",
   "max": 48,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2332,11 +2332,11 @@
    "2A574+2A578"
   ],
   "jp": "{N03}{T1}むにゃ……むにゃ……",
-  "en": "",
+  "en": "{N03}{T1}Mnya... mnya...",
   "max": 25,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2345,11 +2345,11 @@
    "2A57C+2A584"
   ],
   "jp": "{N02}{T2}アル姉！いつまで寝てんだ！！{br}しっかりしてくれよ！",
-  "en": "",
+  "en": "{N02}{T2}Big Sis Al! How long ya gonna sleep!?{br}Snap out of it, will ya!?",
   "max": 54,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,11 +2371,11 @@
    "2A68C+2A690"
   ],
   "jp": "{N02}{T2}ごめんよ、セレン！",
-  "en": "",
+  "en": "{N02}{T2}Sorry, Selene!",
   "max": 23,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2399,11 +2399,11 @@
    "2A720+2A724"
   ],
   "jp": "{N03}{T2}ペンテウス……セレンを守って！",
-  "en": "",
+  "en": "{N03}{T2}Pentheus... Please, protect Selene!",
   "max": 35,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2412,11 +2412,11 @@
    "2A7B4+2A7B8"
   ],
   "jp": "{N04}{T2}……い、痛かったかな？",
-  "en": "",
+  "en": "{N04}{T2}...D-Did Lu hurt you?",
   "max": 27,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2425,11 +2425,11 @@
    "2A844+2A848"
   ],
   "jp": "{N45}{T1}イザユカン……彼岸ノムコウヘ……",
-  "en": "",
+  "en": "{N45}{T1}Come, let us go... beyond the far shore...",
   "max": 37,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2438,11 +2438,11 @@
    "2A84C+2A854"
   ],
   "jp": "{N06}笑止……{br}誰であろうと、今の私達を止める事はできません！",
-  "en": "",
+  "en": "{N06}How laughable...{br}No one, whoever they may be, can stop us now!",
   "max": 58,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2451,11 +2451,11 @@
    "2A8D4+2A8D8"
   ],
   "jp": "{N45}{T1}ヨクキタ……ヨクゾキタ……{br}知リ……絶望ヘト向カウガヨイ………",
-  "en": "",
+  "en": "{N45}{T1}You have come... At last, you have come...{br}Now know... and go forth unto despair...",
   "max": 66,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2477,11 +2477,11 @@
    "2A964+2A968"
   ],
   "jp": "{N01}{T2}お願いです！退いてください！！",
-  "en": "",
+  "en": "{N01}{T2}I beg you! Please, stand aside!!",
   "max": 35,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2490,11 +2490,11 @@
    "2A96C+2A974"
   ],
   "jp": "{N48}退くほどの技量ならば、戦場へ赴きはせぬわ！",
-  "en": "",
+  "en": "{N48}Were I one to stand aside, I would not take the field!",
   "max": 45,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,11 +2503,11 @@
    "2AA48+2AA4C"
   ],
   "jp": "{N02}{T2}悪いけど時間がないんでね。{br}ちゃっちゃと終わらせてもらうよ！",
-  "en": "",
+  "en": "{N02}{T2}Sorry, but we're short on time.{br}Gonna wrap this up real quick!",
   "max": 64,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2516,11 +2516,11 @@
    "2AA50+2AA58"
   ],
   "jp": "{N48}笑止！うぬらはここで消えるのだ！！",
-  "en": "",
+  "en": "{N48}Laughable! Here you shall vanish, all of you!!",
   "max": 37,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2529,11 +2529,11 @@
    "2AB2C+2AB30"
   ],
   "jp": "{N03}{T2}数で戦いの優劣は決まるわけではありません。",
-  "en": "",
+  "en": "{N03}{T2}Numbers alone do not decide who wins a battle.",
   "max": 47,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,11 +2542,11 @@
    "2AB34+2AB3C"
   ],
   "jp": "{N47}要はぁ、勝てば良いんだろぉぉ？",
-  "en": "",
+  "en": "{N47}All we gotta dooo... is winnn, riiight?",
   "max": 33,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2555,11 +2555,11 @@
    "2AC10+2AC14"
   ],
   "jp": "{N04}{T2}オルフェウス、みんなやっつけちゃえー！",
-  "en": "",
+  "en": "{N04}{T2}Orpheus, go beat 'em all uuup!",
   "max": 43,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2568,11 +2568,11 @@
    "2AC18+2AC20"
   ],
   "jp": "{N47}いちいちぃ、うるさいんだよぉぉ！",
-  "en": "",
+  "en": "{N47}Yap, yap, yaaap... You're so noisyyy!",
   "max": 35,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2581,11 +2581,11 @@
    "2ACF4+2ACF8"
   ],
   "jp": "{N05}{T2}コンディション、オールグリーン！{br}行くよペンテウス！！",
-  "en": "",
+  "en": "{N05}{T2}Condition, all green!{br}Let's go, Pentheus!!",
   "max": 58,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2594,11 +2594,11 @@
    "2ACFC+2AD04"
   ],
   "jp": "{N46}鉄鋼羅漢ペンテウスか……{br}面白い、相手にとって不足はない。",
-  "en": "",
+  "en": "{N46}The Steel Arhat, Pentheus...?{br}Interesting. A most worthy opponent.",
   "max": 60,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2607,11 +2607,11 @@
    "2ADD4+2ADD8"
   ],
   "jp": "{N06}{T2}アクタイオン……私に力を……",
-  "en": "",
+  "en": "{N06}{T2}Actaeon... Lend me your strength...",
   "max": 33,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2620,11 +2620,11 @@
    "2ADDC+2ADE4"
   ],
   "jp": "{N46}プライデリ、参る！！",
-  "en": "",
+  "en": "{N46}Pryderi, at your service. Have at you!!",
   "max": 23,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2902,11 +2902,11 @@
    "34C00+34C08"
   ],
   "jp": "{T2}お願いルーン、",
-  "en": "",
+  "en": "{T2}Please, Lune,",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2915,11 +2915,11 @@
    "34C0C+34C14"
   ],
   "jp": "少しの間だけ辛抱して……",
-  "en": "",
+  "en": "bear with it for just a little while...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2928,11 +2928,11 @@
    "34C3C+34C44"
   ],
   "jp": "{T1}るるるるる～、ふーっっ！！",
-  "en": "",
+  "en": "{T1}Grrrrrr... Hsssss!!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2942,11 +2942,11 @@
    "36704+3670C"
   ],
   "jp": "{T2}みんな早く……！",
-  "en": "",
+  "en": "{T2}Everyone, hurry...!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2956,11 +2956,11 @@
    "36710+36718"
   ],
   "jp": "ドルガイヤーだけでは長く持ちません！！",
-  "en": "",
+  "en": "Dolgaiyar alone cannot hold out for long!!",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2969,11 +2969,11 @@
    "34CF4+34CFC"
   ],
   "jp": "{T2}ルーン！しっかりして！！",
-  "en": "",
+  "en": "{T2}Lune! Pull yourself together!!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2982,11 +2982,11 @@
    "34D24+34D2C"
   ],
   "jp": "{T1}るー……るるる……",
-  "en": "",
+  "en": "{T1}Grrr... Grrrrr...",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2995,11 +2995,11 @@
    "34D50+34D58"
   ],
   "jp": "{T2}今すぐ私がそっちに……",
-  "en": "",
+  "en": "{T2}I am coming to you right now...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3008,11 +3008,11 @@
    "34DDC+34DE4"
   ],
   "jp": "きゃっ！",
-  "en": "",
+  "en": "Eek!",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3021,11 +3021,11 @@
    "34E0C+34E14"
   ],
   "jp": "こんなムチャクチャに暴れられちゃ、",
-  "en": "",
+  "en": "With all this crazy thrashin' around,",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3034,11 +3034,11 @@
    "34E18+34E20"
   ],
   "jp": "コクピットに近づくなんて無理だぜ！！",
-  "en": "",
+  "en": "there's no way we can get near the cockpit!!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3047,11 +3047,11 @@
    "34E50+34E58"
   ],
   "jp": "{T0}ディアナ！アル姉さん！",
-  "en": "",
+  "en": "{T0}Diana! Sister Al!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3060,11 +3060,11 @@
    "34E5C+34E64"
   ],
   "jp": "一瞬でいいの、オルフェウスの動きを止めて！！",
-  "en": "",
+  "en": "Just for a moment! Stop Orpheus from moving!!",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3233,11 +3233,11 @@
    "37FBC+37FC4"
   ],
   "jp": "{T1}るるるるる～、ふーっっ！！",
-  "en": "",
+  "en": "{T1}Grrrrrr... Hsssss!!",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3725,11 +3725,11 @@
    "1E318+1E320"
   ],
   "jp": "数が変",
-  "en": "",
+  "en": "Bad number",
   "max": 6,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

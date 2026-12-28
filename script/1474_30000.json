@@ -5,11 +5,11 @@
    "300+304"
   ],
   "jp": "{hash00}{reset}１　：簡易画面構成＿Ａ　２５６×１９２ｄｏｔ",
-  "en": "",
+  "en": "{hash00}{reset}1 : Simple layout A  256×192 dots",
   "max": 48,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -18,11 +18,11 @@
    "310+314"
   ],
   "jp": "２　：簡易画面構成＿Ｂ　２１３×１６０ｄｏｔ",
-  "en": "",
+  "en": "2 : Simple layout B  213×160 dots",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "320+324"
   ],
   "jp": "３　：簡易画面構成＿Ｃ　２１３×１６０ｄｏｔ",
-  "en": "",
+  "en": "3 : Simple layout C  213×160 dots",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "330+334"
   ],
   "jp": "４　：簡易画面構成＿Ｄ　２１３×１６０ｄｏｔ",
-  "en": "",
+  "en": "4 : Simple layout D  213×160 dots",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "340+344"
   ],
   "jp": "５　：ミューズ　　　　　３２０×２４０ｄｏｔ",
-  "en": "",
+  "en": "5 : Muse              320×240 dots",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "350+354"
   ],
   "jp": "６　：大地　　　　　　　３２０×２４０ｄｏｔ",
-  "en": "",
+  "en": "6 : Daichi             320×240 dots",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "360+364"
   ],
   "jp": "７　：作成途中",
-  "en": "",
+  "en": "7 : Unfinished",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "370+374"
   ],
   "jp": "８　：メインメニューへ！",
-  "en": "",
+  "en": "8 : To the main menu!",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

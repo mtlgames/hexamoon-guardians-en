@@ -219,10 +219,25 @@ def render(spec, group):
     return original, encode(data, image)
 
 
+@functools.cache
+def unpacked():
+    """{file bytes: [names]}: the archive holds some pictures two or three times."""
+    copies = {}
+    for path in sorted((ROOT / "work/unpacked").glob("*.bin")):
+        copies.setdefault(path.read_bytes(), []).append(path.stem)
+    return copies
+
+
+def save(name, data):
+    """Write one redrawn file under its own name and that of every identical copy."""
+    TIMS.mkdir(parents=True, exist_ok=True)
+    for copy in unpacked()[(ROOT / "work/unpacked" / f"{name}.bin").read_bytes()]:
+        (TIMS / f"{copy}.bin").write_bytes(data)
+
+
 def main(args):
     sheet = "--sheet" in args
     names = [a for a in args if a != "--sheet"] or sorted(p.stem for p in SPECS.glob("*.json"))
-    TIMS.mkdir(parents=True, exist_ok=True)
     SHOTS.mkdir(parents=True, exist_ok=True)
     for name in names:
         group = json.loads((SPECS / f"{name}.json").read_text(encoding="utf-8"))
@@ -231,7 +246,7 @@ def main(args):
             if "keep" in spec:
                 continue
             original, data = render(spec, group)
-            (TIMS / f"{spec['file']}.bin").write_bytes(data)
+            save(spec["file"], data)
             english = tim.read_tim(data)[0]
             english.save(SHOTS / f"{spec['row']:04d}.png")
             pairs.append((original, english))

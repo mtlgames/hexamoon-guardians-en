@@ -49,11 +49,11 @@
    "4D0+4D4"
   ],
   "jp": "こいつはやっかいな相手だな……",
-  "en": "",
+  "en": "This one's gonna be trouble...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,11 +77,11 @@
    "538+53C"
   ],
   "jp": "どうする？",
-  "en": "",
+  "en": "What do we do?",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,11 +90,11 @@
    "5A0+5A4"
   ],
   "jp": "行くしかないだろ！",
-  "en": "",
+  "en": "What else? We go for it!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -117,11 +117,11 @@
    "608+60C"
   ],
   "jp": "待って！あれを見て！",
-  "en": "",
+  "en": "Wait! Look at that!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,11 +130,11 @@
    "7D4+7D8"
   ],
   "jp": "しまった！いつの間に！",
-  "en": "",
+  "en": "Damn! When did that happen!?",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -143,11 +143,11 @@
    "AD8+ADC"
   ],
   "jp": "この、ようやく捕まえたぜ！",
-  "en": "",
+  "en": "Gotcha! Finally got a hold of you!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -169,11 +169,11 @@
    "B38+B3C"
   ],
   "jp": "ふーっ！ふぎゃ～っ！",
-  "en": "",
+  "en": "Hsss! Fgyaaah!",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,11 +182,11 @@
    "B98+B9C"
   ],
   "jp": "くそっ！暴れるな！",
-  "en": "",
+  "en": "Dammit! Quit strugglin'!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -209,11 +209,11 @@
    "BF8+BFC"
   ],
   "jp": "ミューズ、早く！ルーンを救ってあげて！",
-  "en": "",
+  "en": "Muse, hurry! Please, save Lune!",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,11 +222,11 @@
    "C58+C5C"
   ],
   "jp": "これじゃいつまでもつかわからねぇ！",
-  "en": "",
+  "en": "Dunno how long we can hold her like this!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,11 +235,11 @@
    "C68+C6C"
   ],
   "jp": "早くルーンの所へ！",
-  "en": "",
+  "en": "Hurry up and get to Lune!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,11 +248,11 @@
    "CC8+CCC"
   ],
   "jp": "……分かりました……あ！",
-  "en": "",
+  "en": "...I understand... Ah!",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,11 +261,11 @@
    "DE4+DE8"
   ],
   "jp": "あ、いつつ……",
-  "en": "",
+  "en": "Ah, ow ow ow...",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -274,11 +274,11 @@
    "E44+E48"
   ],
   "jp": "ミューズ！ディアナ！ルーンが！",
-  "en": "",
+  "en": "Muse! Diana! Lune is...!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -287,11 +287,11 @@
    "EA4+EA8"
   ],
   "jp": "う……な、何だ～！？",
-  "en": "",
+  "en": "Ugh... Wh-What theee!?",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -300,11 +300,11 @@
    "FBC+FC0"
   ],
   "jp": "うっ……うう………",
-  "en": "",
+  "en": "Ugh... Uuugh...",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -313,11 +313,11 @@
    "100C+1010"
   ],
   "jp": "よくやってくれた。",
-  "en": "",
+  "en": "Nice work.",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,11 +326,11 @@
    "1024+1028"
   ],
   "jp": "おかげで楽にこいつを捕まえることができたぜ。",
-  "en": "",
+  "en": "Thanks to you, catching this one was easy.",
   "max": 44,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -339,11 +339,11 @@
    "103C+1040"
   ],
   "jp": "フハッ、フハハハハ………！",
-  "en": "",
+  "en": "Hah, hahahaha...!",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -352,11 +352,11 @@
    "108C+1090"
   ],
   "jp": "返して！ルーンを………",
-  "en": "",
+  "en": "Give her back! Give Lune...",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,11 +365,11 @@
    "10A4+10A8"
   ],
   "jp": "ルーンを返して！",
-  "en": "",
+  "en": "Give Lune back!",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -378,11 +378,11 @@
    "10D8+10DC"
   ],
   "jp": "絶対に……絶対に！",
-  "en": "",
+  "en": "No way... No way in hell!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,11 +391,11 @@
    "10F0+10F4"
   ],
   "jp": "てめえらなんかにミューズの仲間はわたさねぇぞ！！",
-  "en": "",
+  "en": "I'm not lettin' you creeps have Muse's friend!!",
   "max": 48,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -404,11 +404,11 @@
    "1130+1134"
   ],
   "jp": "おもしろい！",
-  "en": "",
+  "en": "Interesting!",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -417,11 +417,11 @@
    "1148+114C"
   ],
   "jp": "奪える物なら奪ってみるがいい！",
-  "en": "",
+  "en": "Take her from me, if you can!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

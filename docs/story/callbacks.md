@@ -23,6 +23,12 @@ Use the same words when the Japanese repeats or echoes these. Id, English, where
 - 1477_1100_01494: "If this doesn't fire you up, you're no man!!"
 - 1478_1010_00024: "...Who's there...? Who's callin' me...?" / "...Daichi." / "...Daichi! I said, Daichi!!" (dreams in 9010, 10020)
 
+- 1530_6010_01020: "Don't decide for yourself what you are..." 1530_6010_02F1C: "Don't you die on me." / "You either, Daichi."
+- 1530_6010_01FDC: "Daichi's a man! What he says, he does!" 1538_6030_01564: "...It is... my brother."
+- 1540_7000_035DC: "You... are me..." (Mystery Voice; 9010, 10000) 1539_6040_020FC: "...Steel... Demon Formation..."
+- 1514_3080_01918: 'oh-pen see-cret' (公然の秘密) 1539_6040_020E8: "Trust me!" (Selene)
+- 1521_5010_00510: the fake Mutsumi's "Daiba-san"; the password 'daifuku'. 1521_5010_002A8: "I am only... imagining it..."
+
 ## Daiba and Ashiura
 - 1477_1100_001DC: "there is no such thing as 'absolutely.'" (絶対) 1477_1100_00264: 'within the margin of error'
 - 1477_1100_00FC4: "Hmph! Hmph! Hmph! Hmph! Hmph! Hmph!" / "I'm so sorryyy!" (also 80000)
@@ -44,3 +50,8 @@ Use the same words when the Japanese repeats or echoes these. Id, English, where
 - 1507_3020_0176C: "the only safe haven I've got" 1509_3040_0253C: "It's not like we're gonna be drinkin' booze."
 - 1508_3030_00DE0: "You need watching" / 1509_3040_031B0: "You're the one who needs watchin'."
 - Daichi to Daiba: 会長さんよ "Mister President".
+- 1516_4010_009E0: "You lucky dog!" (果報者; 10020) 1516_4010_00C0C: カケモチ "can't be in clubs as well"
+- 1528_5020_01B38: "I-I'm such an idiot...!" 1520_5000_018E4: "What hopeless children."
+- 1515_4000_01BCC: "You're the only one!" / "We need your strength!" 1540_7000_02934: "I'm busy with a summer job every year." (Yagi)
+- Urania and Tir na Nog: 風車野郎 "Windmill guy". 1539_6040_024A0: "Be on time!" (Jersey, 時間厳守)
+- Battle barks exe_034FC to 0354C: use the words of 1483_20300_006E0, 00710, 00728.

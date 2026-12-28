@@ -47,11 +47,11 @@
    "39C+3A0"
   ],
   "jp": "{T2}手筈通り頼むぜ。",
-  "en": "",
+  "en": "{T2}Stick to the plan, all right?",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,11 +74,11 @@
    "3FC+400"
   ],
   "jp": "他でも無いワンマンアーミー・ウラニアの頼みだ。{br}安易に断わるわけにもいくまい？",
-  "en": "",
+  "en": "A request from none other than Urania,{br}the One-Man Army. How could I lightly refuse?",
   "max": 77,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -87,11 +87,11 @@
    "45C+460"
   ],
   "jp": "{T2}ふっ、頼もしい事だ……",
-  "en": "",
+  "en": "{T2}Heh, now that's reassuring...",
   "max": 24,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,11 +100,11 @@
    "4BC+4C0"
   ],
   "jp": "まあ任せておけ。{br}この『塔』の軍団にな！",
-  "en": "",
+  "en": "Leave it to us.{br}To the Legion of 'the Tower'!",
   "max": 39,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -113,11 +113,11 @@
    "598+59C"
   ],
   "jp": "{T2}一応はお前も貴重な戦力だ。{br}しっかり頼むぜアクタイオン！",
-  "en": "",
+  "en": "{T2}You're a valuable asset too, more or less.{br}I'm counting on you, Actaeon!",
   "max": 57,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,11 +153,11 @@
    "64C+650"
   ],
   "jp": "{T2}ちっ愛想の悪いお嬢さんだ……",
-  "en": "",
+  "en": "{T2}Tch. Not a very friendly young lady...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -166,11 +166,11 @@
    "8C0+8C4"
   ],
   "jp": "{T1}フォイゾン減少値……大………",
-  "en": "",
+  "en": "{T1}Foison depletion... severe...",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -179,11 +179,11 @@
    "8D0+8D4"
   ],
   "jp": "戦闘力８０％低下……",
-  "en": "",
+  "en": "Combat capability... down 80%...",
   "max": 20,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,11 +205,11 @@
    "960+964"
   ],
   "jp": "これで暫らくは動きを止める筈です。",
-  "en": "",
+  "en": "That should keep it still for a while.",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -218,11 +218,11 @@
    "970+974"
   ],
   "jp": "さ、アクタイオンが再び動き出す前に！",
-  "en": "",
+  "en": "Now, before Actaeon starts to move again!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

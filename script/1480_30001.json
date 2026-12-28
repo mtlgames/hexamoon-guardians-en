@@ -18,11 +18,11 @@
    "D88+D8C"
   ],
   "jp": "戦闘マップテストプログラム",
-  "en": "",
+  "en": "Battle map test program",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -36,11 +36,11 @@
    "277C+2780"
   ],
   "jp": "Ｌ１Ｒ１：番号増減１",
-  "en": "",
+  "en": "L1R1: No. +/-1",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,11 +54,11 @@
    "278C+2790"
   ],
   "jp": "Ｌ２Ｒ２：番号増減１０",
-  "en": "",
+  "en": "L2R2: No. +/-10",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,11 +71,11 @@
    "279C+27A0"
   ],
   "jp": "スタート：決定",
-  "en": "",
+  "en": "Start: Confirm",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,11 +98,11 @@
    "10C8+10CC"
   ],
   "jp": "{Rff}{Gff}{Bff}戦闘マップテストプログラム",
-  "en": "",
+  "en": "{Rff}{Gff}{Bff}Battle map test program",
   "max": 35,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,11 +111,11 @@
    "1158+115C"
   ],
   "jp": "{Rff}{Gff}{Bff}ＸＡテストプログラム",
-  "en": "",
+  "en": "{Rff}{Gff}{Bff}XA test program",
   "max": 29,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,11 +124,11 @@
    "1188+118C"
   ],
   "jp": "左右キー：番号増減１００",
-  "en": "",
+  "en": "Left/Right: No. +/-100",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,11 +137,11 @@
    "1198+119C"
   ],
   "jp": "上下キー：番号増減１０００",
-  "en": "",
+  "en": "Up/Down: No. +/-1000",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,11 +150,11 @@
    "11A8+11AC"
   ],
   "jp": "△□キー：番号増減１００００",
-  "en": "",
+  "en": "△□: No. +/-10000",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,11 +163,11 @@
    "11B8+11BC"
   ],
   "jp": "スタート：演奏",
-  "en": "",
+  "en": "Start: Play",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,11 +189,11 @@
    "1744+1748"
   ],
   "jp": "{hash00}{reset}△ボタン：色選択",
-  "en": "",
+  "en": "{hash00}{reset}△: Set color",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,11 +202,11 @@
    "1754+1758"
   ],
   "jp": "×ボタン：色選択",
-  "en": "",
+  "en": "×: Set color",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,11 +215,11 @@
    "1764+1768"
   ],
   "jp": "○ボタン：輝度ＵＰ",
-  "en": "",
+  "en": "○: Brightness up",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,11 +228,11 @@
    "1774+1778"
   ],
   "jp": "□ボタン：輝度ＤＯＷＮ",
-  "en": "",
+  "en": "□: Brightness down",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,11 +241,11 @@
    "1784+1788"
   ],
   "jp": "方向キー：移動",
-  "en": "",
+  "en": "D-pad: Move",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,11 +254,11 @@
    "1794+1798"
   ],
   "jp": "Ｒ１Ｒ２：拡大",
-  "en": "",
+  "en": "R1R2: Zoom in",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,11 +267,11 @@
    "17A4+17A8"
   ],
   "jp": "Ｌ１Ｌ２：縮小",
-  "en": "",
+  "en": "L1L2: Zoom out",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,11 +280,11 @@
    "17B4+17B8"
   ],
   "jp": "セレクト：半透明レート切替",
-  "en": "",
+  "en": "Select: Change blend rate",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,11 +293,11 @@
    "17C4+17C8"
   ],
   "jp": "スタート：メインメニュー",
-  "en": "",
+  "en": "Start: Main menu",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,11 +306,11 @@
    "1FA8+1FAC"
   ],
   "jp": "{hash00}{reset}何かボタンを押してください",
-  "en": "",
+  "en": "{hash00}{reset}Press any button.",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,11 +319,11 @@
    "1FB8+1FBC"
   ],
   "jp": "スタートボタンを押すと{br}メインメニューに戻ります",
-  "en": "",
+  "en": "Press Start to return{br}to the main menu.",
   "max": 47,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,11 +332,11 @@
    "2184+2188"
   ],
   "jp": "○ボタン",
-  "en": "",
+  "en": "○",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,11 +345,11 @@
    "21A0+21A4"
   ],
   "jp": "×ボタン",
-  "en": "",
+  "en": "×",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,11 +358,11 @@
    "21BC+21C0"
   ],
   "jp": "□ボタン",
-  "en": "",
+  "en": "□",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,11 +371,11 @@
    "21D8+21DC"
   ],
   "jp": "△ボタン",
-  "en": "",
+  "en": "△",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,11 +384,11 @@
    "21F4+21F8"
   ],
   "jp": "上ボタン",
-  "en": "",
+  "en": "Up",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,11 +397,11 @@
    "2210+2214"
   ],
   "jp": "下ボタン",
-  "en": "",
+  "en": "Down",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,11 +410,11 @@
    "222C+2230"
   ],
   "jp": "右ボタン",
-  "en": "",
+  "en": "Right",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -423,11 +423,11 @@
    "2248+224C"
   ],
   "jp": "左ボタン",
-  "en": "",
+  "en": "Left",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,11 +436,11 @@
    "2264+2268"
   ],
   "jp": "Ｒ１ボタン",
-  "en": "",
+  "en": "R1",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,11 +449,11 @@
    "2280+2284"
   ],
   "jp": "Ｒ２ボタン",
-  "en": "",
+  "en": "R2",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,11 +462,11 @@
    "229C+22A0"
   ],
   "jp": "Ｌ１ボタン",
-  "en": "",
+  "en": "L1",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,11 +475,11 @@
    "22B8+22BC"
   ],
   "jp": "Ｌ２ボタン",
-  "en": "",
+  "en": "L2",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,11 +488,11 @@
    "22D4+22D8"
   ],
   "jp": "セレクトボタン",
-  "en": "",
+  "en": "Select",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,11 +501,11 @@
    "22F0+22F4"
   ],
   "jp": "スタートボタン",
-  "en": "",
+  "en": "Start",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,11 +514,11 @@
    "230C+2310"
   ],
   "jp": "複数のボタン",
-  "en": "",
+  "en": "Many buttons",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,11 +527,11 @@
    "2358+235C"
   ],
   "jp": "第{H2}回目のスクロール",
-  "en": "",
+  "en": "Scroll No. {H2}",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -540,11 +540,11 @@
    "2368+236C"
   ],
   "jp": "今{hash10}{C0}{hash00}が押されました",
-  "en": "",
+  "en": "{hash10}{C0}{hash00} pressed",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,11 +553,11 @@
    "2378+237C"
   ],
   "jp": "乱数テスト０～９９９「{H1}」",
-  "en": "",
+  "en": "Random test 0-999 \"{H1}\"",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,11 +566,11 @@
    "2388+238C"
   ],
   "jp": "何かボタンを押してください",
-  "en": "",
+  "en": "Press any button.",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,11 +579,11 @@
    "2398+239C"
   ],
   "jp": "スタート{space}ボタン{space}を押すと{br}メインメニューに戻ります",
-  "en": "",
+  "en": "Press{space} Start{space} to return{br}to the main menu.",
   "max": 49,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,11 +592,11 @@
    "23A8+23AC"
   ],
   "jp": "倍角テスト",
-  "en": "",
+  "en": "2x test",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,11 +618,11 @@
    "23C8+23CC"
   ],
   "jp": "半角テスト０１２３４５６７８９{br}",
-  "en": "",
+  "en": "Half test 0123456789{br}",
   "max": 31,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,11 +631,11 @@
    "2450+2454"
   ],
   "jp": "ムービーテストプログラム",
-  "en": "",
+  "en": "Movie test program",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -660,11 +660,11 @@
    "276C+2770"
   ],
   "jp": "{Rff}{Gff}{Bff}ムービーテストプログラム",
-  "en": "",
+  "en": "{Rff}{Gff}{Bff}Movie test program",
   "max": 33,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -675,11 +675,11 @@
    "3D4C+3D50"
   ],
   "jp": "スタート：終了",
-  "en": "",
+  "en": "Start: End",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,11 +688,11 @@
    "28B0+28B4"
   ],
   "jp": "セレクト：ＩＤ　：{H0}",
-  "en": "",
+  "en": "Select: ID: {H0}",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,11 +727,11 @@
    "28E0+28E4"
   ],
   "jp": "○△キー：ＳＥＰ　ＯＮ／ＯＦＦ",
-  "en": "",
+  "en": "○△: SEP ON/OFF",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -740,11 +740,11 @@
    "28F0+28F4"
   ],
   "jp": "×□キー：ＰＮＯ　ＯＮ／ＯＦＦ",
-  "en": "",
+  "en": "×□: PNO ON/OFF",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -753,11 +753,11 @@
    "291C+2920"
   ],
   "jp": "←→キー：ファイル選択：{H3}",
-  "en": "",
+  "en": "Left/Right: Pick file: {H3}",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -766,11 +766,11 @@
    "292C+2930"
   ],
   "jp": "↑　キー：ＲＥＬＯＡＤ",
-  "en": "",
+  "en": "Up: RELOAD",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -792,11 +792,11 @@
    "2E88+2E8C"
   ],
   "jp": "サウンドテスト２「効果音ループテスト」",
-  "en": "",
+  "en": "Sound test 2 \"Sound loop test\"",
   "max": 38,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -805,11 +805,11 @@
    "2E98+2E9C"
   ],
   "jp": "↑↓キー：カーソル移動",
-  "en": "",
+  "en": "Up/Down: Move cursor",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -818,11 +818,11 @@
    "2EA8+2EAC"
   ],
   "jp": "←→キー：ＰＮＯループタイミング変更",
-  "en": "",
+  "en": "Left/Right: Change PNO loop timing",
   "max": 36,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -831,11 +831,11 @@
    "2EB8+2EBC"
   ],
   "jp": "○キー　：指定音ＯＮ／ＯＦＦ",
-  "en": "",
+  "en": "○: Chosen sound ON/OFF",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -845,11 +845,11 @@
    "3090+3094"
   ],
   "jp": "スタート：テスト終了",
-  "en": "",
+  "en": "Start: End test",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -936,11 +936,11 @@
    "2F90+2F94"
   ],
   "jp": "　ループフレーム＝{H0}",
-  "en": "",
+  "en": " Loop frames = {H0}",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -975,11 +975,11 @@
    "2FE0+2FE4"
   ],
   "jp": "　ループフレーム＝{H1}",
-  "en": "",
+  "en": " Loop frames = {H1}",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -988,11 +988,11 @@
    "3050+3054"
   ],
   "jp": "ユニット移動パターンテスト",
-  "en": "",
+  "en": "Unit move pattern test",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1001,11 +1001,11 @@
    "3060+3064"
   ],
   "jp": "Ｒ１　　：１つ進む",
-  "en": "",
+  "en": "R1: Forward 1",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1014,11 +1014,11 @@
    "3070+3074"
   ],
   "jp": "Ｌ１　　：１つ戻る",
-  "en": "",
+  "en": "L1: Back 1",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,11 +1027,11 @@
    "3080+3084"
   ],
   "jp": "セレクト：パターン数変更",
-  "en": "",
+  "en": "Select: Pattern count",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1053,11 +1053,11 @@
    "30E8+30EC"
   ],
   "jp": "１ループ：６パターン",
-  "en": "",
+  "en": "1 loop: 6 patterns",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1066,11 +1066,11 @@
    "30F8+30FC"
   ],
   "jp": "１ループ：４パターン",
-  "en": "",
+  "en": "1 loop: 4 patterns",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1079,11 +1079,11 @@
    "352C+3530"
   ],
   "jp": "エラー",
-  "en": "",
+  "en": "Error",
   "max": 6,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1106,11 +1106,11 @@
    "36BC+36C0"
   ],
   "jp": "リバ深さ：{H1}",
-  "en": "",
+  "en": "Rev depth:{H1}",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1119,11 +1119,11 @@
    "36CC+36D0"
   ],
   "jp": "リバ音量：{H2}",
-  "en": "",
+  "en": "Rev level:{H2}",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1132,11 +1132,11 @@
    "36DC+36E0"
   ],
   "jp": "Ｌ１Ｒ１：ＢＧＭＮＯ増減１",
-  "en": "",
+  "en": "L1R1: BGM No. +/-1",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1145,11 +1145,11 @@
    "36EC+36F0"
   ],
   "jp": "Ｌ２Ｒ２：ＢＧＭＮＯ増減１０",
-  "en": "",
+  "en": "L2R2: BGM No. +/-10",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1158,11 +1158,11 @@
    "36FC+3700"
   ],
   "jp": "○キー　：ＲＥＬＯＡＤ、ＰＬＡＹ",
-  "en": "",
+  "en": "○: RELOAD, PLAY",
   "max": 32,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,11 +1171,11 @@
    "370C+3710"
   ],
   "jp": "×キー　：ＳＴＯＰ",
-  "en": "",
+  "en": "×: STOP",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1184,11 +1184,11 @@
    "371C+3720"
   ],
   "jp": "→←キー：リバーブの深さ増減",
-  "en": "",
+  "en": "Left/Right: Reverb depth +/-",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1197,11 +1197,11 @@
    "372C+3730"
   ],
   "jp": "△□キー：リバーブボリューム値増減",
-  "en": "",
+  "en": "△□: Reverb volume +/-",
   "max": 34,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1210,11 +1210,11 @@
    "3D1C+3D20"
   ],
   "jp": "ボリュームテストプログラム",
-  "en": "",
+  "en": "Volume test program",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1223,11 +1223,11 @@
    "3D2C+3D30"
   ],
   "jp": "Ｌ１Ｒ１：ＢＧＭボリューム増減",
-  "en": "",
+  "en": "L1R1: BGM volume +/-",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1236,11 +1236,11 @@
    "3D3C+3D40"
   ],
   "jp": "Ｌ２Ｒ２：ＳＥボリューム増減",
-  "en": "",
+  "en": "L2R2: SE volume +/-",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1263,11 +1263,11 @@
    "40B0+40B4"
   ],
   "jp": "仮想ディスク番号：{H0}",
-  "en": "",
+  "en": "Virtual disc No.: {H0}",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1277,11 +1277,11 @@
    "40C0+40C4"
   ],
   "jp": "○：変更",
-  "en": "",
+  "en": "○: Swap",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1291,11 +1291,11 @@
    "40D0+40D4"
   ],
   "jp": "×：終了",
-  "en": "",
+  "en": "×: End",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1304,11 +1304,11 @@
    "4290+4294"
   ],
   "jp": "０１戦闘前後キャラ劇　　１３ディスクチェンジ",
-  "en": "",
+  "en": "01 Battle scenes    13 Disc change",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1317,11 +1317,11 @@
    "42A0+42A4"
   ],
   "jp": "０２ＸＡ音源（ＣＤ）　　１４ＢＧＭテスト",
-  "en": "",
+  "en": "02 XA audio (CD)    14 BGM test",
   "max": 40,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1330,11 +1330,11 @@
    "42B0+42B4"
   ],
   "jp": "０３ＶＡＢ、ＶＡＧ　　　１５メモリーカード初期化",
-  "en": "",
+  "en": "03 VAB, VAG         15 Initialize memory card",
   "max": 48,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1343,11 +1343,11 @@
    "42C0+42C4"
   ],
   "jp": "０４メモリーカード　　　１６ゲームオーバーテスト",
-  "en": "",
+  "en": "04 Memory card     16 Game over test",
   "max": 48,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1356,11 +1356,11 @@
    "42D0+42D4"
   ],
   "jp": "０５半透明テスト　　　　１７スタッフロール",
-  "en": "",
+  "en": "05 Blend test        17 Staff roll",
   "max": 42,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1369,11 +1369,11 @@
    "42E0+42E4"
   ],
   "jp": "０６文字テスト　　　　　１８システムボリューム",
-  "en": "",
+  "en": "06 Text test        18 System volume",
   "max": 46,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1382,11 +1382,11 @@
    "42F0+42F4"
   ],
   "jp": "０７ムービーテスト　　　１９仮想ディスク変更",
-  "en": "",
+  "en": "07 Movie test       19 Swap virtual disc",
   "max": 44,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1395,11 +1395,11 @@
    "4300+4304"
   ],
   "jp": "０８デュアルショック　　２０",
-  "en": "",
+  "en": "08 DualShock         20",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1408,11 +1408,11 @@
    "4310+4314"
   ],
   "jp": "０９システムメニュー　　２１",
-  "en": "",
+  "en": "09 System menu     21",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1421,11 +1421,11 @@
    "4320+4324"
   ],
   "jp": "１０サウンドテスト　　　２２ヒロイン選択テスト",
-  "en": "",
+  "en": "10 Sound test       22 Heroine choice test",
   "max": 46,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1434,11 +1434,11 @@
    "4330+4334"
   ],
   "jp": "１１効果音ループテスト　２３移動場所選択テスト",
-  "en": "",
+  "en": "11 Sound loop test  23 Place choice test",
   "max": 46,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,11 +1447,11 @@
    "4340+4344"
   ],
   "jp": "１２移動アニメーション　戻る",
-  "en": "",
+  "en": "12 Move animation  Back",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1460,11 +1460,11 @@
    "46F8"
   ],
   "jp": "０１：ドルガイヤー",
-  "en": "",
+  "en": "01: Dolgaiyar",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1473,11 +1473,11 @@
    "46FC"
   ],
   "jp": "０２：ザグレウス",
-  "en": "",
+  "en": "02: Zagreus",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1486,11 +1486,11 @@
    "4700"
   ],
   "jp": "０３：オシリウス",
-  "en": "",
+  "en": "03: Osirius",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1499,11 +1499,11 @@
    "4704"
   ],
   "jp": "０４：オルフェウス",
-  "en": "",
+  "en": "04: Orpheus",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1512,11 +1512,11 @@
    "4708"
   ],
   "jp": "０５：ペンテウス",
-  "en": "",
+  "en": "05: Pentheus",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1525,11 +1525,11 @@
    "470C"
   ],
   "jp": "０６：アクタイオン",
-  "en": "",
+  "en": "06: Actaeon",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1538,11 +1538,11 @@
    "4710"
   ],
   "jp": "０７：ドラゴンガイヤー",
-  "en": "",
+  "en": "07: Dragongaiyar",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1551,11 +1551,11 @@
    "4714"
   ],
   "jp": "０８：デェ・リンジャ",
-  "en": "",
+  "en": "08: De-Rinja",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1564,11 +1564,11 @@
    "4718"
   ],
   "jp": "０９：カ・ヴィーネ",
-  "en": "",
+  "en": "09: Ka-Vine",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1577,11 +1577,11 @@
    "471C"
   ],
   "jp": "１０：ヴァ・ルーガ",
-  "en": "",
+  "en": "10: Va-Luga",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1590,11 +1590,11 @@
    "4720"
   ],
   "jp": "１１：シャ・ハーラ",
-  "en": "",
+  "en": "11: Sha-Hara",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,11 +1603,11 @@
    "4724"
   ],
   "jp": "１２：モーガン・ル・フェイ",
-  "en": "",
+  "en": "12: Morgan le Fay",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1616,11 +1616,11 @@
    "4728"
   ],
   "jp": "１３：レオ・ド・グランス",
-  "en": "",
+  "en": "13: Leodegrance",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1629,11 +1629,11 @@
    "472C"
   ],
   "jp": "１４：レオ・ド・グランス・グライゼン",
-  "en": "",
+  "en": "14: Leodegrance Greisen",
   "max": 36,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,11 +1642,11 @@
    "4730"
   ],
   "jp": "１５：スカトバッハ",
-  "en": "",
+  "en": "15: Scathach",
   "max": 18,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1655,11 +1655,11 @@
    "4734"
   ],
   "jp": "１６：ディアン・ケハト",
-  "en": "",
+  "en": "16: Dian Cecht",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1668,11 +1668,11 @@
    "4738"
   ],
   "jp": "１７：ティア・ナ・ノーグ",
-  "en": "",
+  "en": "17: Tir na Nog",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1681,11 +1681,11 @@
    "473C"
   ],
   "jp": "１８：ヒュペルム・ネストラ",
-  "en": "",
+  "en": "18: Hypermnestra",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1694,11 +1694,11 @@
    "4740"
   ],
   "jp": "１９：デェ・ハ・ティーレ",
-  "en": "",
+  "en": "19: Dechtire",
   "max": 24,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1707,11 +1707,11 @@
    "4744"
   ],
   "jp": "２０：トゥアーザ・デ・ダナーン",
-  "en": "",
+  "en": "20: Tuatha De Danann",
   "max": 30,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1720,11 +1720,11 @@
    "4748"
   ],
   "jp": "２１：リュー・ラウ・ギフェス",
-  "en": "",
+  "en": "21: Lleu Llaw Gyffes",
   "max": 28,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1733,11 +1733,11 @@
    "474C"
   ],
   "jp": "２２：フィン・ダ・バイール",
-  "en": "",
+  "en": "22: Findabair",
   "max": 26,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1746,11 +1746,11 @@
    "4750"
   ],
   "jp": "２３：マーナ・ウィダン",
-  "en": "",
+  "en": "23: Manawydan",
   "max": 22,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,11 +1759,11 @@
    "4754"
   ],
   "jp": "２４：量産型ヒュペルム・ネストラ（仮）",
-  "en": "",
+  "en": "24: Mass-produced Hypermnestra (temp)",
   "max": 38,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -31,11 +31,11 @@
    "330+334"
   ],
   "jp": "{T1}このような所で死ぬわけにはいかない……",
-  "en": "",
+  "en": "{T1}I cannot die in a place like this...",
   "max": 40,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "340+344"
   ],
   "jp": "退かせてもらう！！",
-  "en": "",
+  "en": "I must withdraw!!",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,11 +84,11 @@
    "604+608"
   ],
   "jp": "へへ、やりすぎだぜ、セレン？",
-  "en": "",
+  "en": "Heh, went a little overboard there, Selene?",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,11 +97,11 @@
    "638+63C"
   ],
   "jp": "ちょっと出力調整を間違えたかしら？",
-  "en": "",
+  "en": "Maybe I set the output just a teensy bit off?",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,11 +110,11 @@
    "66C+670"
   ],
   "jp": "……損傷軽微。いい準備運動になったわ。",
-  "en": "",
+  "en": "...Minor damage. It made a fine warm-up.",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,11 +123,11 @@
    "6A0+6A4"
   ],
   "jp": "ルー、もうちょっと暴れたい気分だなぁ。",
-  "en": "",
+  "en": "Lu kinda wants to go wild some mooore.",
   "max": 38,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,11 +136,11 @@
    "6D4+6D8"
   ],
   "jp": "……すさまじいぜ、こいつぁ。",
-  "en": "",
+  "en": "...Man, this thing's incredible.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,11 +149,11 @@
    "6EC+6F0"
   ],
   "jp": "歯ごたえなくって物足りねぇくらいだ。",
-  "en": "",
+  "en": "They went down so easy, it's almost a letdown.",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,11 +162,11 @@
    "704+708"
   ],
   "jp": "早く合体しちまや良かったのによ。",
-  "en": "",
+  "en": "We shoulda just combined way sooner.",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,11 +175,11 @@
    "738+73C"
   ],
   "jp": "すみません……",
-  "en": "",
+  "en": "I am sorry...",
   "max": 14,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,11 +188,11 @@
    "750+754"
   ],
   "jp": "鉄鋼合体については記録が少なくて、",
-  "en": "",
+  "en": "There are so few records of the Steel Union",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,11 +201,11 @@
    "768+76C"
   ],
   "jp": "ほとんど未知数だったんです。",
-  "en": "",
+  "en": "that we knew almost nothing about it.",
   "max": 28,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,11 +214,11 @@
    "79C+7A0"
   ],
   "jp": "……予想以上ね。",
-  "en": "",
+  "en": "...It is more than I expected.",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,11 +227,11 @@
    "7B4+7B8"
   ],
   "jp": "私もこれほどとは思わなかった……",
-  "en": "",
+  "en": "Even I did not think it would be this strong...",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

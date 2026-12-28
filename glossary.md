@@ -11,7 +11,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - The princesses are not blood sisters. アル姉 (Diana, Selene) and アルねぇ (Lune) = "Big Sis Al"; アル姉さま/アル姉様 (Kaguya) =
   "Sister Al"; アルテミス姉さん (Muse) = "Sister Artemis"; 姉さん alone = "Sister". アネゴ (the boys, for Diana) = "Boss".
   お姉様 (the boys) = "Big Sister".
-- 会長 / 会長さん = "President" as a form of address, "the president" in a sentence. 先輩 alone = "Senpai" (Yagi: "Sen-pai!").
+- 会長 / 会長さん = "President" as a form of address, "the president" in a sentence; the wheedling 会長さんよ and Lune's カイチョー = "Mister President". 先輩 alone = "Senpai" (Yagi: "Sen-pai!").
   先生 alone = "Sensei", or "the teacher" / "the doctor" in a sentence.
 - Kama is a man who talks like a woman: "he", never "she". Urania is a man: "he". Ishtar is a woman.
 - Muse hears unknown Earth words in katakana or 『』 (ホシュウ, ツイシ, オンセン): put the English word in single quotes and,
@@ -95,6 +95,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | ヘキサムーン | Hexamoon | | the princesses' world | |
+| ヘキサムーンくん | Hexamoon | | only in ヘキサムーンくんだり, "all the way out to Hexamoon": no -kun | |
 | トライアース | Tri-Earth | | their name for Earth, the third land | Triearth |
 | 月乃葉 | Tsukinoha | | 月乃葉学園 Tsukinoha Academy | |
 | ウエスタパレス | Vesta Palace | | Crossroads' stronghold | |
@@ -229,4 +230,19 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - まだ無い。ＢＹ頁: "Not made yet. - Page" (a developer's note).
 
 ## Decisions from earlier batches
-- (none yet)
+- School: 学年委員 class representative ('rep-re-sen-ta-tive' from Muse), 部長 club head, 学園祭実行委員長 festival committee chair,
+  大道具班 / デザイン班 / 衣装班 set / design / costume crew, 自習 self-study, 終業式 closing ceremony, 期末試験 final exams / finals,
+  助っ人係 helper-at-large, 何でも屋 odd-job man, 騎馬戦 cavalry battle, 二人三脚 three-legged race, 借りもの競走 scavenger race.
+- Clubs: Survival Game Club, Biology Club, Drama Club, Art Club, Manga Club, Anime Club, 'Wiretapping Society', Hot Spring Ping-Pong Club.
+- The princesses' misheard words, in single quotes: リンカイガッコウ 'Seaside School', ウミ 'sea', オンセン 'hot spring', オボン 'O-bon',
+  ガクサイ 'skool-fest', オバケヤシキ 'haun-ted house', ユーレー 'ghost', タマシイ 'soul', ダイフク 'daifuku', リッコーホ 'Vol-un-teer', ヘンシツシャ 'Pur-vert'.
+- Lore: 龍の島 Isle of the Dragon, 勅命 royal command, 錬金術師 Alchemist (Lynceus), 実験部隊 experimental unit, 試作機 prototype,
+  パグルト・ロッドの乱 Paglt Rod Revolt, 兵学校 military school, 正規軍 regular army, フォイズ連動 phase link, トライアース人 Tri-Earthling,
+  『彼』 'Him' (the mind of Hexamoon's core), 鋼鉄の龍 dragon of steel, 理想郷 utopia, 悟り satori, 夢想の剣 Dream Sword.
+- Attacks and formations: Dragon Lord Formation, Deflect Blazer, Geometro Blaster, Giant Strobe / Fleuret / Breaker.
+- "Gather, kin of the dragon! Fill all five bodies with the demon god's blood!" / "Six bodies, seven lives, become as one," /
+  "and rise again, here and now, great dragon of steel!"
+- Names: Torkif, Ortem, Le Shulga, Turas, Favos, Meaza, Misis, Zea, Is du Raga, Zeo, Kakus ba Lu; Kenta Arima, Hiroshi Imoto,
+  Daisaku Kato, Shunsuke Kudo, Tachibana-sensei, Ito.
+- Nicknames: 風車野郎 Windmill guy, ネコ娘 cat-girl, 眼ン玉 Eyeball, カイチョー (Lune) Mister President. Dorzilla is the Film Club's monster.
+- Places: 三日月の間 Crescent Moon Room, 月岡観光協会 Tsukioka Tourist Association.

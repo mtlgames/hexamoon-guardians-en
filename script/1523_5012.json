@@ -18,11 +18,11 @@
    "4C4+4C8"
   ],
   "jp": "探せ！とにかくミューズ達を探すんだ！",
-  "en": "",
+  "en": "Keep looking! We gotta find Muse and the others!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "504+508"
   ],
   "jp": "そんなこと言ったってぇ……あ！いた！",
-  "en": "",
+  "en": "Easy for you to say... Ah! There she is!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -45,11 +45,11 @@
    "5B0+5B4"
   ],
   "jp": "アルねぇ！",
-  "en": "",
+  "en": "Big Sis Al!",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -58,11 +58,11 @@
    "5E4+5E8"
   ],
   "jp": "よせっ！",
-  "en": "",
+  "en": "Stop!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -71,11 +71,11 @@
    "618+61C"
   ],
   "jp": "えぇ？どうしてぇ？",
-  "en": "",
+  "en": "Huh? Whyyy?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -84,11 +84,11 @@
    "64C+650"
   ],
   "jp": "ニセ者かもしれねぇ！",
-  "en": "",
+  "en": "She might be a fake!",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,11 +97,11 @@
    "680+684"
   ],
   "jp": "そんなぁ……あれがニセ者なわけないよぉ。",
-  "en": "",
+  "en": "Awww... No way is that a fake.",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,11 +110,11 @@
    "6B4+6B8"
   ],
   "jp": "いや、わからねぇぜ？",
-  "en": "",
+  "en": "Nah, you never know.",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,11 +123,11 @@
    "6CC+6D0"
   ],
   "jp": "アルテミス！……アルテミス！",
-  "en": "",
+  "en": "Artemis! ...Artemis!",
   "max": 28,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,11 +136,11 @@
    "71C+720"
   ],
   "jp": "んっ……う～ん……",
-  "en": "",
+  "en": "Mm... Mmmm...",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,11 +149,11 @@
    "798+79C"
   ],
   "jp": "あら……大地？",
-  "en": "",
+  "en": "Oh my... Daichi?",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,11 +162,11 @@
    "7D8+7DC"
   ],
   "jp": "アルテミス……か？",
-  "en": "",
+  "en": "Artemis... is that you?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,11 +175,11 @@
    "818+81C"
   ],
   "jp": "そうですけど……？",
-  "en": "",
+  "en": "Why, yes...?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,11 +188,11 @@
    "830+834"
   ],
   "jp": "そちら……どなた？",
-  "en": "",
+  "en": "And who... might that be?",
   "max": 18,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,11 +201,11 @@
    "8A8+8AC"
   ],
   "jp": "……え？",
-  "en": "",
+  "en": "...Huh?",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,11 +214,11 @@
    "9B8+9BC"
   ],
   "jp": "アルテミス！？",
-  "en": "",
+  "en": "Artemis!?",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,11 +227,11 @@
    "9F8+9FC"
   ],
   "jp": "大地、あれを！",
-  "en": "",
+  "en": "Daichi, look!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,11 +240,11 @@
    "A38+A3C"
   ],
   "jp": "あっ！",
-  "en": "",
+  "en": "Ah!",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,11 +253,11 @@
    "A6C+A70"
   ],
   "jp": "キキキ！",
-  "en": "",
+  "en": "Kee hee hee!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -266,11 +266,11 @@
    "AE4+AE8"
   ],
   "jp": "待てっ！……あんの野郎ニセ者だったのか！",
-  "en": "",
+  "en": "Hold it! ...Damn, so that one was the fake!",
   "max": 40,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,11 +279,11 @@
    "AFC+B00"
   ],
   "jp": "すっかり騙されちまったぜ！",
-  "en": "",
+  "en": "It had me completely fooled!",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,11 +292,11 @@
    "B14+B18"
   ],
   "jp": "よくわかったなアルテミス。",
-  "en": "",
+  "en": "Nice work spottin' it, Artemis.",
   "max": 26,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -305,11 +305,11 @@
    "BAC+BB0"
   ],
   "jp": "お忘れになりまして？",
-  "en": "",
+  "en": "Have you forgotten?",
   "max": 20,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -318,11 +318,11 @@
    "BC4+BC8"
   ],
   "jp": "寝ぼけてる時の私は冴えてますのよ……",
-  "en": "",
+  "en": "I am at my sharpest when half asleep...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,11 +331,11 @@
    "BDC+BE0"
   ],
   "jp": "それより、説明してくださいません？",
-  "en": "",
+  "en": "More to the point, would you care to explain?",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -344,11 +344,11 @@
    "C90+C94"
   ],
   "jp": "なるほど……それは手強い相手ですわね。",
-  "en": "",
+  "en": "I see... A formidable opponent indeed.",
   "max": 38,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -357,11 +357,11 @@
    "CD0+CD4"
   ],
   "jp": "早い所、皆を探し出さねぇと……",
-  "en": "",
+  "en": "We gotta find everybody quick,",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,11 +370,11 @@
    "CE8+CEC"
   ],
   "jp": "ニセ者にやられちまう！",
-  "en": "",
+  "en": "or that fake's gonna get 'em!",
   "max": 22,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -383,11 +383,11 @@
    "D48+D4C"
   ],
   "jp": "５０１２テスト１",
-  "en": "",
+  "en": "5012 Test 1",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -396,11 +396,11 @@
    "D98+D9C"
   ],
   "jp": "５０１２テスト２",
-  "en": "",
+  "en": "5012 Test 2",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,11 +409,11 @@
    "DE8+DEC"
   ],
   "jp": "５０１２テスト３",
-  "en": "",
+  "en": "5012 Test 3",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -422,11 +422,11 @@
    "E38+E3C"
   ],
   "jp": "５０１２テスト４",
-  "en": "",
+  "en": "5012 Test 4",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,11 +435,11 @@
    "E88+E8C"
   ],
   "jp": "５０１２テスト５",
-  "en": "",
+  "en": "5012 Test 5",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -448,11 +448,11 @@
    "EF0+EF4"
   ],
   "jp": "５０１２テスト６",
-  "en": "",
+  "en": "5012 Test 6",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -461,11 +461,11 @@
    "F58+F5C"
   ],
   "jp": "５０１２テスト７",
-  "en": "",
+  "en": "5012 Test 7",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -474,11 +474,11 @@
    "FC0+FC4"
   ],
   "jp": "５０１２テスト８",
-  "en": "",
+  "en": "5012 Test 8",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

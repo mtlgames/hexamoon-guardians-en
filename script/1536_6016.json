@@ -18,11 +18,11 @@
    "47C+480"
   ],
   "jp": "生徒会室２４日",
-  "en": "",
+  "en": "Council 24",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,11 +31,11 @@
    "4C4+4C8"
   ],
   "jp": "生徒会室２５日",
-  "en": "",
+  "en": "Council 25",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -44,11 +44,11 @@
    "50C+510"
   ],
   "jp": "生徒会室２６日",
-  "en": "",
+  "en": "Council 26",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -57,11 +57,11 @@
    "554+558"
   ],
   "jp": "生徒会室２７日",
-  "en": "",
+  "en": "Council 27",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,11 +70,11 @@
    "59C+5A0"
   ],
   "jp": "生徒会室２８日",
-  "en": "",
+  "en": "Council 28",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,11 +83,11 @@
    "5F0+5F4"
   ],
   "jp": "生徒会室３０日",
-  "en": "",
+  "en": "Council 30",
   "max": 14,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,11 +96,11 @@
    "77C+780"
   ],
   "jp": "保健室２４日",
-  "en": "",
+  "en": "Infirmary 24",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -109,11 +109,11 @@
    "7C4+7C8"
   ],
   "jp": "保健室２５日",
-  "en": "",
+  "en": "Infirmary 25",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -122,11 +122,11 @@
    "80C+810"
   ],
   "jp": "保健室２６日",
-  "en": "",
+  "en": "Infirmary 26",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,11 +135,11 @@
    "854+858"
   ],
   "jp": "保健室２７日",
-  "en": "",
+  "en": "Infirmary 27",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -148,11 +148,11 @@
    "89C+8A0"
   ],
   "jp": "保健室２８日",
-  "en": "",
+  "en": "Infirmary 28",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -161,11 +161,11 @@
    "8E4+8E8"
   ],
   "jp": "保健室３０日",
-  "en": "",
+  "en": "Infirmary 30",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -174,11 +174,11 @@
    "A70+A74"
   ],
   "jp": "体育館２４日",
-  "en": "",
+  "en": "Gym 24",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,11 +187,11 @@
    "AB8+ABC"
   ],
   "jp": "体育館２５日",
-  "en": "",
+  "en": "Gym 25",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,11 +200,11 @@
    "B00+B04"
   ],
   "jp": "体育館２６日",
-  "en": "",
+  "en": "Gym 26",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -213,11 +213,11 @@
    "B48+B4C"
   ],
   "jp": "体育館２７日",
-  "en": "",
+  "en": "Gym 27",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,11 +226,11 @@
    "B90+B94"
   ],
   "jp": "体育館２８日",
-  "en": "",
+  "en": "Gym 28",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -239,11 +239,11 @@
    "BD8+BDC"
   ],
   "jp": "体育館３０日",
-  "en": "",
+  "en": "Gym 30",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -252,11 +252,11 @@
    "D64+D68"
   ],
   "jp": "食堂２４日",
-  "en": "",
+  "en": "Dining 24",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,11 +265,11 @@
    "DAC+DB0"
   ],
   "jp": "食堂２５日",
-  "en": "",
+  "en": "Dining 25",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -278,11 +278,11 @@
    "DF4+DF8"
   ],
   "jp": "食堂２６日",
-  "en": "",
+  "en": "Dining 26",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -291,11 +291,11 @@
    "E3C+E40"
   ],
   "jp": "食堂２７日",
-  "en": "",
+  "en": "Dining 27",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -304,11 +304,11 @@
    "E84+E88"
   ],
   "jp": "食堂２８日",
-  "en": "",
+  "en": "Dining 28",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,11 +317,11 @@
    "ECC+ED0"
   ],
   "jp": "食堂３０日",
-  "en": "",
+  "en": "Dining 30",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -330,11 +330,11 @@
    "1000+1004"
   ],
   "jp": "屋上２４日",
-  "en": "",
+  "en": "Roof 24",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,11 +343,11 @@
    "1048+104C"
   ],
   "jp": "屋上２５日",
-  "en": "",
+  "en": "Roof 25",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -356,11 +356,11 @@
    "1090+1094"
   ],
   "jp": "屋上２６日",
-  "en": "",
+  "en": "Roof 26",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,11 +369,11 @@
    "10D8+10DC"
   ],
   "jp": "屋上２７日",
-  "en": "",
+  "en": "Roof 27",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,11 +382,11 @@
    "1120+1124"
   ],
   "jp": "屋上２８日",
-  "en": "",
+  "en": "Roof 28",
   "max": 10,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]
