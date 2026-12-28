@@ -49,7 +49,7 @@ def job(name, key, fresh):
     frame = out/(shot+".png")
     frame.unlink(missing_ok=True)
     log.unlink(missing_ok=True)
-    args = [sys.executable, "-X", "utf8", SCRIPTS/"emu.py", "build/hexamoon_en_disc1.cue",
+    args = [sys.executable, "-X", "utf8", SCRIPTS/"emu.py", "build/hexamoon_marker_disc1.cue",
             "--out", out, "--debugger", "--frames", str(frames), "--smoke", "--timeout", "1200",
             "--var", f"SCENE='{scene}'"]
     for script in LUA:
@@ -65,13 +65,13 @@ def job(name, key, fresh):
 def tour(fresh=False):
     SHOTS.mkdir(parents=True,exist_ok=True)
     key = b"".join(digest(p) for p in [OUT/"program.bin", OUT/"HEXAMOON.BIN",
-                    ROOT/"build/hexamoon_en_disc1.cue", *(ROOT/f for f in LUA), SCRIPTS/"emu.py"])
+                    ROOT/"build/hexamoon_marker_disc1.cue", *(ROOT/f for f in LUA), SCRIPTS/"emu.py"])
     with ThreadPoolExecutor(3) as pool:
         list(pool.map(lambda name: job(name,key,fresh), TOUR))
 
 
 def disc_check(disc):
-    base = ROOT/f"build/hexamoon_en_disc{disc}"
+    base = ROOT/f"build/hexamoon_marker_disc{disc}"
     image = base.with_suffix(".bin")
     h = sha1()
     with image.open("rb") as f:

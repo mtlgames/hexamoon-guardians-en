@@ -1,4 +1,5 @@
-; Assemble in work/marker. Use the retired kanji lookup area, never a BSS gap.
+; Assemble in work/marker (-equ MARKER 1) or work/en (-equ MARKER 0). Use the retired kanji lookup area, never a
+; BSS gap. 0x80011AC0..0x8001277C held the codes of the 1,600 glyphs the English font no longer searches.
 .psx
 .open "program.bin", 0x8000F800
 .org 0x80011AC0
@@ -6,12 +7,21 @@
 .org 0x80011B00
 widths:
 .incbin "widths.bin"
+.if MARKER
 .org 0x80011B80
 phrase:
 .incbin "phrase.bin"
+.else
+.org 0x80011D80
+ends:                      ; u16 end of each dictionary entry, after a leading 0
+.incbin "ends.bin"
+.org 0x80011F80
+words:                     ; 0x600 bytes, up to the parse scratch
+.incbin "words.bin"
+.endif
 
 .org 0x80011C00
-.area 0x400
+.area 0x180
 lookup:
     sltiu t1,a0,0x100
     beqz t1,legacy
@@ -49,12 +59,12 @@ spacing:
     j 0x8002D7DC
     nop
 
-; Expand DF,count to a prefix of the marker pangram before parsing.
+; Expand DF,n before parsing: to the first n characters of the marker pangram, or to dictionary entry n.
 ; r.a0 at E19C still addresses the source for warp.lua. No nested parser calls.
 expand:
     move t0,a0
     lui a0,0x8001
-    addiu a0,a0,0x2000
+    addiu a0,a0,0x2580
     move t1,a0
     addiu t2,zero,0xdf
 nextbyte:
@@ -62,14 +72,15 @@ nextbyte:
     nop
     lbu t3,0(t0)
     addiu t0,t0,1
-    beq t3,t2,copyphrase
+    beq t3,t2,code
     nop
     sb t3,0(t1)
     j nextbyte
     addiu t1,t1,1
-copyphrase:
+code:
     lbu t3,0(t0)
     addiu t0,t0,1
+.if MARKER
     lui t4,0x8001
     addiu t4,t4,0x1b80
 copyloop:
@@ -79,6 +90,23 @@ copyloop:
     addiu t3,t3,-1
     bnez t3,copyloop
     addiu t1,t1,1
+.else
+    sll t3,t3,1
+    lui t4,0x8001
+    addu t4,t4,t3
+    lhu t5,0x1d7e(t4)      ; ends[n-1]
+    lhu t6,0x1d80(t4)      ; ends[n]
+    lui t4,0x8001
+    addiu t4,t4,0x1f80
+    addu t6,t4,t6
+    addu t4,t4,t5
+copyloop:
+    lbu t5,0(t4)
+    addiu t4,t4,1
+    sb t5,0(t1)
+    bne t4,t6,copyloop
+    addiu t1,t1,1
+.endif
     j nextbyte
     nop
 done:

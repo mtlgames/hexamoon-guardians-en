@@ -150,7 +150,7 @@ def verify_tour(text):
 
 
 def main():
-    subprocess.run([sys.executable,"-X","utf8","build.py"],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"-X","utf8","build.py","--marker"],cwd=ROOT,check=True)
     text = lint()
     archive = hexa_archive.BIN.read_bytes()
     index = hexa_archive.records(archive)

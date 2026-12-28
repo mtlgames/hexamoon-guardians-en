@@ -137,13 +137,17 @@ def insert(raw, base, entries):
     return data
 
 
-def program(data):
-    (OUT/"program.bin").write_bytes(data)
-    (OUT/"widths.bin").write_bytes(bytes(latin.ADVANCE.values()))
-    (OUT/"phrase.bin").write_bytes(latin.encode(latin.PHRASE))
-    subprocess.run([ROOT/"tools/armips/armips.exe", ROOT/"tools/latin.asm", "-erroronwarning"],
-                   cwd=OUT, check=True)
-    out = (OUT/"program.bin").read_bytes()
+def program(data, out_dir=OUT, **files):
+    """The patched program. files: the .bin inputs of tools/latin.asm beyond widths; none builds the marker."""
+    marking = not files
+    files = files or {"phrase": latin.encode(latin.PHRASE)}
+    (out_dir/"program.bin").write_bytes(data)
+    # armips opens every .incbin file, also those in the branch it skips
+    for name, blob in {"widths": latin.widths(), "phrase": b"", "ends": b"", "words": b"", **files}.items():
+        (out_dir/(name+".bin")).write_bytes(blob)
+    subprocess.run([ROOT/"tools/armips/armips.exe", ROOT/"tools/latin.asm", "-erroronwarning",
+                    "-equ", "MARKER", str(int(marking))], cwd=out_dir, check=True)
+    out = (out_dir/"program.bin").read_bytes()
     assert len(out)==len(data)
     return out
 
@@ -193,12 +197,20 @@ def prepare():
     print(f"{len(entries)} EXE markers, {len(text)-1} total, {changed} relocated")
 
 
-def layout(disc):
+def layout(disc, folder="marker", extra=()):
+    """work/discN/<folder>.xml: the pristine layout with the program, the archive and extra files taken from
+    work/<folder>. extra: (path inside the disc, file under work/<folder>)."""
     path = ROOT/f"work/disc{disc}/layout.xml"
     tree = ET.parse(path)
     for name in (f"SLPS_026.4{disc}", "HEXAMOON.BIN"):
-        tree.find(f".//file[@name='{name}']").set("source","../marker/"+name)
-    tree.write(path.with_name("marker.xml"),encoding="utf8")
+        tree.find(f".//file[@name='{name}']").set("source",f"../{folder}/"+name)
+    for inside, source in extra:
+        *dirs, name = inside.split("/")
+        node = tree.find("./track/directory_tree")
+        for d in dirs:
+            node = node.find(f"./dir[@name='{d}']")
+        node.find(f"./file[@name='{name}']").set("source",f"../{folder}/{source}")
+    tree.write(path.with_name(folder+".xml"),encoding="utf8")
 
 
 if __name__ == "__main__":

@@ -24,15 +24,50 @@ ADVANCE[" "] = 4
 PHRASE = " The quick brown fox jumps over the lazy dog.  Jiffy quiz! " * 2
 
 
+SYMBOLS = "♪○×△□"    # the game's own 12 px glyphs, moved to cells 224.. so one byte reaches them
+SYMBOL_CELL = 224   # 223 (0xDF) is the dictionary code
+
+
 def encode(text):
+    out = bytearray()
     for c in text:
-        if c not in GLYPHS:
+        if c in GLYPHS:
+            out.append(ord(c) + 96)
+        elif c in SYMBOLS:
+            out.append(SYMBOL_CELL + SYMBOLS.index(c))
+        else:
             raise ValueError(f"no Latin glyph for {c!r}")
-    return bytes(ord(c) + 96 for c in text)
+    return bytes(out)
 
 
 def width(text):
-    return sum(ADVANCE[c] for c in text)
+    return sum(ADVANCE.get(c, 12) if c in SYMBOLS else ADVANCE[c] for c in text)
+
+
+def widths():
+    """The advance of every cell from 128, as tools/latin.asm reads it."""
+    return bytes(ADVANCE.values()) + bytes([12] * (SYMBOL_CELL - 128 - len(ADVANCE) + len(SYMBOLS)))
+
+
+def cell(data, index):
+    """(byte offset, bit) of each pixel of a 12x12 cell of the font: 21x21 cells in each of four 1bpp planes."""
+    plane, index = divmod(index, 441)
+    row, col = divmod(index, 21)
+    for y in range(12):
+        for x in range(12):
+            pixel = (row*12+y)*256 + col*12+x
+            yield x, y, 544 + pixel//2, (pixel % 2)*4 + plane
+
+
+def move_symbols(data, table):
+    """Copy the original glyphs of SYMBOLS to their cells. table: the font's Shift-JIS codes in cell order."""
+    out = bytearray(data)
+    for i, c in enumerate(SYMBOLS):
+        source = table.index(int.from_bytes(c.encode("cp932"), "big"))
+        for (_, _, a, sa), (_, _, b, sb) in zip(cell(data, source), cell(data, SYMBOL_CELL + i)):
+            ink = (data[a] >> sa) & 1
+            out[b] = (out[b] & ~(1 << sb)) | (ink << sb)
+    return bytes(out)
 
 
 def patch_font(data):

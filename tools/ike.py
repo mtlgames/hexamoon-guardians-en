@@ -111,10 +111,10 @@ def compress(data, original):
     """
     from collections import defaultdict, deque
 
-    if not is_compressed(original) or len(data) > 65535:
-        raise ValueError("expected an ike header and a u16 unpacked size")
+    if not is_compressed(original):
+        raise ValueError("expected an ike header")
     out = bytearray(original[:13]) + bytearray(2)
-    out[11:13] = len(data).to_bytes(2, "little")
+    out[11:13] = (len(data) & 0xFFFF).to_bytes(2, "little")  # large pictures keep the low half alone
     flags, shift = 13, 0
 
     def bit(value):
@@ -184,7 +184,9 @@ def compress(data, original):
     out.append(255)
     bit(0)
     bit(0)
-    out[6:8] = (len(out)-13).to_bytes(2, "little")
+    length = len(out) - 13  # 24 bits: byte 5 is the high one (up to 0x10F13 in the originals)
+    out[5] = length >> 16
+    out[6:8] = (length & 0xFFFF).to_bytes(2, "little")
     if decompress(out) != data:
         raise ValueError("ike round trip failed")
     return bytes(out)

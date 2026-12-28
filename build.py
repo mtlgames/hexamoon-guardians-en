@@ -1,8 +1,9 @@
-"""Build both discs: check the dumps, unpack them once into work/discN/, rebuild to build/hexamoon_en_discN.cue.
+"""Build both discs: check the dumps, unpack them once into work/discN/, patch copies, rebuild the images.
 
-    python -X utf8 build.py
+    python -X utf8 build.py            English: build/hexamoon_en_discN.cue (tools/insert.py)
+    python -X utf8 build.py --marker   phase 5's marker text: build/hexamoon_marker_discN.cue (tools/marker.py)
 
-The two discs are built side by side. work/discN/tree stays pristine: later phases patch copies, never the tree.
+The two discs are built side by side. work/discN/tree stays pristine: the patched files go to work/en or work/marker.
 """
 import subprocess
 import sys
@@ -14,7 +15,7 @@ sys.path.append(str(ROOT / "tools"))
 import check_rom
 
 DISCS = (1, 2)
-OUT = "build/hexamoon_en_disc{}"
+OUT = "build/hexamoon_{}_disc{}"
 
 
 def tool(name):
@@ -44,29 +45,33 @@ def unpack(disc, root=ROOT):
          str(original(disc))], cwd=root)
 
 
-def pack(disc, root=ROOT, layout="layout.xml"):
-    out = OUT.format(disc)
+def pack(disc, root=ROOT, layout="layout.xml", name="en"):
+    out = OUT.format(name, disc)
     run([tool("mkpsxiso"), "-y", "-o", f"{out}.bin", "-c", f"{out}.cue", f"work/disc{disc}/{layout}"],
         cwd=root)
     return f"{out}.cue"
 
 
-def build(disc):
-    import marker
-    marker.layout(disc)
-    return pack(disc, layout="marker.xml")
-
-
-def main():
-    import marker
+def main(args):
+    marking = "--marker" in args
     check_rom.check()
     (ROOT / "build").mkdir(exist_ok=True)
     with ThreadPoolExecutor(len(DISCS)) as pool:
         list(pool.map(unpack, DISCS))
-        marker.prepare()
+        import marker
+        folder = "marker" if marking else "en"
+        if marking:
+            marker.prepare()
+        else:
+            import insert
+            insert.prepare()
+
+        def build(disc):
+            marker.layout(disc, folder)
+            return pack(disc, layout=folder + ".xml", name=folder)
         for cue in pool.map(build, DISCS):
             print(cue)
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])
