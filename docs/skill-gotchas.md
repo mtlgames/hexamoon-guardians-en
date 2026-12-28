@@ -18,3 +18,5 @@
 - translation.md (Voiced FMV): movie subtitles live outside the script files, so `batches.py chapters` leaves them out of the story pass unless `story()` adds them; find the scenes from the code that calls the movie player.
 - translation.md (Voiced FMV): two faster-whisper models loaded one after the other in one process died without a message; use one process per model.
 - platform-ps1.md: check references even to long zero runs in the EXE. The 4 KiB candidate here has three live addresses at its start.
+- qa_gate.py: a verdict file rewritten with the same words counts as the old verdict (`.mtimes` goes by content), so a second change to a sheet stays "NO VERDICT". Put the hash of the reviewed text in the note.
+- graphics.md (Lettering): Patrick Hand capitals under about 12 px have an M that reads as H ("SAHA"); Archivo Narrow keeps the V. Look at small lettering at 8x.

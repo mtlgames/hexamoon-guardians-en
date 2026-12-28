@@ -172,7 +172,8 @@ def record(reason):
         count = {o: sum(r[3] == o for r in ledger if r[0].split("/")[1].startswith(path.stem)) for o in ("fixed", "dismissed")}
         notes[path.stem] = f"two rounds; Critical and Important findings: {count['fixed']} fixed, {count['dismissed']} dismissed " \
             "(docs/review/findings.tsv)" + ("; new and changed lines reviewed on their own" if shown else "") \
-            + (f"; changed after that: {' '.join(late)}: {reason}" if late else "")
+            + (f"; changed after that: {' '.join(late)}: {reason}" if late else "") \
+            + f"; chapter text {digest(path)[:8]}"  # qa_gate takes a verdict that reads the same as the last one for the old one
     if loose and not reason:
         print(f"{len(loose)} lines were not reviewed in this wording: review them (tools/review.py changes) or give the reason:\n"
               + " ".join(loose))

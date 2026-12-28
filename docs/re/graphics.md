@@ -28,7 +28,7 @@ rows of this table with the specs. Also seen while drawing: 334's speech bubble 
 | 323 | ５月 まんげつ | May calendar, handwritten note | May, full moon |
 | 1253 | Fileから | UI label sprite | From File |
 | 190 | 6号線門井入り口より中継 (reading uncertain) | TV news caption | Live from Route 6… |
-| 268, 273 | 大歓迎会 ミューズ＆ディアナ様 | party banner | Grand Welcome Party for Muse & Diana |
+| 268, 273 | 大歓迎会 ミューズ＆ディアナ様 | party banner | Welcome, Muse & Diana-sama (様 is for both guests) |
 | 324, 326 | きっさてん / げき / ふりまっけ / おばけやしき / わなげ / しゃてき / たこやきや · ついに… | chalkboard list of festival stalls | stall names |
 | 381 | 月月火火木金金 / でも・・・ / ＯＸが・・・ | text over the moon | card text |
 | 764, 766 | 只今!鋭意製作中!!! · ヘキサムーン ガーディアンズ 今冬発売予定!!! | promo cards (Tokyo Game Show '99; check whether shown) | promo text |
