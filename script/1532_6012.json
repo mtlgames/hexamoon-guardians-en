@@ -1,0 +1,145 @@
+[
+ {
+  "id": "1532_6012_00004",
+  "ptr": [
+   "160+164"
+  ],
+  "jp": "ＴＡＬＫ０６０１２",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1532_6012_00018",
+  "ptr": [
+   "440+444"
+  ],
+  "jp": "ディアナ、２４－０１",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_00030",
+  "ptr": [
+   "488+48C"
+  ],
+  "jp": "ディアナ、２４－０２",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_00048",
+  "ptr": [
+   "4D0+4D4"
+  ],
+  "jp": "ディアナ、３０－０２",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_00060",
+  "ptr": [
+   "518+51C"
+  ],
+  "jp": "ディアナ、？？－０１－１",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_0007C",
+  "ptr": [
+   "560+564"
+  ],
+  "jp": "ディアナ、？？－０１－２",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_00098",
+  "ptr": [
+   "5A8+5AC"
+  ],
+  "jp": "ディアナ、？？－０１－３",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_000B4",
+  "ptr": [
+   "5F0+5F4"
+  ],
+  "jp": "ディアナ、？？－０１－４",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_000D0",
+  "ptr": [
+   "638+63C"
+  ],
+  "jp": "ディアナ、？？－０２－１",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_000EC",
+  "ptr": [
+   "680+684"
+  ],
+  "jp": "ディアナ、？？－０２－２",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1532_6012_00108",
+  "ptr": [
+   "6C8+6CC"
+  ],
+  "jp": "ディアナ、？？－０２－３",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

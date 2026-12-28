@@ -1,0 +1,722 @@
+[
+ {
+  "id": "1561_21300_00004",
+  "ptr": [
+   "604+608"
+  ],
+  "jp": "ｔａｌｋ２１３００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1561_21300_00018",
+  "ptr": [
+   "8E8+8EC"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_00024",
+  "ptr": [
+   "900+904"
+  ],
+  "jp": "{N00}……何だここは？",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00038",
+  "ptr": [
+   "958+95C"
+  ],
+  "jp": "{N05}{T1}ヘルシーカーの外周を囲むパイプの中よ。",
+  "en": "",
+  "max": 43,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00064",
+  "ptr": [
+   "968+96C"
+  ],
+  "jp": "動力炉に通じてるはず。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0007C",
+  "ptr": [
+   "9CC+9D0"
+  ],
+  "jp": "{N06}{T2}センサーもスキャナーも効かない……",
+  "en": "",
+  "max": 39,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_000A4",
+  "ptr": [
+   "9DC+9E0"
+  ],
+  "jp": "この通路自体が１種のサーキットなのか……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_000D0",
+  "ptr": [
+   "A40+A44"
+  ],
+  "jp": "{N01}{T1}気をつけてください、大地。",
+  "en": "",
+  "max": 31,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_000F0",
+  "ptr": [
+   "A50+A54"
+  ],
+  "jp": "どこかに潜んでいるはずです……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00110",
+  "ptr": [
+   "ABC+AC0"
+  ],
+  "jp": "{N45}死臭……死臭ガ漂ウテオルゾ……",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00134",
+  "ptr": [
+   "ACC+AD0"
+  ],
+  "jp": "イシュタル様……死ノ安寧ハ間近デスゾ！！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00160",
+  "ptr": [
+   "ADC+AE0",
+   "101C+1020"
+  ],
+  "jp": "カ、カ、カ、カ、カ、カ、カ……！！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00184",
+  "ptr": [
+   "B68+B6C"
+  ],
+  "jp": "新手！？でも……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00198",
+  "ptr": [
+   "B9C+BA0"
+  ],
+  "jp": "ああ、間違いねえ。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_001AC",
+  "ptr": [
+   "BB4+BB8"
+  ],
+  "jp": "とんがり頭は、あの隔壁の奥だ……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_001D0",
+  "ptr": [
+   "BE8+BEC"
+  ],
+  "jp": "そうね。",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_001DC",
+  "ptr": [
+   "C00+C04"
+  ],
+  "jp": "でも、罠という線は濃厚になったわよ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00204",
+  "ptr": [
+   "C34+C38"
+  ],
+  "jp": "この隔壁を破り奥へと進むか、ここで退くか……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00234",
+  "ptr": [
+   "C4C+C50"
+  ],
+  "jp": "いずれにせよ、道は２つです。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00254",
+  "ptr": [
+   "E7C+E80"
+  ],
+  "jp": "どうする、ミューズ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0026C",
+  "ptr": [
+   "E94+E98"
+  ],
+  "jp": "みんなお前の返事をまってるぜ。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0028C",
+  "ptr": [
+   "EC8+ECC"
+  ],
+  "jp": "私は……………このまま進みたい。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_002B0",
+  "ptr": [
+   "EE0+EE4"
+  ],
+  "jp": "行ってこの目で確かめたい。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_002CC",
+  "ptr": [
+   "EF8+EFC"
+  ],
+  "jp": "私は確かめなくてはいけないんです！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_002F0",
+  "ptr": [
+   "FFC+1000"
+  ],
+  "jp": "{N45}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_002F4",
+  "ptr": [
+   "100C+1010"
+  ],
+  "jp": "マダダヨ……マダハヤイ……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00310",
+  "ptr": [
+   "10E8+10EC",
+   "1528+152C",
+   "178C+1790",
+   "1A68+1A6C"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_00314",
+  "ptr": [
+   "10F8+10FC"
+  ],
+  "jp": "逃げた……のか？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00328",
+  "ptr": [
+   "1148+114C",
+   "171C+1720"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_0032C",
+  "ptr": [
+   "1158+115C"
+  ],
+  "jp": "ええ、恐らくは……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00340",
+  "ptr": [
+   "1394+1398"
+  ],
+  "jp": "{N05}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_00344",
+  "ptr": [
+   "13A4+13A8"
+  ],
+  "jp": "{T1}増援！？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00350",
+  "ptr": [
+   "13B4+13B8"
+  ],
+  "jp": "カグヤの悪い予感が的中したみたいよ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00378",
+  "ptr": [
+   "1420+1424"
+  ],
+  "jp": "{N03}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_0037C",
+  "ptr": [
+   "1430+1434"
+  ],
+  "jp": "{T1}予想はしていた事だけど……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0039C",
+  "ptr": [
+   "1440+1444"
+  ],
+  "jp": "いざ現実となると、少々不安になるものね。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_003C8",
+  "ptr": [
+   "14AC+14B0"
+  ],
+  "jp": "{N02}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_003CC",
+  "ptr": [
+   "14BC+14C0"
+  ],
+  "jp": "{T1}大地、何やってんだよ！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_003E8",
+  "ptr": [
+   "14CC+14D0"
+  ],
+  "jp": "隔壁を破壊して奥へ進むことが目的だった筈だろっ！！",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0041C",
+  "ptr": [
+   "1538+153C"
+  ],
+  "jp": "すまねえ、ディアナ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00434",
+  "ptr": [
+   "1548+154C"
+  ],
+  "jp": "調子に乗りすぎちまった。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00450",
+  "ptr": [
+   "172C+1730"
+  ],
+  "jp": "{T1}大地、大丈夫ですか？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00468",
+  "ptr": [
+   "173C+1740"
+  ],
+  "jp": "疲れてませんか？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0047C",
+  "ptr": [
+   "179C+17A0"
+  ],
+  "jp": "すまねえ、ミューズ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00494",
+  "ptr": [
+   "17AC+17B0"
+  ],
+  "jp": "今度こそ隔壁をぶっ壊してやる。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_004B4",
+  "ptr": [
+   "1804+1808"
+  ],
+  "jp": "ｔｔＺｏｅｎＥｖｅｎｔ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_004CC",
+  "ptr": [
+   "1984+1988"
+  ],
+  "jp": "{N06}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1561_21300_004D0",
+  "ptr": [
+   "1994+1998"
+  ],
+  "jp": "大地、消耗戦は避けて隔壁の破壊を優先してください。",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00504",
+  "ptr": [
+   "19A4+19A8"
+  ],
+  "jp": "嫌な予感がします……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0051C",
+  "ptr": [
+   "1A78+1A7C"
+  ],
+  "jp": "隔壁っていうと、奥への通路を塞いでいるアレか？",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_0054C",
+  "ptr": [
+   "1A88+1A8C"
+  ],
+  "jp": "おう、任しときな！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00560",
+  "ptr": [
+   "1C14+1C18"
+  ],
+  "jp": "ちっ、思ったとおりだ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00578",
+  "ptr": [
+   "1C48+1C4C"
+  ],
+  "jp": "大地！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_00580",
+  "ptr": [
+   "1C7C+1C80"
+  ],
+  "jp": "わかってる、『消耗戦はさけろ』だろ？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1561_21300_005A8",
+  "ptr": [
+   "1C94+1C98"
+  ],
+  "jp": "目標はあくまで隔壁、気合いれろよ！！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

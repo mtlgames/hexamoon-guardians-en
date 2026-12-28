@@ -1,0 +1,993 @@
+[
+ {
+  "id": "1502_20900_00004",
+  "ptr": [
+   "B38+B3C"
+  ],
+  "jp": "ｔａｌｋ２０９００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1502_20900_00018",
+  "ptr": [
+   "CFC+D00",
+   "39A8+39AC"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1502_20900_00024",
+  "ptr": [
+   "D1C+D20",
+   "E34+E38",
+   "F60+F64"
+  ],
+  "jp": "{N14}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1502_20900_00028",
+  "ptr": [
+   "D2C+D30"
+  ],
+  "jp": "{T1}うまいところへ潜り込んでくれた。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_0004C",
+  "ptr": [
+   "D74+D78"
+  ],
+  "jp": "{T1}機関兵！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00058",
+  "ptr": [
+   "D84+D88"
+  ],
+  "jp": "２番リアクターのコントロールバルブを全部開け！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00088",
+  "ptr": [
+   "DD4+DD8",
+   "EB4+EB8"
+  ],
+  "jp": "{N22}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1502_20900_0008C",
+  "ptr": [
+   "DE4+DE8"
+  ],
+  "jp": "ピキ！？ピキピキピキキ！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_000A8",
+  "ptr": [
+   "E44+E48"
+  ],
+  "jp": "{T1}かまわん！伝説のロスト・ガーディアン……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_000D4",
+  "ptr": [
+   "E54+E58"
+  ],
+  "jp": "ヘルシーカーの片肺と引き換えに仕留められるなら",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00104",
+  "ptr": [
+   "E64+E68"
+  ],
+  "jp": "安いものだ。バルブを開け！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00120",
+  "ptr": [
+   "EC4+EC8"
+  ],
+  "jp": "ピキ！！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_0012C",
+  "ptr": [
+   "F70+F74"
+  ],
+  "jp": "{T1}ここで終らせてみせる。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00148",
+  "ptr": [
+   "F80+F84"
+  ],
+  "jp": "例え……『月』の軍団を犠牲にしてでも………",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00174",
+  "ptr": [
+   "1058+105C",
+   "15B0+15B4",
+   "1BCC+1BD0",
+   "1DE4+1DE8",
+   "263C+2640",
+   "284C+2850",
+   "2AF8+2AFC",
+   "2E14+2E18",
+   "3250+3254",
+   "33E4+33E8",
+   "3568+356C",
+   "3644+3648",
+   "36EC+36F0"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1502_20900_00178",
+  "ptr": [
+   "1068+106C"
+  ],
+  "jp": "なんか、暑くねぇか？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00190",
+  "ptr": [
+   "1120+1124"
+  ],
+  "jp": "{N04}{T1}ねぇねぇ、コレなに？",
+  "en": "",
+  "max": 25,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_001AC",
+  "ptr": [
+   "11E4+11E8"
+  ],
+  "jp": "{N05}{T1}ヘルシーカーのサブリアクター……よね？",
+  "en": "",
+  "max": 43,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_001D8",
+  "ptr": [
+   "12A8+12AC"
+  ],
+  "jp": "{N02}{T1}赤ランプがいっぱい点いてるぜ？",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_001FC",
+  "ptr": [
+   "136C+1370"
+  ],
+  "jp": "{N03}{T1}制御弁が全部開いてしまっているのよ。{br}赤ランプはその警告……",
+  "en": "",
+  "max": 64,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00240",
+  "ptr": [
+   "1430+1434"
+  ],
+  "jp": "{N01}{T1}暴走してる……ってことですか？",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00264",
+  "ptr": [
+   "14F4+14F8"
+  ],
+  "jp": "{N06}{T1}爆発するわ。臨界を超えると。",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00288",
+  "ptr": [
+   "15C0+15C4"
+  ],
+  "jp": "おいっ！！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00294",
+  "ptr": [
+   "1678+167C"
+  ],
+  "jp": "{N05}{T1}冗談じゃないわ！{br}大地！早くぶっ壊して！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_002C4",
+  "ptr": [
+   "173C+1740"
+  ],
+  "jp": "{N04}{T1}そ～んな事したら、爆発しちゃうんじゃないのぉ？",
+  "en": "",
+  "max": 51,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_002F8",
+  "ptr": [
+   "1800+1804"
+  ],
+  "jp": "{N05}{T1}今ならまだ大した事にはならないわ！{br}臨界に達しちゃったら、私達も黒コゲだけど。",
+  "en": "",
+  "max": 82,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_0034C",
+  "ptr": [
+   "18C4+18C8"
+  ],
+  "jp": "{N02}{T1}ザコはどうする？{br}かなりの数だぜ……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00378",
+  "ptr": [
+   "1988+198C"
+  ],
+  "jp": "{N03}{T1}えぇ、爆発直前までの時間をかせぐつもりでしょう。{br}全滅させる必要はありません。{br}ここはサブリアクターの破壊を優先しましょう。",
+  "en": "",
+  "max": 127,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_003F8",
+  "ptr": [
+   "1A4C+1A50"
+  ],
+  "jp": "{N02}{T1}じゃ、奴等を無視して突き進むのか？",
+  "en": "",
+  "max": 39,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00420",
+  "ptr": [
+   "1B10+1B14"
+  ],
+  "jp": "{N06}{T1}はい。{br}でも、それを邪魔するものに容赦はいりません。{br}全力で排除するのみです。",
+  "en": "",
+  "max": 81,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00474",
+  "ptr": [
+   "1BDC+1BE0"
+  ],
+  "jp": "よし、まずはサブリアクターの破壊だ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_0049C",
+  "ptr": [
+   "1BEC+1BF0"
+  ],
+  "jp": "みんな気合い入れろよ！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_004B8",
+  "ptr": [
+   "1D28+1D2C"
+  ],
+  "jp": "{N05}{T1}みんな聞いて！{br}爆発までのリミットを計算してみたの。{br}１８分……これがサブリアクターの限界みたい。",
+  "en": "",
+  "max": 101,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00520",
+  "ptr": [
+   "1DF4+1DF8"
+  ],
+  "jp": "こっちには伝説のガーディアンが６体もいるんだぜ。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00554",
+  "ptr": [
+   "1E04+1E08"
+  ],
+  "jp": "そんだけありゃ余裕、余裕！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00570",
+  "ptr": [
+   "1E14+1E18"
+  ],
+  "jp": "勝負は始まったばかりだ！行くぜ！！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00594",
+  "ptr": [
+   "1ED4+1ED8"
+  ],
+  "jp": "{N05}{T1}あと１０分よ！{br}みんなガンバッテ！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_005BC",
+  "ptr": [
+   "1FA0+1FA4"
+  ],
+  "jp": "{N05}{T1}……あと５分。",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_005D0",
+  "ptr": [
+   "2064+2068"
+  ],
+  "jp": "{N02}{T1}なーに暗い顔してんだよ！{br}あと５分もあるんだぜ？{br}諦めるには早すぎるだろーが！！",
+  "en": "",
+  "max": 83,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00624",
+  "ptr": [
+   "2128+212C"
+  ],
+  "jp": "{N05}{T1}……でも。",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00634",
+  "ptr": [
+   "21EC+21F0"
+  ],
+  "jp": "{N02}{T1}地球の偉い人の言葉でな、{br}『野球は２アウトから』って言葉があるんだ。",
+  "en": "",
+  "max": 72,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00680",
+  "ptr": [
+   "2234+2238"
+  ],
+  "jp": "{T1}なんでも、{br}勝負はギリギリまで捨てちゃいけないんだとよ。",
+  "en": "",
+  "max": 57,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_006BC",
+  "ptr": [
+   "22F8+22FC"
+  ],
+  "jp": "{N05}{T1}……ディアナ{br}うん。そうだよね。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_006E4",
+  "ptr": [
+   "2350+2354"
+  ],
+  "jp": "ｔｔＢｅｔＢａｔｔｌｅ０９",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00700",
+  "ptr": [
+   "264C+2650"
+  ],
+  "jp": "これで全部片付いたな！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00718",
+  "ptr": [
+   "265C+2660"
+  ],
+  "jp": "あとは敵の親玉をぶっ飛ばしゃ終りだな？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00740",
+  "ptr": [
+   "26BC+26C0"
+  ],
+  "jp": "{N01}{T1}えぇ……",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00750",
+  "ptr": [
+   "2790+2794"
+  ],
+  "jp": "{N14}{T1}ふっふっふっ……{br}これで我が『月』の軍団を倒したつもりか？",
+  "en": "",
+  "max": 62,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00790",
+  "ptr": [
+   "285C+2860"
+  ],
+  "jp": "くっ！……この野郎！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_007A8",
+  "ptr": [
+   "28BC+28C0"
+  ],
+  "jp": "{N01}{T1}大地、気をつけて！{br}付近に多数の熱源反応が……",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_007DC",
+  "ptr": [
+   "2A8C+2A90"
+  ],
+  "jp": "{N01}{T1}……大地！",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_007EC",
+  "ptr": [
+   "2B08+2B0C"
+  ],
+  "jp": "くっそ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_007F8",
+  "ptr": [
+   "2B18+2B1C"
+  ],
+  "jp": "うじゃうじゃ……うじゃうじゃ……！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_0081C",
+  "ptr": [
+   "2BD0+2BD4"
+  ],
+  "jp": "{N02}{T1}あ～！ったく！いい加減にしろ！",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00840",
+  "ptr": [
+   "2C94+2C98"
+  ],
+  "jp": "{N04}{T1}ふえ～ん！もう嫌だ～！",
+  "en": "",
+  "max": 27,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_0085C",
+  "ptr": [
+   "2D58+2D5C"
+  ],
+  "jp": "{N05}{T1}……徹底的に物量作戦に出る気ね！",
+  "en": "",
+  "max": 37,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00884",
+  "ptr": [
+   "2E24+2E28"
+  ],
+  "jp": "くそっ！このままじゃ埒があかねぇぜ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_008AC",
+  "ptr": [
+   "2E84+2E88"
+  ],
+  "jp": "{N01}{T1}大地！……どうします！？",
+  "en": "",
+  "max": 29,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_008CC",
+  "ptr": [
+   "2F48+2F4C"
+  ],
+  "jp": "{N02}{T1}やるかい？",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_008DC",
+  "ptr": [
+   "300C+3010"
+  ],
+  "jp": "{N03}{T1}仕方ありませんわねぇ……",
+  "en": "",
+  "max": 29,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_008FC",
+  "ptr": [
+   "30D0+30D4"
+  ],
+  "jp": "{N04}{T1}ルー、もうガマンできな～い！",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00920",
+  "ptr": [
+   "3194+3198"
+  ],
+  "jp": "{N05}{T1}その方が効率的ね。",
+  "en": "",
+  "max": 23,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00938",
+  "ptr": [
+   "3260+3264"
+  ],
+  "jp": "おいおい、一体何の話をしてるんだ！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_0095C",
+  "ptr": [
+   "3270+3274"
+  ],
+  "jp": "やるって何のことだ？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00974",
+  "ptr": [
+   "3328+332C"
+  ],
+  "jp": "{N06}{T1}鉄鋼魔龍ドラゴンガイヤー……",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00998",
+  "ptr": [
+   "33F4+33F8"
+  ],
+  "jp": "ドラゴン……ガイヤー？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_009B0",
+  "ptr": [
+   "34AC+34B0"
+  ],
+  "jp": "{N05}{T1}６体のガーディアンによる最終合体……{br}自らの肉体を引き裂いた伝説の巨神……{br}その本来の姿よ！",
+  "en": "",
+  "max": 95,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00A10",
+  "ptr": [
+   "3578+357C"
+  ],
+  "jp": "合体！？６体全部が！？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00A28",
+  "ptr": [
+   "35D8+35DC"
+  ],
+  "jp": "{N01}{T1}できるはずです……{br}６体のガーディアンが揃った今、{br}今ならできるはずです！！",
+  "en": "",
+  "max": 79,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00A78",
+  "ptr": [
+   "3654+3658"
+  ],
+  "jp": "よ～し！いっちょやるか！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00A94",
+  "ptr": [
+   "369C+36A0"
+  ],
+  "jp": "{N38}おぉ！",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00AA0",
+  "ptr": [
+   "36FC+3700"
+  ],
+  "jp": "見せてもらうぜ！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00AB4",
+  "ptr": [
+   "370C+3710"
+  ],
+  "jp": "伝説の魔神、ドラゴンガイヤーの力ってやつを！！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00AE4",
+  "ptr": [
+   "3A14+3A18"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1502_20900_00AF0",
+  "ptr": [
+   "3A68+3A6C"
+  ],
+  "jp": "うおおおおおおお！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

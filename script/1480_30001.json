@@ -1,0 +1,1769 @@
+[
+ {
+  "id": "1480_30001_00004",
+  "ptr": [
+   "B88+B8C"
+  ],
+  "jp": "ｍｋＭＪ",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00010",
+  "ptr": [
+   "D88+D8C"
+  ],
+  "jp": "戦闘マップテストプログラム",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0002C",
+  "ptr": [
+   "D98+D9C",
+   "10D8+10DC",
+   "1168+116C",
+   "2460+2464",
+   "252C+2530",
+   "277C+2780"
+  ],
+  "jp": "Ｌ１Ｒ１：番号増減１",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00044",
+  "ptr": [
+   "DA8+DAC",
+   "10E8+10EC",
+   "1178+117C",
+   "2470+2474",
+   "253C+2540",
+   "278C+2790"
+  ],
+  "jp": "Ｌ２Ｒ２：番号増減１０",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0005C",
+  "ptr": [
+   "DB8+DBC",
+   "10F8+10FC",
+   "2480+2484",
+   "254C+2550",
+   "279C+27A0"
+  ],
+  "jp": "スタート：決定",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0006C",
+  "ptr": [
+   "DD4+DD8",
+   "1108+110C"
+  ],
+  "jp": "ＭａｐＮｏ：{R40}{G40}{Bff}{H100}",
+  "en": "",
+  "max": 25,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00088",
+  "ptr": [
+   "10C8+10CC"
+  ],
+  "jp": "{Rff}{Gff}{Bff}戦闘マップテストプログラム",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_000AC",
+  "ptr": [
+   "1158+115C"
+  ],
+  "jp": "{Rff}{Gff}{Bff}ＸＡテストプログラム",
+  "en": "",
+  "max": 29,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_000CC",
+  "ptr": [
+   "1188+118C"
+  ],
+  "jp": "左右キー：番号増減１００",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_000E8",
+  "ptr": [
+   "1198+119C"
+  ],
+  "jp": "上下キー：番号増減１０００",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00104",
+  "ptr": [
+   "11A8+11AC"
+  ],
+  "jp": "△□キー：番号増減１００００",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00124",
+  "ptr": [
+   "11B8+11BC"
+  ],
+  "jp": "スタート：演奏",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00134",
+  "ptr": [
+   "11C8+11CC"
+  ],
+  "jp": "ＸａＮｏ：{R40}{G40}{Bff}{H0}",
+  "en": "",
+  "max": 21,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0014C",
+  "ptr": [
+   "1744+1748"
+  ],
+  "jp": "{hash00}{reset}△ボタン：色選択",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00164",
+  "ptr": [
+   "1754+1758"
+  ],
+  "jp": "×ボタン：色選択",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00178",
+  "ptr": [
+   "1764+1768"
+  ],
+  "jp": "○ボタン：輝度ＵＰ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0018C",
+  "ptr": [
+   "1774+1778"
+  ],
+  "jp": "□ボタン：輝度ＤＯＷＮ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_001A4",
+  "ptr": [
+   "1784+1788"
+  ],
+  "jp": "方向キー：移動",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_001B4",
+  "ptr": [
+   "1794+1798"
+  ],
+  "jp": "Ｒ１Ｒ２：拡大",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_001C4",
+  "ptr": [
+   "17A4+17A8"
+  ],
+  "jp": "Ｌ１Ｌ２：縮小",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_001D4",
+  "ptr": [
+   "17B4+17B8"
+  ],
+  "jp": "セレクト：半透明レート切替",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_001F0",
+  "ptr": [
+   "17C4+17C8"
+  ],
+  "jp": "スタート：メインメニュー",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0020C",
+  "ptr": [
+   "1FA8+1FAC"
+  ],
+  "jp": "{hash00}{reset}何かボタンを押してください",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0022C",
+  "ptr": [
+   "1FB8+1FBC"
+  ],
+  "jp": "スタートボタンを押すと{br}メインメニューに戻ります",
+  "en": "",
+  "max": 47,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0025C",
+  "ptr": [
+   "2184+2188"
+  ],
+  "jp": "○ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00268",
+  "ptr": [
+   "21A0+21A4"
+  ],
+  "jp": "×ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00274",
+  "ptr": [
+   "21BC+21C0"
+  ],
+  "jp": "□ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00280",
+  "ptr": [
+   "21D8+21DC"
+  ],
+  "jp": "△ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0028C",
+  "ptr": [
+   "21F4+21F8"
+  ],
+  "jp": "上ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00298",
+  "ptr": [
+   "2210+2214"
+  ],
+  "jp": "下ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002A4",
+  "ptr": [
+   "222C+2230"
+  ],
+  "jp": "右ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002B0",
+  "ptr": [
+   "2248+224C"
+  ],
+  "jp": "左ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002BC",
+  "ptr": [
+   "2264+2268"
+  ],
+  "jp": "Ｒ１ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002C8",
+  "ptr": [
+   "2280+2284"
+  ],
+  "jp": "Ｒ２ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002D4",
+  "ptr": [
+   "229C+22A0"
+  ],
+  "jp": "Ｌ１ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002E0",
+  "ptr": [
+   "22B8+22BC"
+  ],
+  "jp": "Ｌ２ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002EC",
+  "ptr": [
+   "22D4+22D8"
+  ],
+  "jp": "セレクトボタン",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_002FC",
+  "ptr": [
+   "22F0+22F4"
+  ],
+  "jp": "スタートボタン",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0030C",
+  "ptr": [
+   "230C+2310"
+  ],
+  "jp": "複数のボタン",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0031C",
+  "ptr": [
+   "2358+235C"
+  ],
+  "jp": "第{H2}回目のスクロール",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0033C",
+  "ptr": [
+   "2368+236C"
+  ],
+  "jp": "今{hash10}{C0}{hash00}が押されました",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00358",
+  "ptr": [
+   "2378+237C"
+  ],
+  "jp": "乱数テスト０～９９９「{H1}」",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00374",
+  "ptr": [
+   "2388+238C"
+  ],
+  "jp": "何かボタンを押してください",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00390",
+  "ptr": [
+   "2398+239C"
+  ],
+  "jp": "スタート{space}ボタン{space}を押すと{br}メインメニューに戻ります",
+  "en": "",
+  "max": 49,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_003C4",
+  "ptr": [
+   "23A8+23AC"
+  ],
+  "jp": "倍角テスト",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_003D0",
+  "ptr": [
+   "23B8+23BC"
+  ],
+  "jp": "０１２３４５６７８９",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_003E8",
+  "ptr": [
+   "23C8+23CC"
+  ],
+  "jp": "半角テスト０１２３４５６７８９{br}",
+  "en": "",
+  "max": 31,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00408",
+  "ptr": [
+   "2450+2454"
+  ],
+  "jp": "ムービーテストプログラム",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00424",
+  "ptr": [
+   "249C+24A0",
+   "255C+2560",
+   "27AC+27B0"
+  ],
+  "jp": "ＭｏｖｉｅＮｏ：{R40}{G40}{Bff}{H0}",
+  "en": "",
+  "max": 27,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00440",
+  "ptr": [
+   "251C+2520",
+   "276C+2770"
+  ],
+  "jp": "{Rff}{Gff}{Bff}ムービーテストプログラム",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00464",
+  "ptr": [
+   "28A0+28A4",
+   "373C+3740",
+   "3D4C+3D50"
+  ],
+  "jp": "スタート：終了",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00474",
+  "ptr": [
+   "28B0+28B4"
+  ],
+  "jp": "セレクト：ＩＤ　：{H0}",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0048C",
+  "ptr": [
+   "28C0+28C4"
+  ],
+  "jp": "Ｒ１Ｌ１：ＳＥＰ：{H1}",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_004A4",
+  "ptr": [
+   "28D0+28D4"
+  ],
+  "jp": "Ｒ２Ｌ２：ＰＮＯ：{H2}",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_004BC",
+  "ptr": [
+   "28E0+28E4"
+  ],
+  "jp": "○△キー：ＳＥＰ　ＯＮ／ＯＦＦ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_004DC",
+  "ptr": [
+   "28F0+28F4"
+  ],
+  "jp": "×□キー：ＰＮＯ　ＯＮ／ＯＦＦ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_004FC",
+  "ptr": [
+   "291C+2920"
+  ],
+  "jp": "←→キー：ファイル選択：{H3}",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00518",
+  "ptr": [
+   "292C+2930"
+  ],
+  "jp": "↑　キー：ＲＥＬＯＡＤ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00540",
+  "ptr": [
+   "2E00+2E04"
+  ],
+  "jp": "ＯＫ",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00548",
+  "ptr": [
+   "2E88+2E8C"
+  ],
+  "jp": "サウンドテスト２「効果音ループテスト」",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00570",
+  "ptr": [
+   "2E98+2E9C"
+  ],
+  "jp": "↑↓キー：カーソル移動",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00588",
+  "ptr": [
+   "2EA8+2EAC"
+  ],
+  "jp": "←→キー：ＰＮＯループタイミング変更",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_005B0",
+  "ptr": [
+   "2EB8+2EBC"
+  ],
+  "jp": "○キー　：指定音ＯＮ／ＯＦＦ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_005D0",
+  "ptr": [
+   "2EC8+2ECC",
+   "3090+3094"
+  ],
+  "jp": "スタート：テスト終了",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_005E8",
+  "ptr": [
+   "2EF0+2EF4"
+  ],
+  "jp": "ＳＥＱ０：ＯＮ　",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_005FC",
+  "ptr": [
+   "2F00+2F04"
+  ],
+  "jp": "ＳＥＱ０：ＯＦＦ",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00610",
+  "ptr": [
+   "2F30+2F34"
+  ],
+  "jp": "ＳＥＱ１：ＯＮ　",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00624",
+  "ptr": [
+   "2F40+2F44"
+  ],
+  "jp": "ＳＥＱ１：ＯＦＦ",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00638",
+  "ptr": [
+   "2F6C+2F70"
+  ],
+  "jp": "ＰＮＯ０：ＯＮ　{continue}",
+  "en": "",
+  "max": 17,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0064C",
+  "ptr": [
+   "2F7C+2F80"
+  ],
+  "jp": "ＰＮＯ０：ＯＦＦ{continue}",
+  "en": "",
+  "max": 17,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00660",
+  "ptr": [
+   "2F90+2F94"
+  ],
+  "jp": "　ループフレーム＝{H0}",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00678",
+  "ptr": [
+   "2FBC+2FC0"
+  ],
+  "jp": "ＰＮＯ１：ＯＮ　{continue}",
+  "en": "",
+  "max": 17,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0068C",
+  "ptr": [
+   "2FCC+2FD0"
+  ],
+  "jp": "ＰＮＯ１：ＯＦＦ{continue}",
+  "en": "",
+  "max": 17,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_006A0",
+  "ptr": [
+   "2FE0+2FE4"
+  ],
+  "jp": "　ループフレーム＝{H1}",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_006B8",
+  "ptr": [
+   "3050+3054"
+  ],
+  "jp": "ユニット移動パターンテスト",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_006D4",
+  "ptr": [
+   "3060+3064"
+  ],
+  "jp": "Ｒ１　　：１つ進む",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_006E8",
+  "ptr": [
+   "3070+3074"
+  ],
+  "jp": "Ｌ１　　：１つ戻る",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_006FC",
+  "ptr": [
+   "3080+3084"
+  ],
+  "jp": "セレクト：パターン数変更",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00718",
+  "ptr": [
+   "30A0+30A4"
+  ],
+  "jp": "ＩＤ{continue}",
+  "en": "",
+  "max": 5,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00720",
+  "ptr": [
+   "30E8+30EC"
+  ],
+  "jp": "１ループ：６パターン",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00738",
+  "ptr": [
+   "30F8+30FC"
+  ],
+  "jp": "１ループ：４パターン",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00750",
+  "ptr": [
+   "352C+3530"
+  ],
+  "jp": "エラー",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00758",
+  "ptr": [
+   "36AC+36B0",
+   "3D5C+3D60"
+  ],
+  "jp": "ＢＧＭ　：{H0}",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00768",
+  "ptr": [
+   "36BC+36C0"
+  ],
+  "jp": "リバ深さ：{H1}",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00778",
+  "ptr": [
+   "36CC+36D0"
+  ],
+  "jp": "リバ音量：{H2}",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00788",
+  "ptr": [
+   "36DC+36E0"
+  ],
+  "jp": "Ｌ１Ｒ１：ＢＧＭＮＯ増減１",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_007A4",
+  "ptr": [
+   "36EC+36F0"
+  ],
+  "jp": "Ｌ２Ｒ２：ＢＧＭＮＯ増減１０",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_007C4",
+  "ptr": [
+   "36FC+3700"
+  ],
+  "jp": "○キー　：ＲＥＬＯＡＤ、ＰＬＡＹ",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_007E8",
+  "ptr": [
+   "370C+3710"
+  ],
+  "jp": "×キー　：ＳＴＯＰ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_007FC",
+  "ptr": [
+   "371C+3720"
+  ],
+  "jp": "→←キー：リバーブの深さ増減",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0081C",
+  "ptr": [
+   "372C+3730"
+  ],
+  "jp": "△□キー：リバーブボリューム値増減",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00840",
+  "ptr": [
+   "3D1C+3D20"
+  ],
+  "jp": "ボリュームテストプログラム",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0085C",
+  "ptr": [
+   "3D2C+3D30"
+  ],
+  "jp": "Ｌ１Ｒ１：ＢＧＭボリューム増減",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0087C",
+  "ptr": [
+   "3D3C+3D40"
+  ],
+  "jp": "Ｌ２Ｒ２：ＳＥボリューム増減",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0089C",
+  "ptr": [
+   "3D6C+3D70"
+  ],
+  "jp": "ＳＥ　　：{H1}",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_008AC",
+  "ptr": [
+   "3FFC+4000",
+   "40B0+40B4"
+  ],
+  "jp": "仮想ディスク番号：{H0}",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_008C4",
+  "ptr": [
+   "400C+4010",
+   "40C0+40C4"
+  ],
+  "jp": "○：変更",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_008D0",
+  "ptr": [
+   "401C+4020",
+   "40D0+40D4"
+  ],
+  "jp": "×：終了",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_008DC",
+  "ptr": [
+   "4290+4294"
+  ],
+  "jp": "０１戦闘前後キャラ劇　　１３ディスクチェンジ",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0090C",
+  "ptr": [
+   "42A0+42A4"
+  ],
+  "jp": "０２ＸＡ音源（ＣＤ）　　１４ＢＧＭテスト",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00938",
+  "ptr": [
+   "42B0+42B4"
+  ],
+  "jp": "０３ＶＡＢ、ＶＡＧ　　　１５メモリーカード初期化",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0096C",
+  "ptr": [
+   "42C0+42C4"
+  ],
+  "jp": "０４メモリーカード　　　１６ゲームオーバーテスト",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_009A0",
+  "ptr": [
+   "42D0+42D4"
+  ],
+  "jp": "０５半透明テスト　　　　１７スタッフロール",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_009CC",
+  "ptr": [
+   "42E0+42E4"
+  ],
+  "jp": "０６文字テスト　　　　　１８システムボリューム",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_009FC",
+  "ptr": [
+   "42F0+42F4"
+  ],
+  "jp": "０７ムービーテスト　　　１９仮想ディスク変更",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00A2C",
+  "ptr": [
+   "4300+4304"
+  ],
+  "jp": "０８デュアルショック　　２０",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00A4C",
+  "ptr": [
+   "4310+4314"
+  ],
+  "jp": "０９システムメニュー　　２１",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00A6C",
+  "ptr": [
+   "4320+4324"
+  ],
+  "jp": "１０サウンドテスト　　　２２ヒロイン選択テスト",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00A9C",
+  "ptr": [
+   "4330+4334"
+  ],
+  "jp": "１１効果音ループテスト　２３移動場所選択テスト",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_00ACC",
+  "ptr": [
+   "4340+4344"
+  ],
+  "jp": "１２移動アニメーション　戻る",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04498",
+  "ptr": [
+   "46F8"
+  ],
+  "jp": "０１：ドルガイヤー",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_044AC",
+  "ptr": [
+   "46FC"
+  ],
+  "jp": "０２：ザグレウス",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_044C0",
+  "ptr": [
+   "4700"
+  ],
+  "jp": "０３：オシリウス",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_044D4",
+  "ptr": [
+   "4704"
+  ],
+  "jp": "０４：オルフェウス",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_044E8",
+  "ptr": [
+   "4708"
+  ],
+  "jp": "０５：ペンテウス",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_044FC",
+  "ptr": [
+   "470C"
+  ],
+  "jp": "０６：アクタイオン",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04510",
+  "ptr": [
+   "4710"
+  ],
+  "jp": "０７：ドラゴンガイヤー",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04528",
+  "ptr": [
+   "4714"
+  ],
+  "jp": "０８：デェ・リンジャ",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04540",
+  "ptr": [
+   "4718"
+  ],
+  "jp": "０９：カ・ヴィーネ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04554",
+  "ptr": [
+   "471C"
+  ],
+  "jp": "１０：ヴァ・ルーガ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04568",
+  "ptr": [
+   "4720"
+  ],
+  "jp": "１１：シャ・ハーラ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0457C",
+  "ptr": [
+   "4724"
+  ],
+  "jp": "１２：モーガン・ル・フェイ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04598",
+  "ptr": [
+   "4728"
+  ],
+  "jp": "１３：レオ・ド・グランス",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_045B4",
+  "ptr": [
+   "472C"
+  ],
+  "jp": "１４：レオ・ド・グランス・グライゼン",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_045DC",
+  "ptr": [
+   "4730"
+  ],
+  "jp": "１５：スカトバッハ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_045F0",
+  "ptr": [
+   "4734"
+  ],
+  "jp": "１６：ディアン・ケハト",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04608",
+  "ptr": [
+   "4738"
+  ],
+  "jp": "１７：ティア・ナ・ノーグ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04624",
+  "ptr": [
+   "473C"
+  ],
+  "jp": "１８：ヒュペルム・ネストラ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_04640",
+  "ptr": [
+   "4740"
+  ],
+  "jp": "１９：デェ・ハ・ティーレ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0465C",
+  "ptr": [
+   "4744"
+  ],
+  "jp": "２０：トゥアーザ・デ・ダナーン",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0467C",
+  "ptr": [
+   "4748"
+  ],
+  "jp": "２１：リュー・ラウ・ギフェス",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_0469C",
+  "ptr": [
+   "474C"
+  ],
+  "jp": "２２：フィン・ダ・バイール",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_046B8",
+  "ptr": [
+   "4750"
+  ],
+  "jp": "２３：マーナ・ウィダン",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1480_30001_046D0",
+  "ptr": [
+   "4754"
+  ],
+  "jp": "２４：量産型ヒュペルム・ネストラ（仮）",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

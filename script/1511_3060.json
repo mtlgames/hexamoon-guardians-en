@@ -1,0 +1,5521 @@
+[
+ {
+  "id": "1511_3060_00004",
+  "ptr": [
+   "3158+315C"
+  ],
+  "jp": "ＴＡＬＫ０３０６０",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1511_3060_00018",
+  "ptr": [
+   "3298+329C"
+  ],
+  "jp": "さてと……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00024",
+  "ptr": [
+   "3374+3378"
+  ],
+  "jp": "今日のホームルームは１学期の学年委員を決める。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00054",
+  "ptr": [
+   "338C+3390"
+  ],
+  "jp": "責任を持って集団のために働くのもいい経験だぞ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00084",
+  "ptr": [
+   "33A4+33A8"
+  ],
+  "jp": "できりゃ、誰か進んで立候補して欲しいもんだな。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_000B4",
+  "ptr": [
+   "33CC+33D0"
+  ],
+  "jp": "学年委員ね……面倒くせぇ、俺にゃ関係ねぇな。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_000E4",
+  "ptr": [
+   "33E4+33E8"
+  ],
+  "jp": "ふわ～……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_000F0",
+  "ptr": [
+   "340C+3410"
+  ],
+  "jp": "まったくじゃ～。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00104",
+  "ptr": [
+   "3424+3428"
+  ],
+  "jp": "貴重な時間を学校のために食いつぶされては",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00130",
+  "ptr": [
+   "343C+3440"
+  ],
+  "jp": "たまらんわい。ふわ～……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0014C",
+  "ptr": [
+   "3534+3538"
+  ],
+  "jp": "……ミューズ、おめぇ何かやってみるか？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00174",
+  "ptr": [
+   "355C+3560"
+  ],
+  "jp": "え、あ……あの……ガクネンイインというのは",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_001A0",
+  "ptr": [
+   "3574+3578"
+  ],
+  "jp": "いったい何をするのですか？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_001BC",
+  "ptr": [
+   "359C+35A0",
+   "40B4+40B8"
+  ],
+  "jp": "ん、そうだな……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_001D0",
+  "ptr": [
+   "35C4+35C8",
+   "40DC+40E0",
+   "4CFC+4D00",
+   "5EE8+5EEC"
+  ],
+  "jp": "{R80}{G80}{B00}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1511_3060_001DC",
+  "ptr": [
+   "35D4+35D8"
+  ],
+  "jp": "　　学校のために働く尊い仕事だ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_001FC",
+  "ptr": [
+   "35EC+35F0"
+  ],
+  "jp": "　　面倒くせぇだけの仕事だ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00218",
+  "ptr": [
+   "3604+3608"
+  ],
+  "jp": "　　実は俺もやりたい仕事だ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00234",
+  "ptr": [
+   "3668+366C",
+   "4180+4184",
+   "4DA0+4DA4",
+   "5F74+5F78"
+  ],
+  "jp": "{RA0}{GA0}{BB0}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1511_3060_00240",
+  "ptr": [
+   "3724+3728",
+   "386C+3870",
+   "3A34+3A38",
+   "423C+4240",
+   "43EC+43F0",
+   "45F4+45F8"
+  ],
+  "jp": "学校生活とか行事とかの世話をする係ってトコか？",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00270",
+  "ptr": [
+   "374C+3750",
+   "3894+3898",
+   "3A5C+3A60"
+  ],
+  "jp": "……学校の……皆さんのために働くんですか？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0029C",
+  "ptr": [
+   "3774+3778",
+   "38BC+38C0",
+   "3A84+3A88",
+   "443C+4440"
+  ],
+  "jp": "そ～そ～。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_002A8",
+  "ptr": [
+   "378C+3790",
+   "3A9C+3AA0"
+  ],
+  "jp": "ご立派でお利口さんで尊～～～い仕事ってワケだ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_002D8",
+  "ptr": [
+   "37B4+37B8",
+   "3AC4+3AC8"
+  ],
+  "jp": "……尊い仕事……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_002EC",
+  "ptr": [
+   "37DC+37E0",
+   "4334+4338"
+  ],
+  "jp": "まったく気が知れねぇぜ。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00308",
+  "ptr": [
+   "37F4+37F8",
+   "434C+4350"
+  ],
+  "jp": "どこの世界に好き好んで面倒背負い込むヤツが……",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00338",
+  "ptr": [
+   "381C+3820"
+  ],
+  "jp": "……お役に立てるんですね？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00354",
+  "ptr": [
+   "38D4+38D8",
+   "4454+4458"
+  ],
+  "jp": "早い話が雑用係よ。面倒くせぇだけの仕事さ。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00380",
+  "ptr": [
+   "38EC+38F0",
+   "446C+4470"
+  ],
+  "jp": "冗談じゃねぇよな。俺ぁまっぴらゴメンだぜ。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_003AC",
+  "ptr": [
+   "3914+3918"
+  ],
+  "jp": "……すみません……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_003C0",
+  "ptr": [
+   "393C+3940",
+   "44E4+44E8",
+   "4F7C+4F80",
+   "5CE0+5CE4"
+  ],
+  "jp": "……へ？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_003CC",
+  "ptr": [
+   "3964+3968"
+  ],
+  "jp": "当然……ですよね。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_003E0",
+  "ptr": [
+   "397C+3980"
+  ],
+  "jp": "私達の世話だけで、もううんざりですよね。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0040C",
+  "ptr": [
+   "3994+3998"
+  ],
+  "jp": "この上、学校中のお世話なんて……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00430",
+  "ptr": [
+   "39BC+39C0"
+  ],
+  "jp": "え……ミュ、ミューズ？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00448",
+  "ptr": [
+   "39E4+39E8"
+  ],
+  "jp": "それなら……私……！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00460",
+  "ptr": [
+   "3AEC+3AF0"
+  ],
+  "jp": "いや～、立候補してぇのはヤマヤマだけどな。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0048C",
+  "ptr": [
+   "3B04+3B08"
+  ],
+  "jp": "おめぇらの事やら何やらで忙しいからな。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_004B4",
+  "ptr": [
+   "3B1C+3B20"
+  ],
+  "jp": "う～ん、残念、残念。かっかっか！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_004D8",
+  "ptr": [
+   "3B44+3B48"
+  ],
+  "jp": "……立候補、したかったんですか？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_004FC",
+  "ptr": [
+   "3B6C+3B70"
+  ],
+  "jp": "冗談だ、冗談。気にすんな。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00518",
+  "ptr": [
+   "3B94+3B98"
+  ],
+  "jp": "わかりました！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00528",
+  "ptr": [
+   "3BBC+3BC0"
+  ],
+  "jp": "……ミュ……ミューズ？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00540",
+  "ptr": [
+   "3C0C+3C10"
+  ],
+  "jp": "ん？……どうしたミューズ君？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00560",
+  "ptr": [
+   "3C34+3C38"
+  ],
+  "jp": "……私、イインのお仕事させていただきます！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0058C",
+  "ptr": [
+   "3C5C+3C60",
+   "488C+4890"
+  ],
+  "jp": "……いぃ！？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0059C",
+  "ptr": [
+   "3C84+3C88"
+  ],
+  "jp": "ミューズ！？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_005AC",
+  "ptr": [
+   "3CAC+3CB0"
+  ],
+  "jp": "イインってなんだ？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_005C0",
+  "ptr": [
+   "3CD4+3CD8"
+  ],
+  "jp": "私達、皆さんに迷惑をかけてばっかりです。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_005EC",
+  "ptr": [
+   "3CEC+3CF0"
+  ],
+  "jp": "皆さんのために働けることがあるなら、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00614",
+  "ptr": [
+   "3D04+3D08"
+  ],
+  "jp": "やらせて下さい！私に！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0062C",
+  "ptr": [
+   "3D2C+3D30",
+   "495C+4960"
+  ],
+  "jp": "……すばらしい！聞いたか諸君！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00650",
+  "ptr": [
+   "3D44+3D48",
+   "4974+4978"
+  ],
+  "jp": "留学生である彼女にここまで言わせて、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00678",
+  "ptr": [
+   "3D5C+3D60",
+   "498C+4990"
+  ],
+  "jp": "諸君らは恥ずかしくないのか～！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0069C",
+  "ptr": [
+   "3D84+3D88",
+   "49B4+49B8"
+  ],
+  "jp": "ちょっと大地！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_006AC",
+  "ptr": [
+   "3D9C+3DA0"
+  ],
+  "jp": "あんたミューズに何吹き込んだのよ！？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_006D4",
+  "ptr": [
+   "3DC4+3DC8",
+   "49F4+49F8"
+  ],
+  "jp": "お、俺ぁ何も……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_006E8",
+  "ptr": [
+   "3DEC+3DF0"
+  ],
+  "jp": "ミューズさんがやるならわしもやるぞい！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00710",
+  "ptr": [
+   "3E14+3E18",
+   "54C4+54C8"
+  ],
+  "jp": "ガ、ガンマ！？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00720",
+  "ptr": [
+   "3E3C+3E40"
+  ],
+  "jp": "うれしいわ、ガンマさん！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0073C",
+  "ptr": [
+   "3E54+3E58"
+  ],
+  "jp": "一緒にがんばりましょう！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00758",
+  "ptr": [
+   "3E7C+3E80"
+  ],
+  "jp": "だはははは～～～！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0076C",
+  "ptr": [
+   "3EA4+3EA8",
+   "55E4+55E8"
+  ],
+  "jp": "ガンマなんかにミューズちゃんを任せられるか！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0079C",
+  "ptr": [
+   "3ECC+3ED0",
+   "560C+5610"
+  ],
+  "jp": "オレも立候補するぜ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_007B4",
+  "ptr": [
+   "3EF4+3EF8"
+  ],
+  "jp": "いや、俺がやる！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_007C8",
+  "ptr": [
+   "3F1C+3F20",
+   "565C+5660"
+  ],
+  "jp": "ボ、ボ、ボ、ボクも……！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_007E4",
+  "ptr": [
+   "3F44+3F48"
+  ],
+  "jp": "皆さん！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_007F0",
+  "ptr": [
+   "3F6C+3F70"
+  ],
+  "jp": "なんだなんだ、こいつら～？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0080C",
+  "ptr": [
+   "3F94+3F98",
+   "4BDC+4BE0"
+  ],
+  "jp": "すばらしい！すばらしいぞ～！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0082C",
+  "ptr": [
+   "3FAC+3FB0",
+   "4BF4+4BF8"
+  ],
+  "jp": "これが教育だ～！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00840",
+  "ptr": [
+   "3FD4+3FD8"
+  ],
+  "jp": "下心丸出しじゃねぇか！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0085C",
+  "ptr": [
+   "4024+4028"
+  ],
+  "jp": "……ディアナ、おめぇ力余ってんだろ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00884",
+  "ptr": [
+   "403C+4040"
+  ],
+  "jp": "なんかやってみっか？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0089C",
+  "ptr": [
+   "4064+4068"
+  ],
+  "jp": "ナントカイインってなんだ？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_008B8",
+  "ptr": [
+   "408C+4090"
+  ],
+  "jp": "私も聞きたいです。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_008CC",
+  "ptr": [
+   "40EC+40F0"
+  ],
+  "jp": "　　学園のために働くこと",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_008E8",
+  "ptr": [
+   "4104+4108"
+  ],
+  "jp": "　　面倒くせぇ仕事だよ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00900",
+  "ptr": [
+   "411C+4120"
+  ],
+  "jp": "　　学園の平和を守ること",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0091C",
+  "ptr": [
+   "4264+4268",
+   "4414+4418",
+   "461C+4620"
+  ],
+  "jp": "……学校のため～？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00930",
+  "ptr": [
+   "428C+4290"
+  ],
+  "jp": "おう、学校のため、生徒のため、先公のため、",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0095C",
+  "ptr": [
+   "42A4+42A8"
+  ],
+  "jp": "各クラスから精鋭を選んで面倒を押しつけんのさ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0098C",
+  "ptr": [
+   "42CC+42D0"
+  ],
+  "jp": "人にできない任務を引き受ける精鋭部隊……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_009B8",
+  "ptr": [
+   "42E4+42E8"
+  ],
+  "jp": "大変な仕事なんでしょうね……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_009D8",
+  "ptr": [
+   "430C+4310"
+  ],
+  "jp": "精鋭部隊か……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_009E8",
+  "ptr": [
+   "4374+4378"
+  ],
+  "jp": "……あたいしかいないじゃん。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00A08",
+  "ptr": [
+   "439C+43A0"
+  ],
+  "jp": "……え？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00A14",
+  "ptr": [
+   "4494+4498"
+  ],
+  "jp": "面倒……ですか。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00A28",
+  "ptr": [
+   "44BC+44C0"
+  ],
+  "jp": "……ま、そりゃそうだよな。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00A44",
+  "ptr": [
+   "450C+4510"
+  ],
+  "jp": "あたいらの世話だけで手一杯だってんだろ？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00A70",
+  "ptr": [
+   "4524+4528"
+  ],
+  "jp": "わかってるって。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00A84",
+  "ptr": [
+   "453C+4540"
+  ],
+  "jp": "……これでも少しは気にしてるんだ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00AA8",
+  "ptr": [
+   "4564+4568"
+  ],
+  "jp": "……何言ってんだ、おまえ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00AC4",
+  "ptr": [
+   "458C+4590"
+  ],
+  "jp": "雑用係か……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00AD4",
+  "ptr": [
+   "45A4+45A8"
+  ],
+  "jp": "あたいでもできそうな仕事なんてそのくらいさ。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00B04",
+  "ptr": [
+   "4644+4648"
+  ],
+  "jp": "この学園の平穏を破る危機・困難を未然に防ぎ、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00B34",
+  "ptr": [
+   "465C+4660"
+  ],
+  "jp": "学生の自由と安全を守るため戦う特殊部隊！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00B60",
+  "ptr": [
+   "4674+4678"
+  ],
+  "jp": "その精鋭を各クラスから選ぼうってのさ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00B88",
+  "ptr": [
+   "469C+46A0"
+  ],
+  "jp": "なんだか……スゴそうですね～。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00BA8",
+  "ptr": [
+   "46C4+46C8"
+  ],
+  "jp": "学生の自由を守って戦う……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00BC4",
+  "ptr": [
+   "46EC+46F0"
+  ],
+  "jp": "我等が平和を脅かす行事！試験！罰当番！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00BEC",
+  "ptr": [
+   "4704+4708"
+  ],
+  "jp": "次々に襲い来る強敵に立ち向かうべく、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00C14",
+  "ptr": [
+   "471C+4720"
+  ],
+  "jp": "日夜鍛練を積み、目を光らせ、常に……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00C3C",
+  "ptr": [
+   "4744+4748"
+  ],
+  "jp": "ご、轟堂、それくらいにしておかんかい。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00C64",
+  "ptr": [
+   "475C+4760"
+  ],
+  "jp": "さもないとディアナさんが……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00C84",
+  "ptr": [
+   "4784+4788"
+  ],
+  "jp": "バ～カ、本気にするわけないだろ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00CA8",
+  "ptr": [
+   "479C+47A0"
+  ],
+  "jp": "いくらディアナが……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00CC0",
+  "ptr": [
+   "47C4+47C8"
+  ],
+  "jp": "……よっしゃ～！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00CD4",
+  "ptr": [
+   "47EC+47F0"
+  ],
+  "jp": "単純……だからって……？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00CF0",
+  "ptr": [
+   "483C+4840"
+  ],
+  "jp": "ん？……どうしたディアナ君？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00D10",
+  "ptr": [
+   "4864+4868"
+  ],
+  "jp": "やるよ、あたい。その、ナントカイイン。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00D38",
+  "ptr": [
+   "48B4+48B8"
+  ],
+  "jp": "ディ、ディアナ！？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00D4C",
+  "ptr": [
+   "48DC+48E0"
+  ],
+  "jp": "がんばって、ディアナ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00D64",
+  "ptr": [
+   "4904+4908"
+  ],
+  "jp": "みんなには迷惑かけっぱなしだからね。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00D8C",
+  "ptr": [
+   "491C+4920"
+  ],
+  "jp": "あたいはこんなカタチでしか恩を返せない。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00DB8",
+  "ptr": [
+   "4934+4938"
+  ],
+  "jp": "やるよ。いや、やらせてくれみんな！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00DDC",
+  "ptr": [
+   "49CC+49D0"
+  ],
+  "jp": "あんたディアナに何吹き込んだのよ！？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00E04",
+  "ptr": [
+   "4A1C+4A20"
+  ],
+  "jp": "ガンマ～！！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00E14",
+  "ptr": [
+   "4A44+4A48"
+  ],
+  "jp": "な、なんじゃ？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00E24",
+  "ptr": [
+   "4A6C+4A70"
+  ],
+  "jp": "キミをイイン２号に任命しよう。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00E44",
+  "ptr": [
+   "4A84+4A88"
+  ],
+  "jp": "あたいと一緒に学園の平和を守ろうぜ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00E6C",
+  "ptr": [
+   "4AAC+4AB0"
+  ],
+  "jp": "ななななんでわしが～～～！？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00E8C",
+  "ptr": [
+   "4AD4+4AD8"
+  ],
+  "jp": "そりゃないぜ、アネゴ～！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00EA8",
+  "ptr": [
+   "4AFC+4B00"
+  ],
+  "jp": "なぜこのオレッチを指名してくれねぇんで～？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00ED4",
+  "ptr": [
+   "4B24+4B28"
+  ],
+  "jp": "……ボ、ボクもついて行きま～す！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00EF8",
+  "ptr": [
+   "4B4C+4B50"
+  ],
+  "jp": "……ボ、ボ、ボ、ボクも！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00F14",
+  "ptr": [
+   "4B74+4B78"
+  ],
+  "jp": "おう、来い来い！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00F28",
+  "ptr": [
+   "4B8C+4B90"
+  ],
+  "jp": "みんなまとめて面倒みてやるよ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00F48",
+  "ptr": [
+   "4BB4+4BB8"
+  ],
+  "jp": "すごい人気……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00F58",
+  "ptr": [
+   "4C1C+4C20"
+  ],
+  "jp": "絶対なんか勘違いしてるぜ、こいつら……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00F80",
+  "ptr": [
+   "4C6C+4C70"
+  ],
+  "jp": "……睦、おめぇ何もしねぇのか？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00FA0",
+  "ptr": [
+   "4C94+4C98"
+  ],
+  "jp": "もう……ただでさえ忙しいんだから……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00FC8",
+  "ptr": [
+   "4CAC+4CB0"
+  ],
+  "jp": "これ以上仕事増やせないわ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00FE4",
+  "ptr": [
+   "4CD4+4CD8",
+   "786C+7870"
+  ],
+  "jp": "……ん？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_00FF0",
+  "ptr": [
+   "4D0C+4D10"
+  ],
+  "jp": "　　生徒会の仕事が忙しいのか？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01010",
+  "ptr": [
+   "4D24+4D28"
+  ],
+  "jp": "　　ミューズ達の世話で忙しいのか？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01034",
+  "ptr": [
+   "4D3C+4D40"
+  ],
+  "jp": "　　俺のせいで忙しいのか？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01050",
+  "ptr": [
+   "4E5C+4E60"
+  ],
+  "jp": "……生徒会の仕事ってなそんなに忙しいのか？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0107C",
+  "ptr": [
+   "4E84+4E88"
+  ],
+  "jp": "生徒会役員は、他の委員とカケモチできないの。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_010AC",
+  "ptr": [
+   "4E9C+4EA0"
+  ],
+  "jp": "そういう決まりなのよ。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_010C4",
+  "ptr": [
+   "4EC4+4EC8"
+  ],
+  "jp": "あ、そうだっけ。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_010D8",
+  "ptr": [
+   "4EEC+4EF0"
+  ],
+  "jp": "それでなくてたって、手のかかるのを３人も",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01104",
+  "ptr": [
+   "4F04+4F08"
+  ],
+  "jp": "面倒みなきゃいけないんだもん。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01124",
+  "ptr": [
+   "4F2C+4F30"
+  ],
+  "jp": "３人？ミューズとディアナで２人だろ？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0114C",
+  "ptr": [
+   "4F54+4F58"
+  ],
+  "jp": "これだもんねぇ……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01160",
+  "ptr": [
+   "4FCC+4FD0"
+  ],
+  "jp": "……ああ、ミューズ達の世話があるもんな。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0118C",
+  "ptr": [
+   "4FE4+4FE8"
+  ],
+  "jp": "そりゃ忙しいわ。ごくろ～さん。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_011AC",
+  "ptr": [
+   "500C+5010"
+  ],
+  "jp": "もう、なに他人事みたいに言ってんのよ！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_011D4",
+  "ptr": [
+   "5024+5028"
+  ],
+  "jp": "あんただって立場は一緒でしょ～？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_011F8",
+  "ptr": [
+   "504C+5050"
+  ],
+  "jp": "……いけね。ヤブヘビだった。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01218",
+  "ptr": [
+   "5074+5078"
+  ],
+  "jp": "誰のせいでこんなに忙しいと思ってんのよ！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01244",
+  "ptr": [
+   "508C+5090"
+  ],
+  "jp": "すぐどっかに消えるしサボるし逃げるし寝坊するし",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01274",
+  "ptr": [
+   "50A4+50A8"
+  ],
+  "jp": "宿題しないし洗濯しないし掃除しないし……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_012A0",
+  "ptr": [
+   "50CC+50D0"
+  ],
+  "jp": "わかったから勘弁してくれ～～っ！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_012C4",
+  "ptr": [
+   "50F4+50F8"
+  ],
+  "jp": "ちょっと！まだ話は終わってないわよ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_012EC",
+  "ptr": [
+   "511C+5120"
+  ],
+  "jp": "キジも鳴かずば撃たれまいにのう……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01310",
+  "ptr": [
+   "516C+5170"
+  ],
+  "jp": "ま、そうだよな～……生徒会の仕事に、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01338",
+  "ptr": [
+   "5184+5188"
+  ],
+  "jp": "ミューズ達の世話、ついでに俺の面倒まで",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01360",
+  "ptr": [
+   "519C+51A0"
+  ],
+  "jp": "みてりゃな……そりゃ忙しいわ。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01380",
+  "ptr": [
+   "51C4+51C8",
+   "5B60+5B64",
+   "82C8+82CC",
+   "8750+8754",
+   "8CDC+8CE0"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0138C",
+  "ptr": [
+   "51EC+51F0"
+  ],
+  "jp": "ん？",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01394",
+  "ptr": [
+   "5214+5218"
+  ],
+  "jp": "……自覚してるとは思わなかったわ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_013B8",
+  "ptr": [
+   "523C+5240"
+  ],
+  "jp": "な、なんだよ、俺ぁこれでも……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_013D8",
+  "ptr": [
+   "5264+5268"
+  ],
+  "jp": "はいはい、感謝してるって言うんでしょ？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01400",
+  "ptr": [
+   "527C+5280"
+  ],
+  "jp": "気持ちだけ受け取っとくわ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0141C",
+  "ptr": [
+   "52A4+52A8"
+  ],
+  "jp": "……ちぇ。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01428",
+  "ptr": [
+   "52CC+52D0"
+  ],
+  "jp": "……フフ。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01434",
+  "ptr": [
+   "531C+5320"
+  ],
+  "jp": "あの、先生……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01444",
+  "ptr": [
+   "5344+5348"
+  ],
+  "jp": "そのナントカイインってなんだ！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01468",
+  "ptr": [
+   "536C+5370"
+  ],
+  "jp": "む？それはだな……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0147C",
+  "ptr": [
+   "5394+5398"
+  ],
+  "jp": "あと、何だっけ？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01490",
+  "ptr": [
+   "53BC+53C0"
+  ],
+  "jp": "リッコーホ？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_014A0",
+  "ptr": [
+   "53E4+53E8"
+  ],
+  "jp": "そうそう、そのコーホ。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_014B8",
+  "ptr": [
+   "540C+5410"
+  ],
+  "jp": "あ～、要するに、う～……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_014D4",
+  "ptr": [
+   "5424+5428"
+  ],
+  "jp": "ご、轟堂～～！！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_014E8",
+  "ptr": [
+   "544C+5450"
+  ],
+  "jp": "なんで俺に振るんだよ！？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01504",
+  "ptr": [
+   "5474+5478"
+  ],
+  "jp": "お前、保護者だろ。説明してやれ！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01528",
+  "ptr": [
+   "549C+54A0"
+  ],
+  "jp": "ミューズさん、わしがご説明いたしましょう！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01554",
+  "ptr": [
+   "54DC+54E0"
+  ],
+  "jp": "どういう風の吹き回しだ？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01570",
+  "ptr": [
+   "5504+5508"
+  ],
+  "jp": "ガンマさん……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01580",
+  "ptr": [
+   "552C+5530"
+  ],
+  "jp": "おう、ガンマでもいいや。教えてくれよ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_015A8",
+  "ptr": [
+   "5554+5558"
+  ],
+  "jp": "そ、それで、その、もし立候補するんでしたら、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_015D8",
+  "ptr": [
+   "556C+5570"
+  ],
+  "jp": "わ、わしが一緒に……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_015F0",
+  "ptr": [
+   "5594+5598"
+  ],
+  "jp": "……は？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_015FC",
+  "ptr": [
+   "55BC+55C0"
+  ],
+  "jp": "それが狙いか～い！！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01614",
+  "ptr": [
+   "5634+5638"
+  ],
+  "jp": "いや、ここは私が！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01628",
+  "ptr": [
+   "5684+5688"
+  ],
+  "jp": "バカどもが……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01638",
+  "ptr": [
+   "56AC+56B0"
+  ],
+  "jp": "はぁ……",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01644",
+  "ptr": [
+   "5828+582C"
+  ],
+  "jp": "ふ～、落ち着くぜ。ここんとこ、ず～っと",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0166C",
+  "ptr": [
+   "5840+5844"
+  ],
+  "jp": "あの３人と一緒だったからな。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0168C",
+  "ptr": [
+   "5858+585C"
+  ],
+  "jp": "は～……",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01698",
+  "ptr": [
+   "5898+589C"
+  ],
+  "jp": "疲れておるようじゃの～？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_016B4",
+  "ptr": [
+   "5910+5914"
+  ],
+  "jp": "ケンカだったら負けねぇ自信があるけどな。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_016E0",
+  "ptr": [
+   "5928+592C"
+  ],
+  "jp": "女の子のお守りってなよ……勝手がわからねぇ。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01710",
+  "ptr": [
+   "5968+596C"
+  ],
+  "jp": "フム……",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0171C",
+  "ptr": [
+   "5980+5984"
+  ],
+  "jp": "轟堂、おぬし何かわしに隠してないか？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01744",
+  "ptr": [
+   "59F8+59FC"
+  ],
+  "jp": "ブッ！な、な、な、ガンマ！？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01764",
+  "ptr": [
+   "5A38+5A3C"
+  ],
+  "jp": "何故おぬしがミューズさん達の世話を",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01788",
+  "ptr": [
+   "5A50+5A54"
+  ],
+  "jp": "生徒会に頼まれるのじゃ？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_017A4",
+  "ptr": [
+   "5A90+5A94"
+  ],
+  "jp": "い、いや、そ、それはだな……つまりぃ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_017CC",
+  "ptr": [
+   "5AD0+5AD4"
+  ],
+  "jp": "水臭い話は抜きじゃ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_017E4",
+  "ptr": [
+   "5AE8+5AEC"
+  ],
+  "jp": "わしとおぬしは終生のライバル……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01808",
+  "ptr": [
+   "5B00+5B04"
+  ],
+  "jp": "ライバルと言えば兄弟も同然じゃろう？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01830",
+  "ptr": [
+   "5BA0+5BA4"
+  ],
+  "jp": "何か、わしにできることがあったら、",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01854",
+  "ptr": [
+   "5BB8+5BBC"
+  ],
+  "jp": "何でも言うてくれ……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0186C",
+  "ptr": [
+   "5BF8+5BFC"
+  ],
+  "jp": "……ガンマ、おまえ……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01884",
+  "ptr": [
+   "5C38+5C3C"
+  ],
+  "jp": "ど～にもわしにはフに落ちんのじゃ……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_018AC",
+  "ptr": [
+   "5C50+5C54"
+  ],
+  "jp": "おぬしが生徒会に信頼されるような男とは",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_018D4",
+  "ptr": [
+   "5C68+5C6C"
+  ],
+  "jp": "どうしても思えんのじゃ～。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_018F0",
+  "ptr": [
+   "5D20+5D24"
+  ],
+  "jp": "おぬし……何か悪さをして、",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0190C",
+  "ptr": [
+   "5D38+5D3C"
+  ],
+  "jp": "それをネタに脅されとるんじゃないのか？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01934",
+  "ptr": [
+   "5DD0+5DD4"
+  ],
+  "jp": "……おめぇなぁ。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01948",
+  "ptr": [
+   "5ED0+5ED4"
+  ],
+  "jp": "……はぁ、疲れた。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0195C",
+  "ptr": [
+   "5EF8+5EFC"
+  ],
+  "jp": "　　授業に出る",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0196C",
+  "ptr": [
+   "5F10+5F14"
+  ],
+  "jp": "　　さぼる",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01978",
+  "ptr": [
+   "60E4+60E8"
+  ],
+  "jp": "くそっ！ガンマの野郎……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01994",
+  "ptr": [
+   "60FC+6100"
+  ],
+  "jp": "俺をどういう目で見てやがるんだ！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_019B8",
+  "ptr": [
+   "6164+6168"
+  ],
+  "jp": "あら、轟堂君。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_019C8",
+  "ptr": [
+   "61DC+61E0"
+  ],
+  "jp": "お、葦浦さん。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_019D8",
+  "ptr": [
+   "621C+6220"
+  ],
+  "jp": "葉月さんが探してたわよ。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_019F4",
+  "ptr": [
+   "6234+6238"
+  ],
+  "jp": "今度は何したの？彼女相当怒ってたわよ～。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01A20",
+  "ptr": [
+   "62AC+62B0"
+  ],
+  "jp": "……う！や、やべぇ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01A38",
+  "ptr": [
+   "6380+6384"
+  ],
+  "jp": "と、いうことで、たちばな先生急病のため、",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01A64",
+  "ptr": [
+   "6398+639C"
+  ],
+  "jp": "今日の日本史は自習になりま～す。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01A88",
+  "ptr": [
+   "63B0+63B4"
+  ],
+  "jp": "何かあったら、私は保健室にいるからね。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01AB0",
+  "ptr": [
+   "63D8+63DC"
+  ],
+  "jp": "……騒いじゃダメよん。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01AC8",
+  "ptr": [
+   "6400+6404"
+  ],
+  "jp": "やれやれ、自習か……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01AE0",
+  "ptr": [
+   "6428+642C"
+  ],
+  "jp": "一息つけそうね。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01AF4",
+  "ptr": [
+   "6450+6454"
+  ],
+  "jp": "轟堂～、決着をつけんか？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01B10",
+  "ptr": [
+   "6478+647C"
+  ],
+  "jp": "……ふっ。懲りねぇ野郎だな。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01B30",
+  "ptr": [
+   "6490+6494"
+  ],
+  "jp": "今日は何だ？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01B40",
+  "ptr": [
+   "64B8+64BC"
+  ],
+  "jp": "……こいつで食券２週間じゃ！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01B60",
+  "ptr": [
+   "64E0+64E4"
+  ],
+  "jp": "返り討ちにしてやるぜ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01B78",
+  "ptr": [
+   "6508+650C"
+  ],
+  "jp": "あんた達、自習の意味わかってる？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01B9C",
+  "ptr": [
+   "6530+6534"
+  ],
+  "jp": "堅いこと言うなって。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01BB4",
+  "ptr": [
+   "6548+654C"
+  ],
+  "jp": "息抜き息抜き。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01BC4",
+  "ptr": [
+   "6570+6574"
+  ],
+  "jp": "何やってるんですか？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01BDC",
+  "ptr": [
+   "6598+659C"
+  ],
+  "jp": "何だかおもしろそうだな。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01BF8",
+  "ptr": [
+   "65C0+65C4"
+  ],
+  "jp": "トランプよ。いろんなゲームができるわ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01C20",
+  "ptr": [
+   "65E8+65EC"
+  ],
+  "jp": "とらんぷ……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01C30",
+  "ptr": [
+   "6610+6614"
+  ],
+  "jp": "やってみる？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01C40",
+  "ptr": [
+   "6638+663C"
+  ],
+  "jp": "いいんですか！？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01C54",
+  "ptr": [
+   "6660+6664"
+  ],
+  "jp": "あたいもあたいも！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01C68",
+  "ptr": [
+   "6688+668C"
+  ],
+  "jp": "……オイチョカブというわけには",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01C88",
+  "ptr": [
+   "66A0+66A4"
+  ],
+  "jp": "いかんじゃろうのう……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01CA0",
+  "ptr": [
+   "66C8+66CC"
+  ],
+  "jp": "ババ抜きでも教えてやっか？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01CBC",
+  "ptr": [
+   "66F0+66F4"
+  ],
+  "jp": "……勝たせてやれよ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01CD4",
+  "ptr": [
+   "6718+671C"
+  ],
+  "jp": "まったく、女にゃ甘ぇんだからよ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01CF8",
+  "ptr": [
+   "6730+6734"
+  ],
+  "jp": "このスケベオヤジが。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01D10",
+  "ptr": [
+   "6758+675C"
+  ],
+  "jp": "フェミニストと言うんじゃ～。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01D30",
+  "ptr": [
+   "6780+6784"
+  ],
+  "jp": "大地～？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01D3C",
+  "ptr": [
+   "67A8+67AC"
+  ],
+  "jp": "まず、どうやるんだ？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01D54",
+  "ptr": [
+   "67D0+67D4"
+  ],
+  "jp": "念のため言っておくけど、賭け事はダメよ。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01D80",
+  "ptr": [
+   "67F8+67FC"
+  ],
+  "jp": "睦も混ざんのかよ……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01D98",
+  "ptr": [
+   "6820+6824"
+  ],
+  "jp": "轟堂、わかっとるじゃろうの？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01DB8",
+  "ptr": [
+   "6848+684C"
+  ],
+  "jp": "へいへい……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01DC8",
+  "ptr": [
+   "6948+694C",
+   "6D30+6D34",
+   "7158+715C"
+  ],
+  "jp": "上がりじゃ～！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01DD8",
+  "ptr": [
+   "6970+6974",
+   "6D58+6D5C",
+   "7180+7184"
+  ],
+  "jp": "なに～～！？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01DE8",
+  "ptr": [
+   "6998+699C",
+   "71A8+71AC"
+  ],
+  "jp": "弱いな、大地～。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01DFC",
+  "ptr": [
+   "69C0+69C4",
+   "6DA8+6DAC"
+  ],
+  "jp": "顔に出るのよ、あんたは。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01E18",
+  "ptr": [
+   "69E8+69EC",
+   "6DD0+6DD4",
+   "71F8+71FC"
+  ],
+  "jp": "言いたいこと言いやがって～。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01E38",
+  "ptr": [
+   "6A10+6A14"
+  ],
+  "jp": "後は私と大地だけですか～。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01E54",
+  "ptr": [
+   "6A38+6A3C",
+   "6E20+6E24",
+   "7248+724C"
+  ],
+  "jp": "何をやっとるんじゃ轟堂～！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01E70",
+  "ptr": [
+   "6A50+6A54",
+   "6E38+6E3C",
+   "7260+7264"
+  ],
+  "jp": "早よう負けてやらんかい！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01E8C",
+  "ptr": [
+   "6A78+6A7C",
+   "6E60+6E64",
+   "7288+728C"
+  ],
+  "jp": "先に上がっといて何抜かしやがる！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01EB0",
+  "ptr": [
+   "6A90+6A94",
+   "6E78+6E7C",
+   "72A0+72A4"
+  ],
+  "jp": "くそ～、ドンケツだけは俺のプライドが許さねぇ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01EE0",
+  "ptr": [
+   "6AA8+6AAC"
+  ],
+  "jp": "悪いがミューズ、勝たせてもらうぜ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F04",
+  "ptr": [
+   "6AD0+6AD4"
+  ],
+  "jp": "私だって！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F10",
+  "ptr": [
+   "6AE8+6AEC"
+  ],
+  "jp": "ちょっと待ってくださいね～……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F30",
+  "ptr": [
+   "6B00+6B04"
+  ],
+  "jp": "はいっ！ど～っちだ？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F48",
+  "ptr": [
+   "6B28+6B2C",
+   "6F10+6F14",
+   "7338+733C"
+  ],
+  "jp": "む～……み、右か？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F5C",
+  "ptr": [
+   "6B50+6B54",
+   "6F38+6F3C",
+   "7360+7364"
+  ],
+  "jp": "いや、左か？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F6C",
+  "ptr": [
+   "6B78+6B7C",
+   "6F60+6F64",
+   "7388+738C"
+  ],
+  "jp": "やっぱり右か？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F7C",
+  "ptr": [
+   "6BA0+6BA4",
+   "6F88+6F8C"
+  ],
+  "jp": "（わ、わかりやす過ぎるぜ……）",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01F9C",
+  "ptr": [
+   "6BC8+6BCC"
+  ],
+  "jp": "さぁ、どっちにするんですか？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01FBC",
+  "ptr": [
+   "6BF0+6BF4"
+  ],
+  "jp": "すまねぇ、ミューズ、左だ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01FD8",
+  "ptr": [
+   "6C18+6C1C",
+   "74C8+74CC"
+  ],
+  "jp": "げげ～～～！！！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01FEC",
+  "ptr": [
+   "6C40+6C44"
+  ],
+  "jp": "やった～！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_01FF8",
+  "ptr": [
+   "6C68+6C6C"
+  ],
+  "jp": "だ、騙された～～！！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02010",
+  "ptr": [
+   "6C90+6C94"
+  ],
+  "jp": "だ～～っはっはっは！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02028",
+  "ptr": [
+   "6CB8+6CBC",
+   "7580+7584"
+  ],
+  "jp": "弱いな、大地～！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0203C",
+  "ptr": [
+   "6CE0+6CE4"
+  ],
+  "jp": "フツーあんな露骨な罠に引っかかる～？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02064",
+  "ptr": [
+   "6D80+6D84",
+   "71D0+71D4"
+  ],
+  "jp": "どっちもがんばれ～。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0207C",
+  "ptr": [
+   "6DF8+6DFC"
+  ],
+  "jp": "後はあたいと大地だけか～。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02098",
+  "ptr": [
+   "6E90+6E94"
+  ],
+  "jp": "悪いがディアナ、勝たせてもらうぜ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_020BC",
+  "ptr": [
+   "6EB8+6EBC"
+  ],
+  "jp": "そりゃこっちのセリフだい！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_020D8",
+  "ptr": [
+   "6ED0+6ED4"
+  ],
+  "jp": "ちょっと待ってろよ～……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_020F4",
+  "ptr": [
+   "6EE8+6EEC"
+  ],
+  "jp": "そらっ！さ～どっちだ？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0210C",
+  "ptr": [
+   "6FB0+6FB4"
+  ],
+  "jp": "さぁ、選びな。どっちだい？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02128",
+  "ptr": [
+   "6FD8+6FDC"
+  ],
+  "jp": "すまねぇな、ディアナ、左だ！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02148",
+  "ptr": [
+   "7000+7004"
+  ],
+  "jp": "む……！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02154",
+  "ptr": [
+   "7028+702C"
+  ],
+  "jp": "ぬ～～～抜けねぇ～～！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02170",
+  "ptr": [
+   "7050+7054"
+  ],
+  "jp": "は、は、は、どうした大地～。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02190",
+  "ptr": [
+   "7068+706C"
+  ],
+  "jp": "抜くんじゃないのか～？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_021A8",
+  "ptr": [
+   "7090+7094"
+  ],
+  "jp": "お、おのれ～～！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_021BC",
+  "ptr": [
+   "70B8+70BC"
+  ],
+  "jp": "大人げないの～～。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_021D0",
+  "ptr": [
+   "70E0+70E4",
+   "75A8+75AC"
+  ],
+  "jp": "どっちもがんばれ～！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_021E8",
+  "ptr": [
+   "7108+710C"
+  ],
+  "jp": "ディアナの握力にかなうわけないでしょ～？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02214",
+  "ptr": [
+   "7220+7224"
+  ],
+  "jp": "うそ～、後、私と大地だけ～？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02234",
+  "ptr": [
+   "72B8+72BC"
+  ],
+  "jp": "悪いが睦、勝たせてもらうぜ。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02254",
+  "ptr": [
+   "72E0+72E4"
+  ],
+  "jp": "そうはいかないわ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02268",
+  "ptr": [
+   "72F8+72FC"
+  ],
+  "jp": "ちょっと待ってなさいよ～……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02288",
+  "ptr": [
+   "7310+7314"
+  ],
+  "jp": "はいっ！どっち？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0229C",
+  "ptr": [
+   "73B0+73B4"
+  ],
+  "jp": "（わ、わからねぇ……）",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_022B4",
+  "ptr": [
+   "73D8+73DC"
+  ],
+  "jp": "さぁ、どっちにするの？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_022CC",
+  "ptr": [
+   "7400+7404"
+  ],
+  "jp": "ええい、左だ！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_022DC",
+  "ptr": [
+   "7428+742C"
+  ],
+  "jp": "左？左でいいのね？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_022F0",
+  "ptr": [
+   "7450+7454"
+  ],
+  "jp": "と見せかけて右！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02304",
+  "ptr": [
+   "7478+747C"
+  ],
+  "jp": "右？右ね？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02310",
+  "ptr": [
+   "74A0+74A4"
+  ],
+  "jp": "の裏をかいて左ぃぃぃ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02328",
+  "ptr": [
+   "74F0+74F4"
+  ],
+  "jp": "引っかかった引っかかった～～っ！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0234C",
+  "ptr": [
+   "7518+751C"
+  ],
+  "jp": "この女～～！！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0235C",
+  "ptr": [
+   "7540+7544"
+  ],
+  "jp": "トリプルクロスカウンター……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0237C",
+  "ptr": [
+   "7558+755C"
+  ],
+  "jp": "恐るべきは葉月じゃ……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02394",
+  "ptr": [
+   "75F8+75FC"
+  ],
+  "jp": "勝負あったな……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_023A8",
+  "ptr": [
+   "7620+7624"
+  ],
+  "jp": "うむ、ここからの逆転はもはや望めまい。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_023D0",
+  "ptr": [
+   "7648+764C"
+  ],
+  "jp": "息詰まる熱戦だったな～。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_023EC",
+  "ptr": [
+   "7670+7674"
+  ],
+  "jp": "いい試合を見せてもらったぜ。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0240C",
+  "ptr": [
+   "7698+769C"
+  ],
+  "jp": "な、なに？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02418",
+  "ptr": [
+   "76E8+76EC"
+  ],
+  "jp": "てめぇら～～！！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0242C",
+  "ptr": [
+   "7710+7714"
+  ],
+  "jp": "２年Ｂ組！うるさいぞ！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02448",
+  "ptr": [
+   "7738+773C"
+  ],
+  "jp": "すみませ～ん！！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0245C",
+  "ptr": [
+   "77EC+77F0"
+  ],
+  "jp": "ニヒヒ……使ってねぇ、使ってねぇ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02480",
+  "ptr": [
+   "7814+7818"
+  ],
+  "jp": "この時間、何だっけ。日本史か。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_024A0",
+  "ptr": [
+   "782C+7830"
+  ],
+  "jp": "かまやしねぇ、サボっちまえ。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_024C0",
+  "ptr": [
+   "7844+7848"
+  ],
+  "jp": "明日は満月だし、鋭気を養っとかねぇとな。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_024EC",
+  "ptr": [
+   "7894+7898"
+  ],
+  "jp": "あっちゃ～……ついてねぇぜ～。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0250C",
+  "ptr": [
+   "78BC+78C0"
+  ],
+  "jp": "ん？……どうしたんですかな学生さん。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02534",
+  "ptr": [
+   "78D4+78D8"
+  ],
+  "jp": "まだ授業の時間ですぞ？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0254C",
+  "ptr": [
+   "78FC+7900"
+  ],
+  "jp": "……またあんたかよ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02564",
+  "ptr": [
+   "7924+7928"
+  ],
+  "jp": "サボタージュ……ですかな？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02580",
+  "ptr": [
+   "793C+7940"
+  ],
+  "jp": "いけませんな～大事な授業を放り出しては。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_025AC",
+  "ptr": [
+   "7964+7968"
+  ],
+  "jp": "……いろいろあって疲れてんだよ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_025D0",
+  "ptr": [
+   "797C+7980"
+  ],
+  "jp": "ちょいと骨休めして、明日に備えようと思ってよ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02600",
+  "ptr": [
+   "79A4+79A8"
+  ],
+  "jp": "ほう、明日何かが起こるとでもいうのかね？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0262C",
+  "ptr": [
+   "79CC+79D0"
+  ],
+  "jp": "よくまあヌケヌケと……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02644",
+  "ptr": [
+   "79F4+79F8"
+  ],
+  "jp": "む？",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0264C",
+  "ptr": [
+   "7A1C+7A20"
+  ],
+  "jp": "……いや、いい、いい。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02664",
+  "ptr": [
+   "7A34+7A38"
+  ],
+  "jp": "わかったよ。教室帰って授業受けるわ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0268C",
+  "ptr": [
+   "7A5C+7A60"
+  ],
+  "jp": "それがよかろう。学生の本分というものだ。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_026B8",
+  "ptr": [
+   "7A84+7A88"
+  ],
+  "jp": "……あんた、ホントにいつ授業受けてんだ？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_026E4",
+  "ptr": [
+   "7AAC+7AB0"
+  ],
+  "jp": "はて、なんのことかな？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_026FC",
+  "ptr": [
+   "7B58+7B5C"
+  ],
+  "jp": "……じ、自習～？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02710",
+  "ptr": [
+   "7B80+7B84"
+  ],
+  "jp": "おう、轟堂。どこ行っとったんじゃ？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02734",
+  "ptr": [
+   "7BA8+7BAC"
+  ],
+  "jp": "大地～～！またサボったわね～！！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02758",
+  "ptr": [
+   "7BD0+7BD4"
+  ],
+  "jp": "大地も入りませんか？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02770",
+  "ptr": [
+   "7BF8+7BFC"
+  ],
+  "jp": "まだ覚えたてだけどね。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02788",
+  "ptr": [
+   "7C20+7C24"
+  ],
+  "jp": "ハナっから教室にいりゃよかったぜ……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_027B0",
+  "ptr": [
+   "7D4C+7D50"
+  ],
+  "jp": "うぅ……つ、疲れた。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_027C8",
+  "ptr": [
+   "7D64+7D68"
+  ],
+  "jp": "茶でも飲んで一休みすっか。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_027E4",
+  "ptr": [
+   "7DF4+7DF8"
+  ],
+  "jp": "は～、まっすぐ部屋に帰るわけにもいかね～か……",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02814",
+  "ptr": [
+   "7E0C+7E10"
+  ],
+  "jp": "しゃ～ない、しばらく時間でも潰……ん？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0283C",
+  "ptr": [
+   "7E84+7E88"
+  ],
+  "jp": "……………？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0284C",
+  "ptr": [
+   "7EB8+7EBC"
+  ],
+  "jp": "ア・ケ・マ・シ・テ・オ・メ・デ・ト……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02874",
+  "ptr": [
+   "7ED0+7ED4"
+  ],
+  "jp": "ショウガツの挨拶……？ショウガツってなんだ？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_028A4",
+  "ptr": [
+   "7F04+7F08"
+  ],
+  "jp": "え？し、しおがつ？……えっと……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_028C8",
+  "ptr": [
+   "7F38+7F3C"
+  ],
+  "jp": "正月……あ、トルキフのことね。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_028E8",
+  "ptr": [
+   "7F6C+7F70"
+  ],
+  "jp": "……なる、クリスマスってなオルテムのことか？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02918",
+  "ptr": [
+   "7FA0+7FA4"
+  ],
+  "jp": "えぇ？ル・シュルガのことじゃないですか？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02944",
+  "ptr": [
+   "7FD4+7FD8"
+  ],
+  "jp": "アイウエオって何語だ？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_0295C",
+  "ptr": [
+   "8008+800C"
+  ],
+  "jp": "人の名前では……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02970",
+  "ptr": [
+   "803C+8040"
+  ],
+  "jp": "ＡＢＣＤは？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02980",
+  "ptr": [
+   "8070+8074"
+  ],
+  "jp": "料理の名前……？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02994",
+  "ptr": [
+   "80A4+80A8"
+  ],
+  "jp": "あ～！面倒臭い～！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_029A8",
+  "ptr": [
+   "80BC+80C0"
+  ],
+  "jp": "もうやめだやめだ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_029BC",
+  "ptr": [
+   "80F0+80F4"
+  ],
+  "jp": "ディ、ディアナ～！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_029D0",
+  "ptr": [
+   "8218+821C"
+  ],
+  "jp": "けどさ、ミューズ。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_029E4",
+  "ptr": [
+   "8230+8234"
+  ],
+  "jp": "トライアースにも学校にも……決まりってのが",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02A10",
+  "ptr": [
+   "8248+824C"
+  ],
+  "jp": "多すぎるよ。なんて面倒くさい世界なんだ！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02A3C",
+  "ptr": [
+   "8288+828C"
+  ],
+  "jp": "でも、しっかり勉強しないと、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02A5C",
+  "ptr": [
+   "82A0+82A4"
+  ],
+  "jp": "また、大地達に迷惑をかけてしまいます。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02A84",
+  "ptr": [
+   "8370+8374",
+   "8500+8504"
+  ],
+  "jp": "会長さんに葦浦さん、睦さんに、ガンマさん。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02AB0",
+  "ptr": [
+   "8388+838C",
+   "8518+851C"
+  ],
+  "jp": "……ただでさえ、この世界の人達に",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02AD4",
+  "ptr": [
+   "83A0+83A4",
+   "8530+8534"
+  ],
+  "jp": "迷惑をかけてしまってるんです。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02AF4",
+  "ptr": [
+   "83E0+83E4",
+   "8558+855C"
+  ],
+  "jp": "つまらない心配をさせるのはやめましょう。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02B20",
+  "ptr": [
+   "8420+8424"
+  ],
+  "jp": "……大地……大地のためにも。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02B40",
+  "ptr": [
+   "8498+849C"
+  ],
+  "jp": "……ミューズは言い出したら聞かないからな。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02B6C",
+  "ptr": [
+   "84B0+84B4"
+  ],
+  "jp": "ま、そういうところがあたいは好きなんだけど。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02B9C",
+  "ptr": [
+   "8570+8574"
+  ],
+  "jp": "そうでないと……また睦さんに怒られてしまいます。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02BD0",
+  "ptr": [
+   "8598+859C"
+  ],
+  "jp": "はぁ、そうだな～。睦、怒らせると恐そうだし、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02C00",
+  "ptr": [
+   "85B0+85B4"
+  ],
+  "jp": "言われた通りおとなしく勉強した方がいいかな？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02C30",
+  "ptr": [
+   "85D8+85DC"
+  ],
+  "jp": "……言われなくてもやるんですっ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02C54",
+  "ptr": [
+   "8600+8604"
+  ],
+  "jp": "あぁ、わかった、わかった。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02C70",
+  "ptr": [
+   "8618+861C"
+  ],
+  "jp": "じゃ、続けようか？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02C84",
+  "ptr": [
+   "8640+8644"
+  ],
+  "jp": "……はい。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02C90",
+  "ptr": [
+   "8690+8694"
+  ],
+  "jp": "は～……ごめんよミューズ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02CAC",
+  "ptr": [
+   "86A8+86AC"
+  ],
+  "jp": "つい、いらついちゃって……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02CC8",
+  "ptr": [
+   "86D0+86D4"
+  ],
+  "jp": "トライアースにも学校にも、",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02CE4",
+  "ptr": [
+   "86E8+86EC"
+  ],
+  "jp": "覚えなければならないことが多いから……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02D0C",
+  "ptr": [
+   "8710+8714"
+  ],
+  "jp": "……あたいはどうも……物を覚えたり",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02D30",
+  "ptr": [
+   "8728+872C"
+  ],
+  "jp": "机に向かったりってのが苦手でね～……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02D58",
+  "ptr": [
+   "87D0+87D4",
+   "8918+891C"
+  ],
+  "jp": "でもさ、会長に葦浦、睦に、ガンマ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02D7C",
+  "ptr": [
+   "87E8+87EC",
+   "8930+8934"
+  ],
+  "jp": "……みんなに迷惑かけちまってる……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02DA0",
+  "ptr": [
+   "8800+8804",
+   "8948+894C"
+  ],
+  "jp": "頑張って勉強しないとさ……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02DBC",
+  "ptr": [
+   "8828+882C",
+   "8970+8974"
+  ],
+  "jp": "これ以上、つまんない心配させたくないからね……",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02DEC",
+  "ptr": [
+   "8850+8854",
+   "8E60+8E64"
+  ],
+  "jp": "……大地……大地のためにもさ。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02E0C",
+  "ptr": [
+   "8878+887C"
+  ],
+  "jp": "……えぇ、そうですね。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02E24",
+  "ptr": [
+   "88A0+88A4"
+  ],
+  "jp": "よっしゃ！じゃ！いっちょ頑張るか！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02E48",
+  "ptr": [
+   "88C8+88CC"
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02E50",
+  "ptr": [
+   "8988+898C"
+  ],
+  "jp": "へへ、キチンとしなきゃ……また睦にどやされるよ。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02E84",
+  "ptr": [
+   "89B0+89B4"
+  ],
+  "jp": "……そうですね。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02E98",
+  "ptr": [
+   "89D8+89DC"
+  ],
+  "jp": "でもさ、何もこんなに本抱えて来ること",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02EC0",
+  "ptr": [
+   "89F0+89F4"
+  ],
+  "jp": "ないんじゃないかな～。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02ED8",
+  "ptr": [
+   "8A18+8A1C"
+  ],
+  "jp": "そ、そう？ちょっと多かったかしら……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02F00",
+  "ptr": [
+   "8A30+8A34"
+  ],
+  "jp": "これくらい必要かもって思ったんですけど……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02F2C",
+  "ptr": [
+   "8A58+8A5C"
+  ],
+  "jp": "いいや、いいや。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02F40",
+  "ptr": [
+   "8A70+8A74"
+  ],
+  "jp": "せっかくミューズが持って来てくれたんだ。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02F6C",
+  "ptr": [
+   "8A88+8A8C"
+  ],
+  "jp": "さ、続けようぜ、ミューズ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02F88",
+  "ptr": [
+   "8AB0+8AB4"
+  ],
+  "jp": "ディアナ……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02F98",
+  "ptr": [
+   "8AD8+8ADC"
+  ],
+  "jp": "ん？どした？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02FA8",
+  "ptr": [
+   "8B00+8B04"
+  ],
+  "jp": "いいえ。はい、じゃここからね。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02FC8",
+  "ptr": [
+   "8BAC+8BB0",
+   "8FB8+8FBC"
+  ],
+  "jp": "何々……交差点での事故の多くは……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_02FEC",
+  "ptr": [
+   "8BC4+8BC8",
+   "8FD0+8FD4"
+  ],
+  "jp": "ミューズ、交差点って何だ？赤信号？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_03010",
+  "ptr": [
+   "8BF8+8BFC",
+   "8FE8+8FEC"
+  ],
+  "jp": "踏切？横断歩道？子供？お年より？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_03034",
+  "ptr": [
+   "8C10+8C14"
+  ],
+  "jp": "何だ？何だ？何だ？うわぁぁぁ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_03054",
+  "ptr": [
+   "8C44+8C48",
+   "9038+903C"
+  ],
+  "jp": "ディ、ディアナ！……錯乱しないで！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_03078",
+  "ptr": [
+   "8DA8+8DAC"
+  ],
+  "jp": "……大地……大地のためにも！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_03098",
+  "ptr": [
+   "8F68+8F6C"
+  ],
+  "jp": "……何考えてんだ……俺は？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1511_3060_030B4",
+  "ptr": [
+   "9010+9014"
+  ],
+  "jp": "何だ？何なんだぁ？うわぁぁぁ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

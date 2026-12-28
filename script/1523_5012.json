@@ -1,0 +1,484 @@
+[
+ {
+  "id": "1523_5012_00004",
+  "ptr": [
+   "3B4+3B8"
+  ],
+  "jp": "ＴＡＬＫ０５０１２",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1523_5012_00018",
+  "ptr": [
+   "4C4+4C8"
+  ],
+  "jp": "探せ！とにかくミューズ達を探すんだ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00040",
+  "ptr": [
+   "504+508"
+  ],
+  "jp": "そんなこと言ったってぇ……あ！いた！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00068",
+  "ptr": [
+   "51C+520",
+   "5B0+5B4"
+  ],
+  "jp": "アルねぇ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00074",
+  "ptr": [
+   "5E4+5E8"
+  ],
+  "jp": "よせっ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00080",
+  "ptr": [
+   "618+61C"
+  ],
+  "jp": "えぇ？どうしてぇ？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00094",
+  "ptr": [
+   "64C+650"
+  ],
+  "jp": "ニセ者かもしれねぇ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_000AC",
+  "ptr": [
+   "680+684"
+  ],
+  "jp": "そんなぁ……あれがニセ者なわけないよぉ。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_000D8",
+  "ptr": [
+   "6B4+6B8"
+  ],
+  "jp": "いや、わからねぇぜ？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_000F0",
+  "ptr": [
+   "6CC+6D0"
+  ],
+  "jp": "アルテミス！……アルテミス！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00110",
+  "ptr": [
+   "71C+720"
+  ],
+  "jp": "んっ……う～ん……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00124",
+  "ptr": [
+   "798+79C"
+  ],
+  "jp": "あら……大地？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00134",
+  "ptr": [
+   "7D8+7DC"
+  ],
+  "jp": "アルテミス……か？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00148",
+  "ptr": [
+   "818+81C"
+  ],
+  "jp": "そうですけど……？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_0015C",
+  "ptr": [
+   "830+834"
+  ],
+  "jp": "そちら……どなた？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00170",
+  "ptr": [
+   "8A8+8AC"
+  ],
+  "jp": "……え？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_0017C",
+  "ptr": [
+   "9B8+9BC"
+  ],
+  "jp": "アルテミス！？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_0018C",
+  "ptr": [
+   "9F8+9FC"
+  ],
+  "jp": "大地、あれを！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_0019C",
+  "ptr": [
+   "A38+A3C"
+  ],
+  "jp": "あっ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_001A4",
+  "ptr": [
+   "A6C+A70"
+  ],
+  "jp": "キキキ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_001B0",
+  "ptr": [
+   "AE4+AE8"
+  ],
+  "jp": "待てっ！……あんの野郎ニセ者だったのか！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_001DC",
+  "ptr": [
+   "AFC+B00"
+  ],
+  "jp": "すっかり騙されちまったぜ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_001F8",
+  "ptr": [
+   "B14+B18"
+  ],
+  "jp": "よくわかったなアルテミス。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00214",
+  "ptr": [
+   "BAC+BB0"
+  ],
+  "jp": "お忘れになりまして？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_0022C",
+  "ptr": [
+   "BC4+BC8"
+  ],
+  "jp": "寝ぼけてる時の私は冴えてますのよ……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00254",
+  "ptr": [
+   "BDC+BE0"
+  ],
+  "jp": "それより、説明してくださいません？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00278",
+  "ptr": [
+   "C90+C94"
+  ],
+  "jp": "なるほど……それは手強い相手ですわね。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_002A0",
+  "ptr": [
+   "CD0+CD4"
+  ],
+  "jp": "早い所、皆を探し出さねぇと……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_002C0",
+  "ptr": [
+   "CE8+CEC"
+  ],
+  "jp": "ニセ者にやられちまう！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_002D8",
+  "ptr": [
+   "D48+D4C"
+  ],
+  "jp": "５０１２テスト１",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_002EC",
+  "ptr": [
+   "D98+D9C"
+  ],
+  "jp": "５０１２テスト２",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00300",
+  "ptr": [
+   "DE8+DEC"
+  ],
+  "jp": "５０１２テスト３",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00314",
+  "ptr": [
+   "E38+E3C"
+  ],
+  "jp": "５０１２テスト４",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00328",
+  "ptr": [
+   "E88+E8C"
+  ],
+  "jp": "５０１２テスト５",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_0033C",
+  "ptr": [
+   "EF0+EF4"
+  ],
+  "jp": "５０１２テスト６",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00350",
+  "ptr": [
+   "F58+F5C"
+  ],
+  "jp": "５０１２テスト７",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1523_5012_00364",
+  "ptr": [
+   "FC0+FC4"
+  ],
+  "jp": "５０１２テスト８",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

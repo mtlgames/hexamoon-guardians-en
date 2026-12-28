@@ -1,0 +1,119 @@
+[
+ {
+  "id": "1524_5013_00004",
+  "ptr": [
+   "17C+180"
+  ],
+  "jp": "ＴＡＬＫ０５０１３",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1524_5013_000A0",
+  "ptr": [
+   "344+348"
+  ],
+  "jp": "５０１３テスト１",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1524_5013_000B4",
+  "ptr": [
+   "3AC+3B0"
+  ],
+  "jp": "５０１３テスト２",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1524_5013_000C8",
+  "ptr": [
+   "3FC+400"
+  ],
+  "jp": "５０１３テスト３",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1524_5013_000DC",
+  "ptr": [
+   "44C+450"
+  ],
+  "jp": "５０１３テスト４",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1524_5013_000F0",
+  "ptr": [
+   "49C+4A0"
+  ],
+  "jp": "５０１３テスト５",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1524_5013_00104",
+  "ptr": [
+   "4EC+4F0"
+  ],
+  "jp": "５０１３テスト６",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1524_5013_00118",
+  "ptr": [
+   "53C+540"
+  ],
+  "jp": "５０１３テスト７",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1524_5013_0012C",
+  "ptr": [
+   "58C+590"
+  ],
+  "jp": "５０１３テスト８",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

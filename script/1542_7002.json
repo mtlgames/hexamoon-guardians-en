@@ -1,0 +1,405 @@
+[
+ {
+  "id": "1542_7002_00004",
+  "ptr": [
+   "444+448"
+  ],
+  "jp": "ＴＡＬＫ０７００２",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1542_7002_00018",
+  "ptr": [
+   "674+678"
+  ],
+  "jp": "７００２、ディアナと、１回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00038",
+  "ptr": [
+   "6C4+6C8"
+  ],
+  "jp": "７００２、アルテミスと、１回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00058",
+  "ptr": [
+   "714+718"
+  ],
+  "jp": "７００２、ルーンと、１回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00074",
+  "ptr": [
+   "764+768"
+  ],
+  "jp": "ミューズ？……そういや職員室の前で見かけたが。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_000A4",
+  "ptr": [
+   "78C+790"
+  ],
+  "jp": "それで何してたんすか？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_000BC",
+  "ptr": [
+   "7B4+7B8"
+  ],
+  "jp": "いや、俺を見るなりクルリと背中を向けて",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_000E4",
+  "ptr": [
+   "7CC+7D0"
+  ],
+  "jp": "どこかに行ってしまった……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00100",
+  "ptr": [
+   "7F4+7F8"
+  ],
+  "jp": "……え？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_0010C",
+  "ptr": [
+   "81C+820"
+  ],
+  "jp": "逃げたのかしら？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00120",
+  "ptr": [
+   "834+838"
+  ],
+  "jp": "何か、他人に見られたくないことがあるとか？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_0014C",
+  "ptr": [
+   "85C+860"
+  ],
+  "jp": "ん？一体どうしたんだ？何かあったのか？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00174",
+  "ptr": [
+   "884+888"
+  ],
+  "jp": "職員室、てこた１階だな？サンキュー、先生！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_001A0",
+  "ptr": [
+   "8AC+8B0"
+  ],
+  "jp": "どうもで～す。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_001B0",
+  "ptr": [
+   "8D4+8D8"
+  ],
+  "jp": "あ！こら轟堂！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_001C0",
+  "ptr": [
+   "8EC+8F0"
+  ],
+  "jp": "ホームルームはどうした！こら～！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_001E4",
+  "ptr": [
+   "A00+A04"
+  ],
+  "jp": "７００２、ディアナと、２回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00204",
+  "ptr": [
+   "A50+A54"
+  ],
+  "jp": "７００２、アルテミスと、２回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00224",
+  "ptr": [
+   "AA0+AA4"
+  ],
+  "jp": "７００２、ルーンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00240",
+  "ptr": [
+   "AF0+AF4"
+  ],
+  "jp": "７００２、セレンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_0025C",
+  "ptr": [
+   "C10+C14"
+  ],
+  "jp": "７００２、ディアナと、屋上に",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_0027C",
+  "ptr": [
+   "C60+C64"
+  ],
+  "jp": "７００２、アルテミスと、屋上に",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_0029C",
+  "ptr": [
+   "CB0+CB4"
+  ],
+  "jp": "７００２、ルーンと、屋上に",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_002B8",
+  "ptr": [
+   "D00+D04"
+  ],
+  "jp": "あら？轟堂君、セレンさんも……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_002D8",
+  "ptr": [
+   "D18+D1C"
+  ],
+  "jp": "どうしたの？そんなに急いで？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_002F8",
+  "ptr": [
+   "D40+D44"
+  ],
+  "jp": "おっ！葦浦さん、ミューズ見なかったか？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00320",
+  "ptr": [
+   "D68+D6C"
+  ],
+  "jp": "ミューズさんなら、さっき屋上に",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00340",
+  "ptr": [
+   "D80+D84"
+  ],
+  "jp": "上がって行ったけど……？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_0035C",
+  "ptr": [
+   "DA8+DAC"
+  ],
+  "jp": "……大地！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00368",
+  "ptr": [
+   "DD0+DD4"
+  ],
+  "jp": "おう！サンキュー葦浦さん！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1542_7002_00384",
+  "ptr": [
+   "DF8+DFC"
+  ],
+  "jp": "え？あ？轟堂君？セレンさん？？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

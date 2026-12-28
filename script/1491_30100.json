@@ -1,0 +1,1853 @@
+[
+ {
+  "id": "1491_30100_00004",
+  "ptr": [
+   "888+88C",
+   "BC8+BCC",
+   "14E0+14E4",
+   "1A80+1A84",
+   "1B14+1B18"
+  ],
+  "jp": "{R00}{G00}{B00}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1491_30100_00010",
+  "ptr": [
+   "8A0+8A4"
+  ],
+  "jp": "トークテスト",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00020",
+  "ptr": [
+   "8B8+8BC"
+  ],
+  "jp": "アニメテスト",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00030",
+  "ptr": [
+   "8D0+8D4"
+  ],
+  "jp": "ＳＥテスト",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0003C",
+  "ptr": [
+   "8E8+8EC"
+  ],
+  "jp": "ＢＧＭテスト",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0004C",
+  "ptr": [
+   "900+904"
+  ],
+  "jp": "ムービーテスト",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0005C",
+  "ptr": [
+   "918+91C"
+  ],
+  "jp": "ＸＡテスト",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00068",
+  "ptr": [
+   "930+934"
+  ],
+  "jp": "素トークテスト",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00078",
+  "ptr": [
+   "948+94C",
+   "1BB4+1BB8"
+  ],
+  "jp": "戻る",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00080",
+  "ptr": [
+   "9BC+9C0",
+   "D8C+D90",
+   "1CD4+1CD8",
+   "1EA4+1EA8"
+  ],
+  "jp": "{RA0}{GA0}{BB0}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1491_30100_000A8",
+  "ptr": [
+   "BE0+BE4"
+  ],
+  "jp": "１話　　　　１０話",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_000BC",
+  "ptr": [
+   "BF8+BFC"
+  ],
+  "jp": "２話＿０　　テスト",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_000D0",
+  "ptr": [
+   "C10+C14"
+  ],
+  "jp": "２話＿１　　戻る",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_000E4",
+  "ptr": [
+   "C28+C2C"
+  ],
+  "jp": "３話＿０　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_000F4",
+  "ptr": [
+   "C40+C44"
+  ],
+  "jp": "３話＿１　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00104",
+  "ptr": [
+   "C58+C5C"
+  ],
+  "jp": "３話＿２　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00114",
+  "ptr": [
+   "C70+C74"
+  ],
+  "jp": "４話＿０　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00124",
+  "ptr": [
+   "C88+C8C"
+  ],
+  "jp": "４話＿１　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00134",
+  "ptr": [
+   "CA0+CA4"
+  ],
+  "jp": "５話　　　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00144",
+  "ptr": [
+   "CB8+CBC"
+  ],
+  "jp": "６話＿０　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00154",
+  "ptr": [
+   "CD0+CD4"
+  ],
+  "jp": "６話＿１　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00164",
+  "ptr": [
+   "CE8+CEC"
+  ],
+  "jp": "７話　　　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00174",
+  "ptr": [
+   "D00+D04"
+  ],
+  "jp": "８話　　　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_00184",
+  "ptr": [
+   "D18+D1C"
+  ],
+  "jp": "９話　　　　",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0023C",
+  "ptr": [
+   "1EBC+1EC0"
+  ],
+  "jp": "飛び先なし",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_01F0D",
+  "ptr": [],
+  "jp": "大地の悪夢",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_01F39",
+  "ptr": [],
+  "jp": "ヤヌスゲートオープン",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_01F65",
+  "ptr": [],
+  "jp": "１話戦闘前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_01F91",
+  "ptr": [],
+  "jp": "１話戦闘後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_01FE9",
+  "ptr": [],
+  "jp": "ミューズ介抱",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02015",
+  "ptr": [],
+  "jp": "質問終わり",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02041",
+  "ptr": [],
+  "jp": "ミューズの部屋に",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0206D",
+  "ptr": [],
+  "jp": "{B80}３月９日大地の部屋{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02099",
+  "ptr": [],
+  "jp": "{B80}３月９日食堂に{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_020C5",
+  "ptr": [],
+  "jp": "３月１０日大地の部屋",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_020F1",
+  "ptr": [],
+  "jp": "３月１０日昼食",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0211D",
+  "ptr": [],
+  "jp": "３月１０日午後の行動",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02149",
+  "ptr": [],
+  "jp": "３月１０日１日の終了",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02175",
+  "ptr": [],
+  "jp": "{B80}３月１１日大地の部屋{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_021A1",
+  "ptr": [],
+  "jp": "{B80}３月１１日昼食{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_021CD",
+  "ptr": [],
+  "jp": "{B80}３月１１日午後選択{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_021F9",
+  "ptr": [],
+  "jp": "{B80}３月１１日１日の終わり{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02251",
+  "ptr": [],
+  "jp": "３月１２日大地の部屋",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0227D",
+  "ptr": [],
+  "jp": "３月１２日昼食",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_022A9",
+  "ptr": [],
+  "jp": "３月１２日午後選択",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_022D5",
+  "ptr": [],
+  "jp": "３月１２日１日の終わり",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02301",
+  "ptr": [],
+  "jp": "{B80}期末試験中{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0232D",
+  "ptr": [],
+  "jp": "{B80}２話戦闘前{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02359",
+  "ptr": [],
+  "jp": "{B80}２話戦闘後{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02385",
+  "ptr": [],
+  "jp": "{B80}２話終了{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_023DD",
+  "ptr": [],
+  "jp": "ウエスタパレス",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02409",
+  "ptr": [],
+  "jp": "４月７日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02435",
+  "ptr": [],
+  "jp": "４月８日午前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02461",
+  "ptr": [],
+  "jp": "４月８日昼",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0248D",
+  "ptr": [],
+  "jp": "４月８日１日の終わり",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_024B9",
+  "ptr": [],
+  "jp": "{B80}４月９日朝{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_024E5",
+  "ptr": [],
+  "jp": "{B80}４月９日午後授業{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02511",
+  "ptr": [],
+  "jp": "{B80}４月９日１日の終わり{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0253D",
+  "ptr": [],
+  "jp": "４月１０日午前授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02569",
+  "ptr": [],
+  "jp": "４月１０日昼",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02595",
+  "ptr": [],
+  "jp": "４月１０日午後授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_025C1",
+  "ptr": [],
+  "jp": "４月１０日１日の終わり",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02619",
+  "ptr": [],
+  "jp": "４月１１日朝",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02645",
+  "ptr": [],
+  "jp": "４月１１日授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02671",
+  "ptr": [],
+  "jp": "４月１１日１日の終わり",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0269D",
+  "ptr": [],
+  "jp": "{B80}４月１２日昼{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_026C9",
+  "ptr": [],
+  "jp": "{B80}４月１２日午後{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_026F5",
+  "ptr": [],
+  "jp": "{B80}４月１２日夜{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02721",
+  "ptr": [],
+  "jp": "４月１４日午前授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0274D",
+  "ptr": [],
+  "jp": "４月１４日午後授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02779",
+  "ptr": [],
+  "jp": "４月１４日１日の終わり",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_027A5",
+  "ptr": [],
+  "jp": "{B80}４月１５日午前授業{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_027D1",
+  "ptr": [],
+  "jp": "{B80}４月１５日午後授業{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_027FD",
+  "ptr": [],
+  "jp": "{B80}４月１５日１日の終わり{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02855",
+  "ptr": [],
+  "jp": "歓迎会、前半",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02881",
+  "ptr": [],
+  "jp": "{B80}歓迎会、八木登場{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_028AD",
+  "ptr": [],
+  "jp": "{B80}歓迎会、ジャンジャーエール{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_028D9",
+  "ptr": [],
+  "jp": "３話戦闘前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02905",
+  "ptr": [],
+  "jp": "３話戦闘中",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02931",
+  "ptr": [],
+  "jp": "３話戦闘後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02989",
+  "ptr": [],
+  "jp": "ウエスタパレス",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_029B5",
+  "ptr": [],
+  "jp": "４月２０日午前授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_029E1",
+  "ptr": [],
+  "jp": "４月２０日昼",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02A0D",
+  "ptr": [],
+  "jp": "４月２０日午後授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02A39",
+  "ptr": [],
+  "jp": "{B80}４月２１日朝{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02A65",
+  "ptr": [],
+  "jp": "{B80}４月２１日午前授業{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02A91",
+  "ptr": [],
+  "jp": "{B80}４月２１日昼{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02ABD",
+  "ptr": [],
+  "jp": "{B80}４月２１日午後授業{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02AE9",
+  "ptr": [],
+  "jp": "{B80}４月２１日１日の終わり{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02B15",
+  "ptr": [],
+  "jp": "４月２２日朝",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02B41",
+  "ptr": [],
+  "jp": "４月２２日昼",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02B6D",
+  "ptr": [],
+  "jp": "４月２２日午後授業",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02BC5",
+  "ptr": [],
+  "jp": "４月２３日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02BF1",
+  "ptr": [],
+  "jp": "５月１１日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02C1D",
+  "ptr": [],
+  "jp": "５月１１日昼",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02C49",
+  "ptr": [],
+  "jp": "５月１１日午後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02C75",
+  "ptr": [],
+  "jp": "試着編",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02CA1",
+  "ptr": [],
+  "jp": "監視役探し",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02CCD",
+  "ptr": [],
+  "jp": "{B80}戦闘前{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02CF9",
+  "ptr": [],
+  "jp": "{B80}戦闘中{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02D25",
+  "ptr": [],
+  "jp": "{B80}戦闘後{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02D7D",
+  "ptr": [],
+  "jp": "ウエスタパレス",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02DA9",
+  "ptr": [],
+  "jp": "ミューズの部屋",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02DD5",
+  "ptr": [],
+  "jp": "６月１０日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02E01",
+  "ptr": [],
+  "jp": "６月１３日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02E2D",
+  "ptr": [],
+  "jp": "{B80}買い物前{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02E59",
+  "ptr": [],
+  "jp": "{B80}午後{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02E85",
+  "ptr": [],
+  "jp": "{B80}偽者探し{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02EB1",
+  "ptr": [],
+  "jp": "戦闘前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02EDD",
+  "ptr": [],
+  "jp": "戦闘中",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02F09",
+  "ptr": [],
+  "jp": "戦闘後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02F35",
+  "ptr": [],
+  "jp": "６月１６日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02F8D",
+  "ptr": [],
+  "jp": "６月２３日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02FB9",
+  "ptr": [],
+  "jp": "{B80}６月２４日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_02FE5",
+  "ptr": [],
+  "jp": "{B80}６月２５日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03011",
+  "ptr": [],
+  "jp": "{B80}６月２６日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0303D",
+  "ptr": [],
+  "jp": "{B80}６月２７日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03069",
+  "ptr": [],
+  "jp": "{B80}６月２８日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03095",
+  "ptr": [],
+  "jp": "{B80}６月３０日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_030C1",
+  "ptr": [],
+  "jp": "７月１日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03119",
+  "ptr": [],
+  "jp": "７月１３日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03145",
+  "ptr": [],
+  "jp": "{B80}戦闘前{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03171",
+  "ptr": [],
+  "jp": "{B80}戦闘中{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0319D",
+  "ptr": [],
+  "jp": "{B80}戦闘後{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_031F5",
+  "ptr": [],
+  "jp": "７月１９日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03221",
+  "ptr": [],
+  "jp": "ミューズ探し２",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0324D",
+  "ptr": [],
+  "jp": "保健室",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03279",
+  "ptr": [],
+  "jp": "ウエスタパレス",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_032A5",
+  "ptr": [],
+  "jp": "{B80}８月１２日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_032D1",
+  "ptr": [],
+  "jp": "{B80}ミューズ探し３－１{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_032FD",
+  "ptr": [],
+  "jp": "{B80}ミューズ探し３－２{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03329",
+  "ptr": [],
+  "jp": "{B80}ミューズ探し３－３{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03355",
+  "ptr": [],
+  "jp": "{B80}ミューズ探し３－４{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03381",
+  "ptr": [],
+  "jp": "{B80}ミューズ探し３－５{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_033AD",
+  "ptr": [],
+  "jp": "{B80}夕食{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_033D9",
+  "ptr": [],
+  "jp": "戦闘前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03405",
+  "ptr": [],
+  "jp": "戦闘後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0345D",
+  "ptr": [],
+  "jp": "８月１２日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03489",
+  "ptr": [],
+  "jp": "９月１日",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_034B5",
+  "ptr": [],
+  "jp": "{B80}９月２日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_034E1",
+  "ptr": [],
+  "jp": "{B80}９月３日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0350D",
+  "ptr": [],
+  "jp": "{B80}９月４日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03539",
+  "ptr": [],
+  "jp": "{B80}９月５日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03565",
+  "ptr": [],
+  "jp": "{B80}９月９日{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03591",
+  "ptr": [],
+  "jp": "体育祭",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_035BD",
+  "ptr": [],
+  "jp": "体育祭、昼",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_035E9",
+  "ptr": [],
+  "jp": "出発",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03615",
+  "ptr": [],
+  "jp": "{B80}ウエスタパレス{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0366D",
+  "ptr": [],
+  "jp": "１回目戦闘前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03699",
+  "ptr": [],
+  "jp": "１回目戦闘後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_036C5",
+  "ptr": [],
+  "jp": "{B80}２回目戦闘前{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_036F1",
+  "ptr": [],
+  "jp": "{B80}２回目戦闘後{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03749",
+  "ptr": [],
+  "jp": "１回目戦闘前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03775",
+  "ptr": [],
+  "jp": "{B80}１回目戦闘前＿{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_037A1",
+  "ptr": [],
+  "jp": "２回目戦闘前",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_037CD",
+  "ptr": [],
+  "jp": "２回目戦闘後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_037F9",
+  "ptr": [],
+  "jp": "{B80}エピローグ{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03825",
+  "ptr": [],
+  "jp": "{B80}ミューズエピローグ{B00}{br}",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0387D",
+  "ptr": [],
+  "jp": "騎馬戦",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_038A9",
+  "ptr": [],
+  "jp": "戦闘前１",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_038D5",
+  "ptr": [],
+  "jp": "１話",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_03901",
+  "ptr": [],
+  "jp": "戦闘前２",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1491_30100_0392D",
+  "ptr": [],
+  "jp": "戦闘後",
+  "en": "",
+  "max": 34,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

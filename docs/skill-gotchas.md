@@ -5,3 +5,5 @@
 - emulator-qa.md: an exec hook on a loader's first instruction did not fire on later passes of the loop (the code re-enters below it); hook the instruction that reads the id.
 - assets/warp.lua.template: scripts chain to the next scene before the run ends; latch SCENE_OK and `L.stop()` some frames later, or the flag reads as not set and the state is of the next scene.
 - assets (visual-qa agent): the plugin's `visual-qa` agent looks for `docs/visual-qa-brief.md`, which the template repo does not have until phase 8.
+- platform-ps1.md: a branch delay slot can load the high half of a string pointer hundreds of instructions before a shared ADDIU. Record all incoming LUI sites before relocating.
+- pipeline.md (Extract): alignment bytes after the first NUL can contain stale nonzero data. Debug records can also put labels at odd offsets (+9 in a 44-byte record here).

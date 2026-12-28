@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "1483_20300_00004",
+  "ptr": [
+   "CC0+CC4"
+  ],
+  "jp": "ｔａｌｋ２０３００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1483_20300_00018",
+  "ptr": [
+   "1054+1058"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_00024",
+  "ptr": [
+   "109C+10A0"
+  ],
+  "jp": "{T0}ふん、これでおしまいか？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00040",
+  "ptr": [
+   "10D0+10D4"
+  ],
+  "jp": "{N22}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_00044",
+  "ptr": [
+   "10E0+10E4"
+  ],
+  "jp": "ピキピキピキ！ピキキ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0005C",
+  "ptr": [
+   "1114+1118"
+  ],
+  "jp": "{T0}来たか！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00068",
+  "ptr": [
+   "1164+1168"
+  ],
+  "jp": "{T1}我々はどうすればいい？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00084",
+  "ptr": [
+   "1198+119C"
+  ],
+  "jp": "{T2}うん？……『吊るされた男』……か、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_000AC",
+  "ptr": [
+   "11B0+11B4"
+  ],
+  "jp": "……いらん。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_000BC",
+  "ptr": [
+   "11E4+11E8"
+  ],
+  "jp": "{T1}貴様を助けろとイシュタル様に言われている。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_000EC",
+  "ptr": [
+   "1218+121C"
+  ],
+  "jp": "{T2}助ける気なら手出しをするな……邪魔だ。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00118",
+  "ptr": [
+   "124C+1250"
+  ],
+  "jp": "{T1}ふん！……流れ者が！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00130",
+  "ptr": [
+   "12A8+12AC"
+  ],
+  "jp": "くそ！また先を越されちまった！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00150",
+  "ptr": [
+   "12C0+12C4"
+  ],
+  "jp": "ミューズ！あいつがわかるか！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00170",
+  "ptr": [
+   "12E8+12EC"
+  ],
+  "jp": "…………",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0017C",
+  "ptr": [
+   "131C+1320"
+  ],
+  "jp": "ミューズ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00188",
+  "ptr": [
+   "1350+1354"
+  ],
+  "jp": "え、あ、はい、あの、すいません、",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_001AC",
+  "ptr": [
+   "1368+136C"
+  ],
+  "jp": "あれは……鉄鋼剣士オシリウス！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_001CC",
+  "ptr": [
+   "139C+13A0"
+  ],
+  "jp": "オシリウス！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_001DC",
+  "ptr": [
+   "13B4+13B8"
+  ],
+  "jp": "てこたぁ、中にいるのはアル姉！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00200",
+  "ptr": [
+   "13E8+13EC"
+  ],
+  "jp": "……強えぇのか？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00214",
+  "ptr": [
+   "141C+1420"
+  ],
+  "jp": "メチャメチャな！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00228",
+  "ptr": [
+   "154C+1550"
+  ],
+  "jp": "……なんか聞こえねぇか？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00244",
+  "ptr": [
+   "1580+1584"
+  ],
+  "jp": "い、いえ？別に？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00258",
+  "ptr": [
+   "15B4+15B8"
+  ],
+  "jp": "……いや、俺の……ドルガイヤーの耳には",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00280",
+  "ptr": [
+   "15CC+15D0"
+  ],
+  "jp": "何か聞こえて来るぜ……オシリウスの中からだ！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_002B0",
+  "ptr": [
+   "1600+1604"
+  ],
+  "jp": "えぇ？",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_002B8",
+  "ptr": [
+   "1634+1638"
+  ],
+  "jp": "すー……すー……すー………",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_002D4",
+  "ptr": [
+   "164C+1650"
+  ],
+  "jp": "く～、むにゃむにゃ……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_002EC",
+  "ptr": [
+   "1674+1678"
+  ],
+  "jp": "……！？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_002F8",
+  "ptr": [
+   "16A8+16AC"
+  ],
+  "jp": "ね……寝てるのか？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0030C",
+  "ptr": [
+   "16C0+16C4"
+  ],
+  "jp": "……あんにゃろ～！なめやがってぇ！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00330",
+  "ptr": [
+   "16F4+16F8"
+  ],
+  "jp": "あっ！バカ！！待て！！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00348",
+  "ptr": [
+   "1758+175C"
+  ],
+  "jp": "ふ～危ねぇ危ねぇ……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00360",
+  "ptr": [
+   "1770+1774"
+  ],
+  "jp": "な、なんなんだあいつは？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0037C",
+  "ptr": [
+   "17A4+17A8"
+  ],
+  "jp": "ぐ～………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00388",
+  "ptr": [
+   "17D8+17DC"
+  ],
+  "jp": "アルテミスは夢想剣の使い手です。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_003AC",
+  "ptr": [
+   "180C+1810"
+  ],
+  "jp": "……夢想剣？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_003BC",
+  "ptr": [
+   "1840+1844"
+  ],
+  "jp": "夢想剣は心を無にした状態で",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_003D8",
+  "ptr": [
+   "1858+185C"
+  ],
+  "jp": "始めてその真価を現わす剣法、つまり……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00400",
+  "ptr": [
+   "188C+1890"
+  ],
+  "jp": "寝てる時こそ本領発揮ってわけか。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00424",
+  "ptr": [
+   "18C0+18C4"
+  ],
+  "jp": "そういうことです。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00438",
+  "ptr": [
+   "198C+1990"
+  ],
+  "jp": "新手！？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00444",
+  "ptr": [
+   "19B8+19BC"
+  ],
+  "jp": "見たこともない相手です！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00460",
+  "ptr": [
+   "19E4+19E8"
+  ],
+  "jp": "待ち伏せてた！？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00474",
+  "ptr": [
+   "19F4+19F8"
+  ],
+  "jp": "くそっ！あたいら……ハメられたみたいだな！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_004A0",
+  "ptr": [
+   "1A20+1A24"
+  ],
+  "jp": "さてと……久しぶりに楽しませてもらおうか。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_004CC",
+  "ptr": [
+   "1B58+1B5C",
+   "1EB0+1EB4",
+   "1F80+1F84",
+   "21FC+2200",
+   "2268+226C",
+   "23F0+23F4",
+   "24A8+24AC",
+   "25B8+25BC",
+   "2690+2694",
+   "317C+3180",
+   "3214+3218",
+   "32D0+32D4"
+  ],
+  "jp": "{N13}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_004D0",
+  "ptr": [
+   "1B68+1B6C"
+  ],
+  "jp": "{T2}フォルゴール！？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_004E4",
+  "ptr": [
+   "1B78+1B7C"
+  ],
+  "jp": "……邪魔だと言うに！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_004FC",
+  "ptr": [
+   "1BA4+1BA8",
+   "1F0C+1F10",
+   "2D20+2D24"
+  ],
+  "jp": "{N41}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_00500",
+  "ptr": [
+   "1BB4+1BB8"
+  ],
+  "jp": "{T1}クロスロード１１軍団の１。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00520",
+  "ptr": [
+   "1BC4+1BC8"
+  ],
+  "jp": "『吊るされた男』の力、侮ってもらっては困る……",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00550",
+  "ptr": [
+   "1BD4+1BD8"
+  ],
+  "jp": "ガーディアンを手にし武功を納めるのはこの私だ！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00580",
+  "ptr": [
+   "1C38+1C3C"
+  ],
+  "jp": "囲まれちまった！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00594",
+  "ptr": [
+   "1CDC+1CE0",
+   "2354+2358",
+   "2F2C+2F30",
+   "2FF0+2FF4"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_00598",
+  "ptr": [
+   "1CEC+1CF0"
+  ],
+  "jp": "数で勝負ってわけか？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_005B0",
+  "ptr": [
+   "1CFC+1D00"
+  ],
+  "jp": "えらく評価されちまったもんだ。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_005D0",
+  "ptr": [
+   "1D0C+1D10"
+  ],
+  "jp": "行くぜミューズ！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_005E4",
+  "ptr": [
+   "1D5C+1D60",
+   "22A4+22A8",
+   "2318+231C",
+   "2DB0+2DB4",
+   "3064+3068",
+   "31C8+31CC"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_005E8",
+  "ptr": [
+   "1D6C+1D70"
+  ],
+  "jp": "は、はい！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_005F4",
+  "ptr": [
+   "1EC0+1EC4"
+  ],
+  "jp": "{T2}おい、フォルゴール！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0060C",
+  "ptr": [
+   "1ED0+1ED4"
+  ],
+  "jp": "マシントラブルだ。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00620",
+  "ptr": [
+   "1EE0+1EE4"
+  ],
+  "jp": "悪いが一旦退かせてもらうぜ！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00640",
+  "ptr": [
+   "1F1C+1F20"
+  ],
+  "jp": "{T1}ふっ、好きにしろ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00658",
+  "ptr": [
+   "1F2C+1F30"
+  ],
+  "jp": "ガーディアンの確保など、我が軍団でどうにでもなる。",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0068C",
+  "ptr": [
+   "1F90+1F94"
+  ],
+  "jp": "{T2}フォルゴール……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_006A0",
+  "ptr": [
+   "1FA0+1FA4"
+  ],
+  "jp": "軍団長でありながら、自分の力量もわからぬとはな。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_006D4",
+  "ptr": [
+   "2090+2094"
+  ],
+  "jp": "{T1}ぐー……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_006E0",
+  "ptr": [
+   "209C+20A0"
+  ],
+  "jp": "{T2}アルテミス姉さん！{br}しっかりしてください！！",
+  "en": "",
+  "max": 45,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00710",
+  "ptr": [
+   "2108+210C"
+  ],
+  "jp": "{T1}むにゃ……むにゃ……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00728",
+  "ptr": [
+   "2114+2118"
+  ],
+  "jp": "{T2}アル姉！いつまで寝てんだ！！{br}しっかりしてくれよ！",
+  "en": "",
+  "max": 51,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0075C",
+  "ptr": [
+   "220C+2210",
+   "26A0+26A4"
+  ],
+  "jp": "{T2}ほう、やるもんだな……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00778",
+  "ptr": [
+   "221C+2220",
+   "26B0+26B4"
+  ],
+  "jp": "しばらく泳がせてみるか……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00794",
+  "ptr": [
+   "2278+227C"
+  ],
+  "jp": "{T2}無謀だな……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_007A4",
+  "ptr": [
+   "22B4+22B8"
+  ],
+  "jp": "{T1}アルテミス姉さんは必ず救い出してみせます。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_007D4",
+  "ptr": [
+   "2328+232C"
+  ],
+  "jp": "そ、そんな……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_007E4",
+  "ptr": [
+   "2364+2368"
+  ],
+  "jp": "き、効いてねえのか！？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_007FC",
+  "ptr": [
+   "2400+2404"
+  ],
+  "jp": "{T2}トライアースのドラグーン……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0081C",
+  "ptr": [
+   "2410+2414"
+  ],
+  "jp": "まんざらハッタリでもなさそうだな。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00840",
+  "ptr": [
+   "2420+2424"
+  ],
+  "jp": "少し泳がせてみるか……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00858",
+  "ptr": [
+   "246C+2470",
+   "251C+2520",
+   "2DFC+2E00",
+   "2E48+2E4C"
+  ],
+  "jp": "{N02}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_0085C",
+  "ptr": [
+   "247C+2480"
+  ],
+  "jp": "{T1}デカイの、あんた邪魔なんだよ！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00880",
+  "ptr": [
+   "24B8+24BC"
+  ],
+  "jp": "{T2}悪いがこれも仕事でね。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0089C",
+  "ptr": [
+   "252C+2530"
+  ],
+  "jp": "なっ、直撃したはずだぞ！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_008B8",
+  "ptr": [
+   "25C8+25CC"
+  ],
+  "jp": "{T2}ふっ、余興としてはまずまずといったとこか。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_008E8",
+  "ptr": [
+   "25D8+25DC"
+  ],
+  "jp": "が、この程度では楽しめん。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00904",
+  "ptr": [
+   "25E8+25EC"
+  ],
+  "jp": "もう少し身体を温めといてもらうか……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_0092C",
+  "ptr": [
+   "2754+2758"
+  ],
+  "jp": "アルテミス姉さん！私です！ミューズです！！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00958",
+  "ptr": [
+   "276C+2770"
+  ],
+  "jp": "目を覚ましてください！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00970",
+  "ptr": [
+   "27A0+27A4"
+  ],
+  "jp": "ぐー……、ぐ……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00984",
+  "ptr": [
+   "281C+2820"
+  ],
+  "jp": "くっっっ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00990",
+  "ptr": [
+   "2834+2838"
+  ],
+  "jp": "予想はしてたが、やっぱり力ずくか……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_009B8",
+  "ptr": [
+   "2868+286C"
+  ],
+  "jp": "やはり……それしか………",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_009D4",
+  "ptr": [
+   "289C+28A0"
+  ],
+  "jp": "ううん……ミュ……ズ………？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_009F4",
+  "ptr": [
+   "28DC+28E0"
+  ],
+  "jp": "ｔｔＢｅｔＢａｔｔｌｅ０３",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00A38",
+  "ptr": [
+   "2D30+2D34"
+  ],
+  "jp": "{T0}なんという失態！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00A4C",
+  "ptr": [
+   "2D40+2D44"
+  ],
+  "jp": "このままではシン様に顔向けできん！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00A70",
+  "ptr": [
+   "2DC0+2DC4"
+  ],
+  "jp": "{T1}ディアナ！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00A80",
+  "ptr": [
+   "2DD0+2DD4"
+  ],
+  "jp": "その鉄鋼兵はあなたと刺し違えるつもりです！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00AAC",
+  "ptr": [
+   "2E0C+2E10"
+  ],
+  "jp": "{T2}大丈夫！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00AB8",
+  "ptr": [
+   "2E1C+2E20"
+  ],
+  "jp": "アル姉の前でヘマはやんないよ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00AD8",
+  "ptr": [
+   "2E58+2E5C"
+  ],
+  "jp": "{T2}アル姉が見てるとあっちゃ、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00AF8",
+  "ptr": [
+   "2E68+2E6C"
+  ],
+  "jp": "気ぃ抜いた戦い方はできないね！！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00B1C",
+  "ptr": [
+   "2F3C+2F40"
+  ],
+  "jp": "これで全部片付いたな……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00B38",
+  "ptr": [
+   "2F4C+2F50"
+  ],
+  "jp": "今がチャンスだ。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00B4C",
+  "ptr": [
+   "3000+3004"
+  ],
+  "jp": "オシリウスの動きが止まった！？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00B6C",
+  "ptr": [
+   "3074+3078"
+  ],
+  "jp": "{T2}アルテミス姉さん！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00B84",
+  "ptr": [
+   "30A0+30A4"
+  ],
+  "jp": "{N03}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1483_20300_00B88",
+  "ptr": [
+   "30B0+30B4"
+  ],
+  "jp": "{T1}ううん……ミュ……ズ………？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00BA8",
+  "ptr": [
+   "318C+3190"
+  ],
+  "jp": "{T2}まぁそんなもんだろう。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00BC4",
+  "ptr": [
+   "319C+31A0"
+  ],
+  "jp": "フォルゴール程度ではな……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00BE0",
+  "ptr": [
+   "31D8+31DC"
+  ],
+  "jp": "{T1}気をつけて大地！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00BF4",
+  "ptr": [
+   "31E8+31EC"
+  ],
+  "jp": "青い鉄鋼兵がまた現れました！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00C14",
+  "ptr": [
+   "3224+3228"
+  ],
+  "jp": "{T2}準備運動はすんだかい？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00C30",
+  "ptr": [
+   "3234+3238"
+  ],
+  "jp": "なら、ぼちぼち俺も暴れさせてもらうぜ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00C58",
+  "ptr": [
+   "32E0+32E4"
+  ],
+  "jp": "{T0}どうした？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1483_20300_00C68",
+  "ptr": [
+   "32F0+32F4"
+  ],
+  "jp": "休む暇があるなら闘って見せろ！！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

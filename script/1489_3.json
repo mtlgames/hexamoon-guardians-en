@@ -1,0 +1,845 @@
+[
+ {
+  "id": "1489_3_00030",
+  "ptr": [
+   "7C0+7C4"
+  ],
+  "jp": "{hash00}{reset}１　：ＡＤＶモード起動",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0004C",
+  "ptr": [
+   "7D0+7D4"
+  ],
+  "jp": "２　：ＦＡＤＥテスト",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00064",
+  "ptr": [
+   "7E0+7E4"
+  ],
+  "jp": "３　：部分アニメーションテスト",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00084",
+  "ptr": [
+   "7F0+7F4"
+  ],
+  "jp": "４　：拡張スプライトテスト",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_000A0",
+  "ptr": [
+   "800+804"
+  ],
+  "jp": "５　：く形スプライトテスト",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_000BC",
+  "ptr": [
+   "810+814"
+  ],
+  "jp": "６　：文字テスト",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_000D0",
+  "ptr": [
+   "820+824"
+  ],
+  "jp": "７　：全体アニメーションテスト１",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_000F4",
+  "ptr": [
+   "830+834"
+  ],
+  "jp": "８　：全体アニメーションテスト２",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00118",
+  "ptr": [
+   "840+844"
+  ],
+  "jp": "９　：サウンドテスト",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00130",
+  "ptr": [
+   "850+854"
+  ],
+  "jp": "１０：圧縮画像テスト",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00148",
+  "ptr": [
+   "860+864"
+  ],
+  "jp": "１１：練習用",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00158",
+  "ptr": [
+   "870+874"
+  ],
+  "jp": "１２：切り替えテスト",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00170",
+  "ptr": [
+   "880+884"
+  ],
+  "jp": "１３：ますい動作チェック用",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0018C",
+  "ptr": [
+   "108C+1090"
+  ],
+  "jp": "{hash00}{reset}○ボタン：ＦａｄｅＩｎ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_001A8",
+  "ptr": [
+   "109C+10A0"
+  ],
+  "jp": "×ボタン：ＦａｄｅＯｕｔ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_001C4",
+  "ptr": [
+   "10AC+10B0",
+   "1534+1538",
+   "1B2C+1B30",
+   "2A08+2A0C",
+   "2E14+2E18",
+   "38C8+38CC"
+  ],
+  "jp": "スタート：メインメニュー",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_001E0",
+  "ptr": [
+   "14B4+14B8"
+  ],
+  "jp": "{hash00}{reset}○ボタン：横拡大",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_001F8",
+  "ptr": [
+   "14C4+14C8"
+  ],
+  "jp": "□ボタン：横縮小",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0020C",
+  "ptr": [
+   "14D4+14D8"
+  ],
+  "jp": "△ボタン：縦拡大",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00220",
+  "ptr": [
+   "14E4+14E8"
+  ],
+  "jp": "×ボタン：縦縮小",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00234",
+  "ptr": [
+   "14F4+14F8",
+   "1AEC+1AF0",
+   "29F8+29FC",
+   "2DB4+2DB8"
+  ],
+  "jp": "方向キー：移動",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00244",
+  "ptr": [
+   "1504+1508",
+   "2DE4+2DE8"
+  ],
+  "jp": "Ｒ１Ｒ２：右回転",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00258",
+  "ptr": [
+   "1514+1518",
+   "2DF4+2DF8"
+  ],
+  "jp": "Ｌ１Ｌ２：左回転",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0026C",
+  "ptr": [
+   "1524+1528",
+   "2E04+2E08"
+  ],
+  "jp": "セレクト：表示リセット",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00284",
+  "ptr": [
+   "1AAC+1AB0"
+  ],
+  "jp": "{hash00}{reset}△ボタン：色選択",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0029C",
+  "ptr": [
+   "1ABC+1AC0"
+  ],
+  "jp": "×ボタン：色選択",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_002B0",
+  "ptr": [
+   "1ACC+1AD0"
+  ],
+  "jp": "○ボタン：輝度ＵＰ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_002C4",
+  "ptr": [
+   "1ADC+1AE0"
+  ],
+  "jp": "□ボタン：輝度ＤＯＷＮ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_002DC",
+  "ptr": [
+   "1AFC+1B00"
+  ],
+  "jp": "Ｒ１Ｒ２：拡大",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_002EC",
+  "ptr": [
+   "1B0C+1B10"
+  ],
+  "jp": "Ｌ１Ｌ２：縮小",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_002FC",
+  "ptr": [
+   "1B1C+1B20"
+  ],
+  "jp": "セレクト：半透明レート切替",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00318",
+  "ptr": [
+   "2428+242C"
+  ],
+  "jp": "{hash00}{reset}何かボタンを押してください",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00338",
+  "ptr": [
+   "2438+243C"
+  ],
+  "jp": "スタートボタンを押すと{br}メインメニューに戻ります",
+  "en": "",
+  "max": 47,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00368",
+  "ptr": [
+   "2604+2608"
+  ],
+  "jp": "○ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00374",
+  "ptr": [
+   "2620+2624"
+  ],
+  "jp": "×ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00380",
+  "ptr": [
+   "263C+2640"
+  ],
+  "jp": "□ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0038C",
+  "ptr": [
+   "2658+265C"
+  ],
+  "jp": "△ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00398",
+  "ptr": [
+   "2674+2678"
+  ],
+  "jp": "上ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003A4",
+  "ptr": [
+   "2690+2694"
+  ],
+  "jp": "下ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003B0",
+  "ptr": [
+   "26AC+26B0"
+  ],
+  "jp": "右ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003BC",
+  "ptr": [
+   "26C8+26CC"
+  ],
+  "jp": "左ボタン",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003C8",
+  "ptr": [
+   "26E4+26E8"
+  ],
+  "jp": "Ｒ１ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003D4",
+  "ptr": [
+   "2700+2704"
+  ],
+  "jp": "Ｒ２ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003E0",
+  "ptr": [
+   "271C+2720"
+  ],
+  "jp": "Ｌ１ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003EC",
+  "ptr": [
+   "2738+273C"
+  ],
+  "jp": "Ｌ２ボタン",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_003F8",
+  "ptr": [
+   "2754+2758"
+  ],
+  "jp": "セレクトボタン",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00408",
+  "ptr": [
+   "2770+2774"
+  ],
+  "jp": "スタートボタン",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00418",
+  "ptr": [
+   "278C+2790"
+  ],
+  "jp": "複数のボタン",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00428",
+  "ptr": [
+   "27D8+27DC"
+  ],
+  "jp": "第{H200}回目のスクロール",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0044C",
+  "ptr": [
+   "27E8+27EC"
+  ],
+  "jp": "今{hash10}{C201}{hash00}が押されました",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00468",
+  "ptr": [
+   "27F8+27FC"
+  ],
+  "jp": "乱数テスト０～９９９「{H202}」",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00488",
+  "ptr": [
+   "2808+280C"
+  ],
+  "jp": "何かボタンを押してください",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_004A4",
+  "ptr": [
+   "2818+281C"
+  ],
+  "jp": "スタート{space}ボタン{space}を押すと{br}メインメニューに戻ります",
+  "en": "",
+  "max": 49,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_004D8",
+  "ptr": [
+   "2828+282C"
+  ],
+  "jp": "[62]倍角テスト",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": "Font test. Preserve the original single-byte escapes."
+ },
+ {
+  "id": "1489_3_004E4",
+  "ptr": [
+   "2838+283C"
+  ],
+  "jp": "０１２３４５６７８９",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_004FC",
+  "ptr": [
+   "2848+284C"
+  ],
+  "jp": "[68]半角テスト０１２３４５６７８９{br}[6E]",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": "Font test. Preserve the original single-byte escapes."
+ },
+ {
+  "id": "1489_3_00520",
+  "ptr": [
+   "2DC4+2DC8"
+  ],
+  "jp": "△ボタン：拡大",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00530",
+  "ptr": [
+   "2DD4+2DD8"
+  ],
+  "jp": "×ボタン：縮小",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00540",
+  "ptr": [
+   "3360+3364"
+  ],
+  "jp": "{hash00}{reset}１　：スプライトテスト（上階層より移転）",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_00570",
+  "ptr": [
+   "3370+3374"
+  ],
+  "jp": "２　：超絶っ！俺的電影遊ぎ場ぉぉぉっ！！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_0059C",
+  "ptr": [
+   "3380+3384"
+  ],
+  "jp": "３　：桝井動作チェック用",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_005B8",
+  "ptr": [
+   "3390+3394"
+  ],
+  "jp": "４　：頁動作チェック用",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_005D0",
+  "ptr": [
+   "38A8+38AC"
+  ],
+  "jp": "{hash00}{reset}○ボタン：右の女の子を非表示",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1489_3_005F4",
+  "ptr": [
+   "38B8+38BC"
+  ],
+  "jp": "×ボタン：左の女の子を非表示",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

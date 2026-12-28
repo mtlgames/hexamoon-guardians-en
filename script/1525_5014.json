@@ -1,0 +1,288 @@
+[
+ {
+  "id": "1525_5014_00004",
+  "ptr": [
+   "254+258"
+  ],
+  "jp": "ＴＡＬＫ０５０１４",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1525_5014_00018",
+  "ptr": [
+   "370+374"
+  ],
+  "jp": "うわ～可愛い～～！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_0002C",
+  "ptr": [
+   "3A4+3A8"
+  ],
+  "jp": "ルーン！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_00038",
+  "ptr": [
+   "454+458"
+  ],
+  "jp": "あ？ダイチィ……？何やってんの？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_0005C",
+  "ptr": [
+   "494+498"
+  ],
+  "jp": "お、おまえ……ルーン……だよな？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_00080",
+  "ptr": [
+   "4D4+4D8"
+  ],
+  "jp": "……えぇ？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_0008C",
+  "ptr": [
+   "514+518"
+  ],
+  "jp": "生物部の４匹の子犬の名前……言ってみろ。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_000B8",
+  "ptr": [
+   "554+558"
+  ],
+  "jp": "エウテルペ、メールポメネ、テルプシコラ、",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_000E4",
+  "ptr": [
+   "56C+570"
+  ],
+  "jp": "ポリヒュムネア。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_000F8",
+  "ptr": [
+   "5E4+5E8"
+  ],
+  "jp": "よしよし本物だな。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_0010C",
+  "ptr": [
+   "624+628"
+  ],
+  "jp": "なんなの～？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_0011C",
+  "ptr": [
+   "664+668"
+  ],
+  "jp": "いいから一緒に来い！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_00134",
+  "ptr": [
+   "67C+680"
+  ],
+  "jp": "いいか、絶対俺の側を離れるなよ！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_00158",
+  "ptr": [
+   "6BC+6C0"
+  ],
+  "jp": "あ、ちょっと……うわぁ～！？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_00178",
+  "ptr": [
+   "71C+720"
+  ],
+  "jp": "５０１４テスト１",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_0018C",
+  "ptr": [
+   "784+788"
+  ],
+  "jp": "５０１４テスト２",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_001A0",
+  "ptr": [
+   "7D4+7D8"
+  ],
+  "jp": "５０１４テスト３",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_001B4",
+  "ptr": [
+   "824+828"
+  ],
+  "jp": "５０１４テスト４",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_001C8",
+  "ptr": [
+   "874+878"
+  ],
+  "jp": "５０１４テスト５",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_001DC",
+  "ptr": [
+   "8C4+8C8"
+  ],
+  "jp": "５０１４テスト６",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_001F0",
+  "ptr": [
+   "914+918"
+  ],
+  "jp": "５０１４テスト７",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1525_5014_00204",
+  "ptr": [
+   "964+968"
+  ],
+  "jp": "５０１４テスト８",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

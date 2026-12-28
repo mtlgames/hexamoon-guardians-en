@@ -1,0 +1,145 @@
+[
+ {
+  "id": "1533_6013_00004",
+  "ptr": [
+   "160+164"
+  ],
+  "jp": "ＴＡＬＫ０６０１３",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1533_6013_00018",
+  "ptr": [
+   "440+444"
+  ],
+  "jp": "アルテミス、２４－０１",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_00030",
+  "ptr": [
+   "488+48C"
+  ],
+  "jp": "アルテミス、２４－０２",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_00048",
+  "ptr": [
+   "4D0+4D4"
+  ],
+  "jp": "アルテミス、３０－０２",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_00060",
+  "ptr": [
+   "518+51C"
+  ],
+  "jp": "アルテミス、？？－０１－１",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_0007C",
+  "ptr": [
+   "560+564"
+  ],
+  "jp": "アルテミス、？？－０１－２",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_00098",
+  "ptr": [
+   "5A8+5AC"
+  ],
+  "jp": "アルテミス、？？－０１－３",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_000B4",
+  "ptr": [
+   "5F0+5F4"
+  ],
+  "jp": "アルテミス、？？－０１－４",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_000D0",
+  "ptr": [
+   "638+63C"
+  ],
+  "jp": "アルテミス、？？－０２－１",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_000EC",
+  "ptr": [
+   "680+684"
+  ],
+  "jp": "アルテミス、？？－０２－２",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1533_6013_00108",
+  "ptr": [
+   "6C8+6CC"
+  ],
+  "jp": "アルテミス、？？－０２－３",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

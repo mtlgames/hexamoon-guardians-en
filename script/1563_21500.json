@@ -1,0 +1,510 @@
+[
+ {
+  "id": "1563_21500_00004",
+  "ptr": [
+   "480+484"
+  ],
+  "jp": "ｔａｌｋ２１５００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1563_21500_00018",
+  "ptr": [
+   "584+588"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1563_21500_00024",
+  "ptr": [
+   "59C+5A0",
+   "D94+D98"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00030",
+  "ptr": [
+   "5D0+5D4"
+  ],
+  "jp": "……うっ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_0003C",
+  "ptr": [
+   "604+608"
+  ],
+  "jp": "行け……イシュタル……今だ！やれ！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00060",
+  "ptr": [
+   "6D0+6D4"
+  ],
+  "jp": "な、何だ？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_0006C",
+  "ptr": [
+   "720+724"
+  ],
+  "jp": "止めてみせる！！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00080",
+  "ptr": [
+   "76C+770"
+  ],
+  "jp": "ああっ",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00088",
+  "ptr": [
+   "7BC+7C0"
+  ],
+  "jp": "クリスタルを渡せ、ドラゴンガイヤー！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_000B0",
+  "ptr": [
+   "7D4+7D8"
+  ],
+  "jp": "私ごときと、こんなところで果てたくはあるまい！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_000E0",
+  "ptr": [
+   "9CC+9D0"
+  ],
+  "jp": "う、うわぁぁ！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_000F0",
+  "ptr": [
+   "A00+A04"
+  ],
+  "jp": "あぁぁ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_000FC",
+  "ptr": [
+   "A34+A38"
+  ],
+  "jp": "うっ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00104",
+  "ptr": [
+   "A68+A6C"
+  ],
+  "jp": "これは、『ウロボロスの顎』！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00124",
+  "ptr": [
+   "A9C+AA0"
+  ],
+  "jp": "な……何だぁ！？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00138",
+  "ptr": [
+   "AD0+AD4"
+  ],
+  "jp": "何それぇ！？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00148",
+  "ptr": [
+   "B04+B08"
+  ],
+  "jp": "重力子コライド型エンジンが、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00168",
+  "ptr": [
+   "B1C+B20"
+  ],
+  "jp": "メルトダウンを起こしているのです！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_0018C",
+  "ptr": [
+   "B50+B54"
+  ],
+  "jp": "動力炉の中心が剥き出しになってる！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_001B0",
+  "ptr": [
+   "B68+B6C"
+  ],
+  "jp": "無限に崩壊する重力の井戸が！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_001D0",
+  "ptr": [
+   "B9C+BA0"
+  ],
+  "jp": "そこへ引きずり込もうってのか！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_001F4",
+  "ptr": [
+   "BD0+BD4"
+  ],
+  "jp": "そんなことしたら、自分だって",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00214",
+  "ptr": [
+   "BE8+BEC"
+  ],
+  "jp": "グシャグシャじゃない！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_0022C",
+  "ptr": [
+   "C1C+C20"
+  ],
+  "jp": "敵は……そのつもりのようよ！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_0024C",
+  "ptr": [
+   "C50+C54"
+  ],
+  "jp": "う！く、くそぉ！……てめぇ死ぬ気かぁ！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00274",
+  "ptr": [
+   "C68+C6C"
+  ],
+  "jp": "反逆王のために、あんな奴のために死ぬのか！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_002A0",
+  "ptr": [
+   "CB8+CBC"
+  ],
+  "jp": "そうとも！あの方が死ねと言われれば死ぬ！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_002CC",
+  "ptr": [
+   "CD0+CD4"
+  ],
+  "jp": "殺せと言われれば殺す！……私にはもう何もない。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_002FC",
+  "ptr": [
+   "CE8+CEC"
+  ],
+  "jp": "あの方が……シン様だけが私のすべてなのだ！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00328",
+  "ptr": [
+   "D38+D3C"
+  ],
+  "jp": "……え！？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00334",
+  "ptr": [
+   "DE4+DE8"
+  ],
+  "jp": "姫！あなたはあの方と戦ってはなりません！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00360",
+  "ptr": [
+   "DFC+E00"
+  ],
+  "jp": "刃をお引きください！シン様を苦しめないで！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_0038C",
+  "ptr": [
+   "E4C+E50"
+  ],
+  "jp": "何を言ってやがる、こいつ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_003A8",
+  "ptr": [
+   "E80+E84"
+  ],
+  "jp": "ひきません。邪魔はさせません！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_003C8",
+  "ptr": [
+   "E98+E9C"
+  ],
+  "jp": "これは、私がやらなければならない事なのです！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_003F8",
+  "ptr": [
+   "ED8+EDC"
+  ],
+  "jp": "では、私とともに死んでいただく！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_0041C",
+  "ptr": [
+   "F24+F28"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1563_21500_00420",
+  "ptr": [
+   "F34+F38"
+  ],
+  "jp": "う……うわぁぁぁ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1563_21500_00434",
+  "ptr": [
+   "FA8+FAC"
+  ],
+  "jp": "シ……シン様……！！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

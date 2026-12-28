@@ -1,0 +1,1563 @@
+[
+ {
+  "id": "1550_80000_00004",
+  "ptr": [
+   "EDC+EE0"
+  ],
+  "jp": "ＴＡＬＫ８００００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1550_80000_00018",
+  "ptr": [
+   "FA0+FA4"
+  ],
+  "jp": "月乃葉学園生徒会室",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0002C",
+  "ptr": [
+   "FC8+FCC"
+  ],
+  "jp": "今日で半年になります。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00044",
+  "ptr": [
+   "FFC+1000"
+  ],
+  "jp": "半年か……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00050",
+  "ptr": [
+   "1014+1018"
+  ],
+  "jp": "必然とはいえ、全てはここから始まった。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00078",
+  "ptr": [
+   "113C+1140"
+  ],
+  "jp": "あの日以来、彼は地球……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00094",
+  "ptr": [
+   "1154+1158"
+  ],
+  "jp": "トライアースのドラグーンとして闘い始めた。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_000C0",
+  "ptr": [
+   "116C+1170"
+  ],
+  "jp": "ヘキサムーンとプリンセスを巡る闘いへ………",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_000EC",
+  "ptr": [
+   "1194+1198"
+  ],
+  "jp": "自らの意志で………",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00100",
+  "ptr": [
+   "1260+1264"
+  ],
+  "jp": "おっと、失礼。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00110",
+  "ptr": [
+   "1278+127C"
+  ],
+  "jp": "私としたことが、君達の存在を忘れていたようだ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00140",
+  "ptr": [
+   "12AC+12B0"
+  ],
+  "jp": "体験版の司会を務めさせて頂く、生徒会長の台場満だ。",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00174",
+  "ptr": [
+   "12C4+12C8"
+  ],
+  "jp": "よろしく頼む。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00184",
+  "ptr": [
+   "1320+1324"
+  ],
+  "jp": "副会長の葦浦弥生です。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0019C",
+  "ptr": [
+   "1338+133C"
+  ],
+  "jp": "会長のサポートをさせて頂きます。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_001C0",
+  "ptr": [
+   "1350+1354",
+   "2EA4+2EA8"
+  ],
+  "jp": "よろしく御願いします。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_001D8",
+  "ptr": [
+   "1384+1388"
+  ],
+  "jp": "では、早速プリンセス達の紹介に入るとしよう。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00208",
+  "ptr": [
+   "139C+13A0"
+  ],
+  "jp": "葦浦君、資料の準備は万全だろうね？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0022C",
+  "ptr": [
+   "1418+141C"
+  ],
+  "jp": "はい、会長。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0023C",
+  "ptr": [
+   "1560+1564"
+  ],
+  "jp": "プリンセス・ミューズ。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00254",
+  "ptr": [
+   "1578+157C"
+  ],
+  "jp": "『尊厳』を象徴するヘキサムーンプリンセス。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00280",
+  "ptr": [
+   "15A0+15A4"
+  ],
+  "jp": "真面目で純情。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00290",
+  "ptr": [
+   "15B8+15BC"
+  ],
+  "jp": "如何なる困難にも立ち向かう勇気を振るえる女性だ。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_002C4",
+  "ptr": [
+   "161C+1620"
+  ],
+  "jp": "それにしても轟堂君、",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_002DC",
+  "ptr": [
+   "1634+1638"
+  ],
+  "jp": "相手が異世界のプリンセスでも遠慮がないですね。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0030C",
+  "ptr": [
+   "16D0+16D4"
+  ],
+  "jp": "本人には微塵の悪意も無い。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00328",
+  "ptr": [
+   "16E8+16EC"
+  ],
+  "jp": "彼なりの善意だから私も手に負えん……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00350",
+  "ptr": [
+   "1804+1808"
+  ],
+  "jp": "プリンセス・アルテミス。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0036C",
+  "ptr": [
+   "181C+1820"
+  ],
+  "jp": "『愛』を象徴するヘキサムーンプリンセス。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00398",
+  "ptr": [
+   "1844+1848"
+  ],
+  "jp": "６姉妹の長姉にあたり、極めて温和な女性。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_003C4",
+  "ptr": [
+   "185C+1860"
+  ],
+  "jp": "ヘキサムーンに伝わる剣技『夢想剣』の達人です。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_003F4",
+  "ptr": [
+   "18C0+18C4"
+  ],
+  "jp": "眠りにつく事で力を発揮する剣技の達人。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0041C",
+  "ptr": [
+   "1908+190C"
+  ],
+  "jp": "その剣技はドラグーンである轟堂君以上。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00444",
+  "ptr": [
+   "1930+1934"
+  ],
+  "jp": "だが、それだけではない！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00460",
+  "ptr": [
+   "1958+195C"
+  ],
+  "jp": "会長、もしかして！？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00478",
+  "ptr": [
+   "19A0+19A4"
+  ],
+  "jp": "そう！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00480",
+  "ptr": [
+   "19B8+19BC"
+  ],
+  "jp": "地球の酸素濃度が薄いため、",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0049C",
+  "ptr": [
+   "19D0+19D4"
+  ],
+  "jp": "時として彼女は睡魔に襲われるのだ！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_004C0",
+  "ptr": [
+   "19F8+19FC"
+  ],
+  "jp": "やはり……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_004CC",
+  "ptr": [
+   "1A20+1A24"
+  ],
+  "jp": "にしてもだ……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_004DC",
+  "ptr": [
+   "1A38+1A3C"
+  ],
+  "jp": "こうも頻繁に生徒会室で昼寝をされると、",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00504",
+  "ptr": [
+   "1A50+1A54"
+  ],
+  "jp": "私の実務に差し支えるのだよ……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00524",
+  "ptr": [
+   "1A78+1A7C"
+  ],
+  "jp": "心中お察し申しあげます。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00540",
+  "ptr": [
+   "1B74+1B78"
+  ],
+  "jp": "ところで……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00550",
+  "ptr": [
+   "1B8C+1B90"
+  ],
+  "jp": "今朝からあの２人を見かけないようだが？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00578",
+  "ptr": [
+   "1BEC+1BF0"
+  ],
+  "jp": "えっ？",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00580",
+  "ptr": [
+   "1C04+1C08"
+  ],
+  "jp": "はい、ディアナさんとルーンさんの事ですね？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_005AC",
+  "ptr": [
+   "1C1C+1C20"
+  ],
+  "jp": "体育祭の準備に飛び回ってるようです。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_005D4",
+  "ptr": [
+   "1C44+1C48"
+  ],
+  "jp": "なるほど。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_005E0",
+  "ptr": [
+   "1D34+1D38"
+  ],
+  "jp": "直情型の姉に自己主張の強い妹。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00600",
+  "ptr": [
+   "1D4C+1D50"
+  ],
+  "jp": "共に『力』と『正義』のヘキサムーン・プリンセス。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00634",
+  "ptr": [
+   "1DBC+1DC0"
+  ],
+  "jp": "とても仲が良くて、",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00648",
+  "ptr": [
+   "1DD4+1DD8"
+  ],
+  "jp": "まるで本当の姉妹のようです。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00668",
+  "ptr": [
+   "1E1C+1E20"
+  ],
+  "jp": "仲が良い姉妹？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00678",
+  "ptr": [
+   "1E44+1E48"
+  ],
+  "jp": "えぇ、もちろん少しは衝突もしますが……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_006A0",
+  "ptr": [
+   "1E5C+1E60"
+  ],
+  "jp": "一種のスキンシップだと思います。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_006C4",
+  "ptr": [
+   "1E84+1E88"
+  ],
+  "jp": "スキンシップねぇ……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_006DC",
+  "ptr": [
+   "1FA0+1FA4"
+  ],
+  "jp": "会長、",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_006E4",
+  "ptr": [
+   "1FB8+1FBC"
+  ],
+  "jp": "そろそろバトルパートに関する説明を御願いします。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00718",
+  "ptr": [
+   "1FEC+1FF0"
+  ],
+  "jp": "よかろう。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00724",
+  "ptr": [
+   "2020+2024"
+  ],
+  "jp": "賢明な諸君なら御存知の通り、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00744",
+  "ptr": [
+   "2038+203C"
+  ],
+  "jp": "ヘキサムーン・ガーディアンズには",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00768",
+  "ptr": [
+   "2050+2054"
+  ],
+  "jp": "シミュレーション・バトルパートが組み込まれている。",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_0079C",
+  "ptr": [
+   "2084+2088"
+  ],
+  "jp": "前置きはこの辺にして、",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_007B4",
+  "ptr": [
+   "209C+20A0"
+  ],
+  "jp": "さっそく君達にはプレイして頂こうと思う。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_007E0",
+  "ptr": [
+   "20B4+20B8"
+  ],
+  "jp": "な～に、習うより馴れろだ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_007FC",
+  "ptr": [
+   "2120+2124"
+  ],
+  "jp": "会長！？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00808",
+  "ptr": [
+   "2138+213C"
+  ],
+  "jp": "説明ってこれだけですか？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00824",
+  "ptr": [
+   "216C+2170"
+  ],
+  "jp": "もちろんだ。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00834",
+  "ptr": [
+   "21D8+21DC"
+  ],
+  "jp": "葦浦君、君は私の司会進行に異論があるのかね？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00864",
+  "ptr": [
+   "2264+2268"
+  ],
+  "jp": "い、いえ……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00874",
+  "ptr": [
+   "227C+2280"
+  ],
+  "jp": "ただ、もう少し詳しく説明した方が",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00898",
+  "ptr": [
+   "2294+2298"
+  ],
+  "jp": "みなさんもわかり易いのではと思いまして……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_008C4",
+  "ptr": [
+   "2308+230C"
+  ],
+  "jp": "か……会長………",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_008D8",
+  "ptr": [
+   "2320+2324"
+  ],
+  "jp": "あ……あの……………お気に触られました？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00904",
+  "ptr": [
+   "236C+2370"
+  ],
+  "jp": "フンフンフンフンフンフンッ！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00924",
+  "ptr": [
+   "2394+2398"
+  ],
+  "jp": "あぁっ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00930",
+  "ptr": [
+   "23AC+23B0"
+  ],
+  "jp": "すみません！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00940",
+  "ptr": [
+   "23C4+23C8"
+  ],
+  "jp": "すみませ～ん！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00950",
+  "ptr": [
+   "23EC+23F0"
+  ],
+  "jp": "みなさんは、バトルパートをお楽しみくださ～い。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00980",
+  "ptr": [
+   "253C+2540"
+  ],
+  "jp": "お疲れさまです。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00994",
+  "ptr": [
+   "2554+2558"
+  ],
+  "jp": "楽しんで頂けましたか？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_009AC",
+  "ptr": [
+   "2588+258C"
+  ],
+  "jp": "矢継ぎ早で申し訳ないが、",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_009C8",
+  "ptr": [
+   "25A0+25A4"
+  ],
+  "jp": "プリンセスの紹介も残りあと２人。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_009EC",
+  "ptr": [
+   "25B8+25BC"
+  ],
+  "jp": "このまま続けさせて頂く。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00A08",
+  "ptr": [
+   "2680+2684"
+  ],
+  "jp": "プリンセス・カグヤ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00A20",
+  "ptr": [
+   "2698+269C"
+  ],
+  "jp": "『慈悲』を象徴するヘキサムーン・プリンセス。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00A50",
+  "ptr": [
+   "26D0+26D4"
+  ],
+  "jp": "理論家で冷静沈着。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00A64",
+  "ptr": [
+   "26E8+26EC"
+  ],
+  "jp": "そこはかとなく漂うミステリアスな雰囲気……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00A90",
+  "ptr": [
+   "2710+2714"
+  ],
+  "jp": "謎多き異世界のプリンセス……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00AB0",
+  "ptr": [
+   "2728+272C"
+  ],
+  "jp": "そんな彼女に交際を求める者は後を立たないのだがっ！",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00AE4",
+  "ptr": [
+   "2784+2788"
+  ],
+  "jp": "『オボロ』と呼ばれる暗殺術の前に玉砕者多数。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00B14",
+  "ptr": [
+   "279C+27A0"
+  ],
+  "jp": "カグヤさん、ああ見えてもシャイですから……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00B40",
+  "ptr": [
+   "27D0+27D4"
+  ],
+  "jp": "葦浦君、暗殺術だぞ……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00B58",
+  "ptr": [
+   "2860+2864"
+  ],
+  "jp": "最後を飾るのは『知恵』の象徴。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00B78",
+  "ptr": [
+   "2878+287C"
+  ],
+  "jp": "プリンセス・セレン。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00B90",
+  "ptr": [
+   "28A0+28A4"
+  ],
+  "jp": "内気で人見知り……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00BA4",
+  "ptr": [
+   "28F4+28F8"
+  ],
+  "jp": "会長、何してるんですか？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00BC0",
+  "ptr": [
+   "296C+2970"
+  ],
+  "jp": "なんだね、八木君？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00BD4",
+  "ptr": [
+   "2984+2988"
+  ],
+  "jp": "我々は取り込んでいるのだがね。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00BF4",
+  "ptr": [
+   "29F0+29F4"
+  ],
+  "jp": "体育祭実行委員の方々が探してましたよ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00C1C",
+  "ptr": [
+   "2A08+2A0C"
+  ],
+  "jp": "何でも開会式の打ち合せとか……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00C3C",
+  "ptr": [
+   "2A8C+2A90"
+  ],
+  "jp": "副会長でありながらスケジュール管理を怠るとは……",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00C70",
+  "ptr": [
+   "2AA4+2AA8"
+  ],
+  "jp": "どういうことかね、葦浦君？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00C8C",
+  "ptr": [
+   "2B10+2B14"
+  ],
+  "jp": "あの～、すみませ～ん。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00CA4",
+  "ptr": [
+   "2B90+2B94"
+  ],
+  "jp": "泣いていても始まらん！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00CBC",
+  "ptr": [
+   "2BA8+2BAC"
+  ],
+  "jp": "急ぐぞ！！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00CC8",
+  "ptr": [
+   "2BD0+2BD4"
+  ],
+  "jp": "会長～、すみませ～ん。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00CE0",
+  "ptr": [
+   "2C6C+2C70"
+  ],
+  "jp": "私って天才かも！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00CF4",
+  "ptr": [
+   "2C84+2C88"
+  ],
+  "jp": "っと、自己紹介が先ね。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00D0C",
+  "ptr": [
+   "2CE0+2CE4"
+  ],
+  "jp": "私は八木仁美。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00D1C",
+  "ptr": [
+   "2CF8+2CFC"
+  ],
+  "jp": "打ち合せに行った会長さんに代わり、",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00D40",
+  "ptr": [
+   "2D10+2D14"
+  ],
+  "jp": "司会を務めちゃいま～す！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00D5C",
+  "ptr": [
+   "2D7C+2D80"
+  ],
+  "jp": "では、早速ですがスペシャルゲスト登場～！！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00D88",
+  "ptr": [
+   "2E00+2E04"
+  ],
+  "jp": "あの……はじめまして………セレンです。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00DB0",
+  "ptr": [
+   "2E8C+2E90"
+  ],
+  "jp": "ヘキサムーン・ガーディアンズ、",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00DD0",
+  "ptr": [
+   "2F10+2F14"
+  ],
+  "jp": "セ、セレンさん……？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00DE8",
+  "ptr": [
+   "2F28+2F2C"
+  ],
+  "jp": "ひょっとして……上手くまとめちゃったとか？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00E14",
+  "ptr": [
+   "2F70+2F74"
+  ],
+  "jp": "えっ、どういうこと！？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1550_80000_00E2C",
+  "ptr": [
+   "2F88+2F8C"
+  ],
+  "jp": "終わりなの～！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "recap",
+  "status": "todo",
+  "notes": ""
+ }
+]

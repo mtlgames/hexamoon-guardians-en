@@ -1,0 +1,405 @@
+[
+ {
+  "id": "1526_5015_00004",
+  "ptr": [
+   "348+34C"
+  ],
+  "jp": "ＴＡＬＫ０５０１５",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1526_5015_00018",
+  "ptr": [
+   "488+48C"
+  ],
+  "jp": "どうりゃああ！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00028",
+  "ptr": [
+   "578+57C"
+  ],
+  "jp": "あ、あわわわわ……お、お客様……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_0004C",
+  "ptr": [
+   "5AC+5B0"
+  ],
+  "jp": "ん？何だよ？試し切りしていいって",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00070",
+  "ptr": [
+   "5C4+5C8"
+  ],
+  "jp": "言ったじゃないかよ？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00088",
+  "ptr": [
+   "5F8+5FC"
+  ],
+  "jp": "は、はい……ですから……こちらの木材をですね。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_000B8",
+  "ptr": [
+   "62C+630"
+  ],
+  "jp": "けっ！そんなモンでホントの切れ味が",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_000DC",
+  "ptr": [
+   "644+648"
+  ],
+  "jp": "わかるかっつ～の！どうりゃあ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_000FC",
+  "ptr": [
+   "6B4+6B8"
+  ],
+  "jp": "ふ、ふわわわわ～！だ{space}誰か止めてくれ～！",
+  "en": "",
+  "max": 39,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00124",
+  "ptr": [
+   "728+72C"
+  ],
+  "jp": "ディアナ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00130",
+  "ptr": [
+   "7B8+7BC"
+  ],
+  "jp": "ん？アル姉……それに大地？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_0014C",
+  "ptr": [
+   "82C+830"
+  ],
+  "jp": "どうだアルテミス、あのディアナは本物か？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00178",
+  "ptr": [
+   "86C+870"
+  ],
+  "jp": "……試してみては？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_0018C",
+  "ptr": [
+   "8E4+8E8"
+  ],
+  "jp": "試す？",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00194",
+  "ptr": [
+   "95C+960"
+  ],
+  "jp": "ふふ……わかってるでしょ？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_001B0",
+  "ptr": [
+   "9F4+9F8"
+  ],
+  "jp": "よっしゃ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_001BC",
+  "ptr": [
+   "A4C+A50"
+  ],
+  "jp": "え、あ、おう、大地。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_001D4",
+  "ptr": [
+   "A64+A68"
+  ],
+  "jp": "あれ？なんで……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_001E8",
+  "ptr": [
+   "AC0+AC4"
+  ],
+  "jp": "あひゃひゃれりろれら～！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00204",
+  "ptr": [
+   "B44+B48"
+  ],
+  "jp": "あ！と、止まった！？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_0021C",
+  "ptr": [
+   "BB0+BB4"
+  ],
+  "jp": "な～にしやがんでい！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00234",
+  "ptr": [
+   "BF0+BF4"
+  ],
+  "jp": "どうやら本物らしいな。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_0024C",
+  "ptr": [
+   "C08+C0C"
+  ],
+  "jp": "話は後だ。とにかく一緒に来い！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_0026C",
+  "ptr": [
+   "C68+C6C"
+  ],
+  "jp": "５０１５テスト１",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00280",
+  "ptr": [
+   "CB8+CBC"
+  ],
+  "jp": "５０１５テスト２",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_00294",
+  "ptr": [
+   "D08+D0C"
+  ],
+  "jp": "５０１５テスト３",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_002A8",
+  "ptr": [
+   "D58+D5C"
+  ],
+  "jp": "５０１５テスト４",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_002BC",
+  "ptr": [
+   "DA8+DAC"
+  ],
+  "jp": "５０１５テスト５",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_002D0",
+  "ptr": [
+   "E10+E14"
+  ],
+  "jp": "５０１５テスト６",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_002E4",
+  "ptr": [
+   "E78+E7C"
+  ],
+  "jp": "５０１５テスト７",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1526_5015_002F8",
+  "ptr": [
+   "EE0+EE4"
+  ],
+  "jp": "５０１５テスト８",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,4545 @@
+[
+ {
+  "id": "exe_00984",
+  "ptr": [
+   "54FC+5550",
+   "5510+5550"
+  ],
+  "jp": "ＰＲＩＮＴＲ：口パク",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0099C",
+  "ptr": [
+   "A910+A918",
+   "B010+B018"
+  ],
+  "jp": "ＰＲＥＡＤ",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_009A8",
+  "ptr": [
+   "B708+B710"
+  ],
+  "jp": "ＶＰＲＥＡＤ",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_009B8",
+  "ptr": [
+   "59BC+5A00",
+   "59CC+5A00",
+   "6594+659C",
+   "6CF0+6D64",
+   "6D00+6D64"
+  ],
+  "jp": "ｔｋＰｕｔＢＵ",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_009C8",
+  "ptr": [
+   "5F9C+5FA4",
+   "6058+6060",
+   "6114+611C",
+   "61E4+61EC"
+  ],
+  "jp": "ｔｋＯｆｆＢＵ",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_009D8",
+  "ptr": [
+   "5C2C+5C68",
+   "5C40+5C68"
+  ],
+  "jp": "ｔｋＯｆｆＢＵ１",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_009EC",
+  "ptr": [
+   "5C88+5CC4",
+   "5C9C+5CC4"
+  ],
+  "jp": "ｔｋＯｆｆＢＵ２",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00A00",
+  "ptr": [
+   "6290+6298"
+  ],
+  "jp": "ｔｔＣｈｒＯｆｆ",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00A14",
+  "ptr": [
+   "64A4+64AC"
+  ],
+  "jp": "ｔｋＢｅｆｏｒｅＣＨＲ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00A2C",
+  "ptr": [
+   "B768+B770"
+  ],
+  "jp": "ＭＶＲＥＡＤ",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00A3C",
+  "ptr": [
+   "7430+7480",
+   "7440+7480",
+   "75D8+7628",
+   "75E8+7628"
+  ],
+  "jp": "ｔｔＣｈｒＭｏｖ（ｌｒ）",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00A58",
+  "ptr": [
+   "749C+74BC"
+  ],
+  "jp": "ＣＨＲＭＶ（ｋｎｏ）",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00A70",
+  "ptr": [
+   "7644+7664"
+  ],
+  "jp": "ｔｔＣｈｒＭｏｖ（ｋｎｏ）",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00A8C",
+  "ptr": [
+   "7824+78B0"
+  ],
+  "jp": "ＶＩＳ：色数が不正です",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00AA4",
+  "ptr": [
+   "7918+7920"
+  ],
+  "jp": "ＶＩＳＦ",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00AB0",
+  "ptr": [
+   "79BC+7A48"
+  ],
+  "jp": "ＶＩＳＦ：色数が不正です",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00ACC",
+  "ptr": [
+   "7AE0+7AE8"
+  ],
+  "jp": "ＶＩＳＳ（ａｂｒ）",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00AE0",
+  "ptr": [
+   "7AF8+7B00"
+  ],
+  "jp": "ＶＩＳＳ（ｐｒｉ）",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00AF4",
+  "ptr": [
+   "7B10+7B18"
+  ],
+  "jp": "ＶＩＳＳ",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B00",
+  "ptr": [
+   "7BCC+7C78"
+  ],
+  "jp": "ＶＩＳＳ：色数が不正です",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B1C",
+  "ptr": [
+   "B084+B08C"
+  ],
+  "jp": "ＯＦＦ＿ＶＩＳ",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B2C",
+  "ptr": [
+   "7CE8+7CF0"
+  ],
+  "jp": "ＰＡＮＸ",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B38",
+  "ptr": [
+   "7ED8+7F98",
+   "7EEC+7F98"
+  ],
+  "jp": "ＰＡＮＸ（ｄｉｒ）",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B4C",
+  "ptr": [
+   "B1F4+B1FC",
+   "B840+B848"
+  ],
+  "jp": "ＢＯＯＫＰＡＮＸ＿ＲＥＡＤ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B68",
+  "ptr": [
+   "8094+80D4"
+  ],
+  "jp": "ｔｋＢｏｏｋＰａｎＸ２",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B80",
+  "ptr": [
+   "B2BC+B2C4"
+  ],
+  "jp": "ＢＯＯＫＰＡＮ１Ｘ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00B94",
+  "ptr": [
+   "84E0+84E8"
+  ],
+  "jp": "ＢＯＯＫＰＡＮ２Ｘ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00BA8",
+  "ptr": [
+   "89D0+8A8C",
+   "89E4+8A8C"
+  ],
+  "jp": "ＰＡＮＹ（ｄｉｒ）",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00BBC",
+  "ptr": [
+   "B3BC+B3E4",
+   "B930+B950"
+  ],
+  "jp": "ＢＯＯＫＰＡＮＹ＿ＲＥＡＤ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00BD8",
+  "ptr": [
+   "8CCC+8CD4"
+  ],
+  "jp": "ｔｔｔＡｄｄＰａｎ３Ｙ２Ｖｉｓ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00BF8",
+  "ptr": [
+   "8D58+8DCC",
+   "8D68+8DCC"
+  ],
+  "jp": "ｔｔｔＢｏｏｋＰａｎ３Ｙ２",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00C14",
+  "ptr": [
+   "B4C8+B4D0"
+  ],
+  "jp": "ＢＯＯＫＰＡＮ１Ｙ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00C28",
+  "ptr": [
+   "91A8+91B0"
+  ],
+  "jp": "ＢＯＯＫＰＡＮ２Ｙ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00C3C",
+  "ptr": [
+   "94C4+94CC"
+  ],
+  "jp": "ＢＯＯＫＰＡＮ３Ｙ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00C50",
+  "ptr": [
+   "9794+979C"
+  ],
+  "jp": "ＶＩＳＸ（ｖｐ）",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00C64",
+  "ptr": [
+   "BA10+BA18"
+  ],
+  "jp": "ＰＵＴ＿ＮＯＷ＿ＬＯＡＤＩＮＧ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00CC8",
+  "ptr": [
+   "BBA0+BBA8",
+   "BED0+BED8",
+   "C988+C990"
+  ],
+  "jp": "{Rff}{G00}{B00}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_00CD4",
+  "ptr": [
+   "BB60+BB64"
+  ],
+  "jp": "ＦＡＤＥ（ＣＯＬ）",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00CE8",
+  "ptr": [
+   "BE84+BE88"
+  ],
+  "jp": "ＦＡＤＥ（ＦＬＧ）",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00D1C",
+  "ptr": [
+   "D4C8+D4D0"
+  ],
+  "jp": "ファイルＩＤが不正です：ｈｄＦｉｌｅＳｅａｒｃｈ",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00D50",
+  "ptr": [
+   "D568+D570"
+  ],
+  "jp": "ｈｄＦｉｌｅＳｅａｒｃｈ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00D6C",
+  "ptr": [
+   "D6C8+D6D0"
+  ],
+  "jp": "チェック中",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00D88",
+  "ptr": [
+   "DB08+DB20"
+  ],
+  "jp": "ＤＩＳＣ{space}１をセットして下さい。",
+  "en": "",
+  "max": 31,
+  "fixed": false,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00DB8",
+  "ptr": [
+   "DB58+DB60"
+  ],
+  "jp": "ＤＩＳＣ{space}２をセットして下さい。",
+  "en": "",
+  "max": 31,
+  "fixed": false,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00DE8",
+  "ptr": [
+   "DB10+DBAC"
+  ],
+  "jp": "ｈｄＤｉｓｋＣｈａｎｇｅ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00E04",
+  "ptr": [
+   "DD48+DD50"
+  ],
+  "jp": "ディスクが認識できません。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00E20",
+  "ptr": [
+   "DD88+DD90"
+  ],
+  "jp": "ディスクが違います。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00E38",
+  "ptr": [
+   "DDA4+DDAC"
+  ],
+  "jp": "入れ替えＯＫ。{br}○ボタンを押して下さい。",
+  "en": "",
+  "max": 39,
+  "fixed": false,
+  "box": "disc",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00E60",
+  "ptr": [
+   "E838+E858"
+  ],
+  "jp": "ｈｄＩｎｉｔＷｉｎｄｏｗＩＤ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00E80",
+  "ptr": [
+   "ECC0+ECC8"
+  ],
+  "jp": "ＣＤが変",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00E8C",
+  "ptr": [
+   "F0C0+F0C4"
+  ],
+  "jp": "ヘキサムーン・ガーディアンズ",
+  "en": "",
+  "max": 28,
+  "fixed": true,
+  "box": "card-title",
+  "status": "todo",
+  "notes": "BIOS title, copied as 29 bytes including NUL. Keep Shift-JIS."
+ },
+ {
+  "id": "exe_00EAC",
+  "ptr": [
+   "F3FC+F404",
+   "F4E0+F4E8",
+   "F5C4+F5CC",
+   "F6A8+F6B0"
+  ],
+  "jp": "ｈｄＣａｔＦｕｌｌＮｏ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00EC4",
+  "ptr": [
+   "F860+F868"
+  ],
+  "jp": "１話戦闘",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00ED0",
+  "ptr": [
+   "F880+F888"
+  ],
+  "jp": "２話戦闘",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00EDC",
+  "ptr": [
+   "F898+F8A0"
+  ],
+  "jp": "３話戦闘",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00EE8",
+  "ptr": [
+   "F8B8+F8C0"
+  ],
+  "jp": "４話戦闘",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00EF4",
+  "ptr": [
+   "F8D8+F8E0"
+  ],
+  "jp": "５話戦闘",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F00",
+  "ptr": [
+   "F8F0+F8F8"
+  ],
+  "jp": "６話戦闘",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F0C",
+  "ptr": [
+   "F910+F918"
+  ],
+  "jp": "７話戦闘",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F18",
+  "ptr": [
+   "F94C+F954"
+  ],
+  "jp": "９話戦闘１",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F24",
+  "ptr": [
+   "F958+F960"
+  ],
+  "jp": "９話戦闘２",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F30",
+  "ptr": [
+   "F968+F970"
+  ],
+  "jp": "９話戦闘３",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F3C",
+  "ptr": [
+   "F974+F97C"
+  ],
+  "jp": "９話戦闘４",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F48",
+  "ptr": [
+   "F984+F98C"
+  ],
+  "jp": "９話戦闘５",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F54",
+  "ptr": [
+   "F99C+F9A4"
+  ],
+  "jp": "１０話戦闘",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F60",
+  "ptr": [
+   "F9AC+F9B4"
+  ],
+  "jp": "最終決戦",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F6C",
+  "ptr": [
+   "F9B8+F9C0"
+  ],
+  "jp": "エピローグ",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F78",
+  "ptr": [
+   "F71C+F9C4",
+   "F738+F9C4",
+   "F764+F9C4",
+   "F788+F9C4",
+   "F79C+F9C4",
+   "F7D8+F9C4",
+   "F7F4+F9C4",
+   "F820+F9C4",
+   "F844+F9C4",
+   "F858+F9C4"
+  ],
+  "jp": "？？？？？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F84",
+  "ptr": [
+   "FA14+FA60",
+   "FCC8+FCDC"
+  ],
+  "jp": "？？：？？　？？？？？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00F9C",
+  "ptr": [
+   "FA30+FA38"
+  ],
+  "jp": "保存個所を選んでください",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00FB8",
+  "ptr": [
+   "FB70+FB74"
+  ],
+  "jp": "上書きしますか？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00FCC",
+  "ptr": [
+   "FC84+FC88"
+  ],
+  "jp": "読み込むデータを選んでください",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00FEC",
+  "ptr": [
+   "FD7C+FD84"
+  ],
+  "jp": "タイトル画面に戻る",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01000",
+  "ptr": [
+   "10064+1006C",
+   "105B0+105B8",
+   "107C0+107C8",
+   "10A60+10A68",
+   "10C7C+10C84",
+   "11304+1130C",
+   "11634+1163C",
+   "11AE4+11AEC"
+  ],
+  "jp": "メモリーカードがメモリーカード差込口に差されていません。",
+  "en": "",
+  "max": 56,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0103C",
+  "ptr": [
+   "10070+10078",
+   "105BC+105C4",
+   "107CC+107D4",
+   "10A6C+10A74",
+   "10C88+10C90",
+   "11310+11318",
+   "11640+11648",
+   "11AF0+11AF8"
+  ],
+  "jp": "メモリーカード差込口１にメモリーカードを差し、",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0106C",
+  "ptr": [
+   "FF84+10080",
+   "FF84+1010C",
+   "FF84+102D0",
+   "FF84+1036C",
+   "FF84+105CC",
+   "FF84+1064C",
+   "FF84+106CC",
+   "FF84+107DC",
+   "FF84+1085C",
+   "FF84+108DC",
+   "FF84+1097C",
+   "FF84+10A7C",
+   "FF84+10AFC",
+   "FF84+10B7C",
+   "FF84+10C98",
+   "FF84+10D18",
+   "FF84+10D98",
+   "11218+11320",
+   "11218+113AC",
+   "11218+11438",
+   "11218+1154C",
+   "11218+11650",
+   "11218+116D0",
+   "11218+11750",
+   "11AFC+11B04",
+   "11B90+11B98",
+   "11D04+11D0C"
+  ],
+  "jp": "何かボタンを押して下さい。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01088",
+  "ptr": [
+   "FF8C+10088",
+   "FF8C+10114",
+   "FF8C+102D8",
+   "FF8C+10374",
+   "FF8C+105D4",
+   "FF8C+10654",
+   "FF8C+106D4",
+   "FF8C+107E4",
+   "FF8C+10864",
+   "FF8C+108E4",
+   "FF8C+10984",
+   "FF8C+10A84",
+   "FF8C+10B04",
+   "FF8C+10B84",
+   "FF8C+10CA0",
+   "FF8C+10D20",
+   "FF8C+10DA0"
+  ],
+  "jp": "×ボタンを押すとゲームに戻ります。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_010AC",
+  "ptr": [
+   "100F0+100F8",
+   "11390+11398",
+   "11B78+11B80"
+  ],
+  "jp": "メモリーカード差込口１に差されているメモリーカードが不良カードです。",
+  "en": "",
+  "max": 68,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_010F4",
+  "ptr": [
+   "100FC+10104",
+   "1139C+113A4",
+   "11428+11430",
+   "1153C+11544",
+   "11B84+11B8C"
+  ],
+  "jp": "メモリーカード差込口１に別のメモリーカードを差し、",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01128",
+  "ptr": [
+   "102C0+102C8",
+   "106BC+106C4",
+   "108CC+108D4",
+   "10B6C+10B74",
+   "10D88+10D90",
+   "11740+11748"
+  ],
+  "jp": "メモリーカードが交換されました。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0114C",
+  "ptr": [
+   "10350+10358"
+  ],
+  "jp": "フォーマットが完了しました。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0116C",
+  "ptr": [
+   "1034C+1035C"
+  ],
+  "jp": "フォーマットに失敗しました。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0118C",
+  "ptr": [
+   "10180+10184"
+  ],
+  "jp": "メモリーカードがフォーマットされていません。{br}フォーマットしますか？",
+  "en": "",
+  "max": 67,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_011D0",
+  "ptr": [
+   "103E4+103EC"
+  ],
+  "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：１",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_011F0",
+  "ptr": [
+   "1063C+10644",
+   "1084C+10854"
+  ],
+  "jp": "ファイルの作成に失敗しました。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01210",
+  "ptr": [
+   "1073C+10744"
+  ],
+  "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：２",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01230",
+  "ptr": [
+   "1094C+10954",
+   "10E2C+10E34"
+  ],
+  "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：３",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01250",
+  "ptr": [
+   "104C4+104C8"
+  ],
+  "jp": "ヘキサムーンのデータがありません。{br}作成しますか？（１ブロック使用）",
+  "en": "",
+  "max": 67,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01294",
+  "ptr": [
+   "10960+10968",
+   "11CEC+11CF4"
+  ],
+  "jp": "空きブロックがありません。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_012B0",
+  "ptr": [
+   "1096C+10974",
+   "11CF8+11D00"
+  ],
+  "jp": "メモリーカード差込口１に空きブロックが１ブロック以上あるメモリーカードを差し、",
+  "en": "",
+  "max": 78,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01300",
+  "ptr": [
+   "10AEC+10AF4",
+   "116C0+116C8"
+  ],
+  "jp": "ファイル情報の取得に失敗しました。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01324",
+  "ptr": [
+   "10BEC+10BF4"
+  ],
+  "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：４",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01344",
+  "ptr": [
+   "10D08+10D10"
+  ],
+  "jp": "セーブに失敗しました。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0135C",
+  "ptr": [
+   "10E38+10E44"
+  ],
+  "jp": "セーブＯＫ。何かボタンを押して下さい。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01384",
+  "ptr": [
+   "10FCC+10FD0"
+  ],
+  "jp": "ここまでの内容を保存しますか？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_013A4",
+  "ptr": [
+   "110B0+110B8"
+  ],
+  "jp": "保存済みです。ゲームを続けてプレイしますか？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_013D4",
+  "ptr": [
+   "110BC+110C0"
+  ],
+  "jp": "保存しないでゲームを続けますか？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_013F8",
+  "ptr": [
+   "11220+11328",
+   "11220+113B4",
+   "11220+11440",
+   "11220+11554",
+   "11220+11658",
+   "11220+116D8",
+   "11220+11758"
+  ],
+  "jp": "×ボタンを押すとタイトル画面に戻ります。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01424",
+  "ptr": [
+   "1141C+11424"
+  ],
+  "jp": "メモリーカードがフォーマットされていません。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01454",
+  "ptr": [
+   "114B0+114B8"
+  ],
+  "jp": "ＥＲＲＯＲ：ｌｆＬｏａｄ：１",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01474",
+  "ptr": [
+   "11530+11538"
+  ],
+  "jp": "ヘキサムーンガーディアンズのセーブデータがありません。",
+  "en": "",
+  "max": 54,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_014AC",
+  "ptr": [
+   "117E4+117EC"
+  ],
+  "jp": "ＥＲＲＯＲ：ｌｆＬｏａｄ：２",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_014CC",
+  "ptr": [
+   "11B08+11B10",
+   "11B9C+11BA4",
+   "11D10+11D18"
+  ],
+  "jp": "×ボタンを押すとゲームを開始します。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_014F4",
+  "ptr": [
+   "11C14+11C1C"
+  ],
+  "jp": "ｈｄＣａｒｄＣｈｅｃｋ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0150C",
+  "ptr": [
+   "11E50+11E54"
+  ],
+  "jp": "このままゲームを開始すると、{br}データを保存できない可能性があります。{br}よろしいですか？",
+  "en": "",
+  "max": 84,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_016C8",
+  "ptr": [
+   "131D0+131D8"
+  ],
+  "jp": "ｈｄＦａｄｅＢｇｍＯｕｔ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_016E4",
+  "ptr": [
+   "13234+1323C"
+  ],
+  "jp": "ｈｄＦａｄｅＢｇｍＩｎ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_016FC",
+  "ptr": [
+   "120E4+120EC"
+  ],
+  "jp": "ＢＧＭ二重読みこみ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01710",
+  "ptr": [
+   "12438+12440"
+  ],
+  "jp": "ＳＹＳＳＥ二重読みこみ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01728",
+  "ptr": [
+   "12518+12520"
+  ],
+  "jp": "ＢＴＬＳＥ二重読みこみ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01740",
+  "ptr": [
+   "12BB8+12BC0"
+  ],
+  "jp": "ＡＤＶＳＥ二重読みこみ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01758",
+  "ptr": [
+   "13288+13290"
+  ],
+  "jp": "ＢｔｌＬｏｃａｌＳＥ二重読みこみ",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0177C",
+  "ptr": [
+   "12CE0+12D24",
+   "12CF0+12D24",
+   "12DB0+12DF4",
+   "12DC0+12DF4"
+  ],
+  "jp": "ｌｆＧｅｔＳｅｐＩＤ",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01794",
+  "ptr": [
+   "12E54+12E98",
+   "12E64+12E98",
+   "12F20+12F64",
+   "12F30+12F64"
+  ],
+  "jp": "ｌｆＧｅｔＶａｂＩＤ",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_017AC",
+  "ptr": [
+   "1337C+13384"
+  ],
+  "jp": "ｈｄＳｅｔＸａＩｎｆｏ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0187C",
+  "ptr": [
+   "13AD4+13B10",
+   "13AE8+13B10"
+  ],
+  "jp": "ｈｄＧｅｔＵｎｉｔＳｃａｌｅＢｙＷｅｉｇｈｔ",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01BE0",
+  "ptr": [
+   "15858+15E5C",
+   "15874+15E5C"
+  ],
+  "jp": "ｈｄＳｅｔＭｍｄ",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01BF4",
+  "ptr": [
+   "15F2C+164C8",
+   "15F48+164C8"
+  ],
+  "jp": "ｈｄＳｅｔＣｕｒＭｍｄ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01C0C",
+  "ptr": [
+   "172F8+178E8",
+   "17314+178E8"
+  ],
+  "jp": "ｈｄＡｄｄＣｕｒｓｏｒ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01F88",
+  "ptr": [
+   "1812C+18E2C",
+   "18148+18E2C",
+   "18EB4+19548",
+   "18ED0+19548"
+  ],
+  "jp": "ｈｄＡｄｄＭｍｄ",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_01F9C",
+  "ptr": [
+   "1983C+19844"
+  ],
+  "jp": "ｈｄＴｈｕｎｄｅｒ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02064",
+  "ptr": [
+   "1B48C+1B494"
+  ],
+  "jp": "ｈｄＰａｎＸＭｏｖＶｒａｍ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02080",
+  "ptr": [
+   "1B57C+1B584",
+   "1C4A4+1C4AC",
+   "1C5A8+1C5B0"
+  ],
+  "jp": "ｍｏｖ＿ｖｒａｍ",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02094",
+  "ptr": [
+   "1B664+1B684",
+   "1B6AC+1B6B4"
+  ],
+  "jp": "ｈｄＢｏｏｋＰａｎＸＭｏｖＶｒａｍ",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_020B8",
+  "ptr": [
+   "1B974+1B97C",
+   "1B9C0+1B9C8",
+   "1BCD4+1BCE8",
+   "1BDA0+1BDA8"
+  ],
+  "jp": "ｈｄＰａｎＹＭｏｖＶｒａｍ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_020D4",
+  "ptr": [
+   "1BC54+1BC98",
+   "1BC64+1BC98"
+  ],
+  "jp": "ｈｄｔｔＰａｎＹＭｏｖＶｒａｍ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_020F4",
+  "ptr": [
+   "1C15C+1C164"
+  ],
+  "jp": "ＶＲＥＡＤ：ｖｐｎｏ",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0210C",
+  "ptr": [
+   "1C220+1C228"
+  ],
+  "jp": "ｈｄＶＭｏｖＶｒａｍ：画像高さ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0212C",
+  "ptr": [
+   "1C2B0+1C2B8"
+  ],
+  "jp": "ｈｄＶＭｏｖＶｒａｍ：画像幅",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0214C",
+  "ptr": [
+   "1D334+1D344"
+  ],
+  "jp": "ｍａｋｅ＿ｃｌｕｔ＿１ｃｏｌ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0216C",
+  "ptr": [
+   "1C798+1C7A0",
+   "1C974+1C97C",
+   "1CA9C+1CAA4",
+   "1CC78+1CC80"
+  ],
+  "jp": "ｌｆＣａｓｈＣｈｋ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02180",
+  "ptr": [
+   "1C848+1C850",
+   "1CB4C+1CB54"
+  ],
+  "jp": "ｈｄＭｏｖｅＶｒａｍＣｈｒＭｏｖｅ",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_021A4",
+  "ptr": [
+   "1D6C4+1D6CC"
+  ],
+  "jp": "ｈｄＭｏｖｅＢｔｌＶｉｓ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02F7C",
+  "ptr": [
+   "1E330+1E338"
+  ],
+  "jp": "ｔｋＰｕｔＡｓｃｉｉＫａｚｕ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02F9C",
+  "ptr": [
+   "1ED38+1ED40"
+  ],
+  "jp": "名前が不正",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02FA8",
+  "ptr": [
+   "1EE08+1EEBC"
+  ],
+  "jp": "文字列をスタックに積めません",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_02FC8",
+  "ptr": [
+   "1EFC4+1EFCC",
+   "1F040+1F048"
+  ],
+  "jp": "文字変数が不正です",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03118",
+  "ptr": [
+   "220E0+220E8"
+  ],
+  "jp": "ｂｔｔＤｅｌｅｔｅＵｎｉｔ：居ない",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0313C",
+  "ptr": [
+   "201A8+201BC",
+   "201E8+20224",
+   "201FC+20224"
+  ],
+  "jp": "ｂｔＣｈｇＴｅｘＤｉｒ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03154",
+  "ptr": [
+   "20318+20350"
+  ],
+  "jp": "ｂｔＣｈａｎｇｅＰｈａｓｅ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03170",
+  "ptr": [
+   "2229C+222B0"
+  ],
+  "jp": "ｂｔＰｈａｓｅＥｎｄ",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03188",
+  "ptr": [
+   "205A8+20628",
+   "205C4+20628"
+  ],
+  "jp": "ｂｔＲｏｔａｔｅＶｉｅｗＶ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_031A4",
+  "ptr": [
+   "20BEC+20D18",
+   "20C08+20D18"
+  ],
+  "jp": "ｂｔＺｏｏｍＶｉｅｗ",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_031CC",
+  "ptr": [
+   "231DC+231FC",
+   "23230+23250",
+   "23284+232A4",
+   "232EC+2330C",
+   "23354+23374",
+   "233A8+233C8",
+   "23410+23430",
+   "2347C+2349C",
+   "234E4+23504",
+   "2354C+2356C",
+   "235A0+235C0",
+   "23608+23628",
+   "2365C+2367C",
+   "236C4+236E4",
+   "2372C+2374C",
+   "23780+237A0",
+   "237D4+237F4",
+   "23840+23860",
+   "238A8+238C8",
+   "23910+23930"
+  ],
+  "jp": "ｂｔＳｅｔＳｔａｇｅＰａｒａｍ：多い",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_031F4",
+  "ptr": [
+   "232C4+232CC",
+   "2332C+23334",
+   "233E8+233F0",
+   "23450+23458",
+   "234BC+234C4",
+   "23524+2352C",
+   "235E0+235E8",
+   "2369C+236A4",
+   "23704+2370C",
+   "23814+2381C",
+   "23880+23888",
+   "238E8+238F0",
+   "23950+23958"
+  ],
+  "jp": "ｂｔＳｅｔＳｔａｇｅＰａｒａｍ：居ない",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03288",
+  "ptr": [
+   "2D93C+2D944"
+  ],
+  "jp": "ｂｔＣａｓｈＣｈｋ＿１",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_032A0",
+  "ptr": [
+   "24040+24048",
+   "241F4+241FC",
+   "24298+242A0",
+   "24358+24360",
+   "243FC+24404",
+   "244BC+244C4",
+   "24560+24568",
+   "251D0+251D8",
+   "26A50+26A58",
+   "26B6C+26B74",
+   "2D9E8+2D9F0"
+  ],
+  "jp": "ｂｔＣａｓｈＣｈｋ：画像が無い",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_032C0",
+  "ptr": [
+   "26D2C+26D54",
+   "27474+2747C",
+   "2932C+29354",
+   "2BB90+2BBB8"
+  ],
+  "jp": "ｂｔＲｅａｄＤａｍａｇｅ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_032DC",
+  "ptr": [
+   "24834+2483C",
+   "24AC8+24AD0",
+   "24CBC+24CC4"
+  ],
+  "jp": "ｂｔＧｅｔＭｏｖｅＶｅｃｔｏｒ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_032FC",
+  "ptr": [
+   "250B0+250B8"
+  ],
+  "jp": "ｂｔＭｏｖｅＵｎｉｔ",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03314",
+  "ptr": [
+   "26584+2658C",
+   "26594+26638"
+  ],
+  "jp": "ｌｆＢｒｅａｋＢｕｉｌｄｉｎｇ：１",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03338",
+  "ptr": [
+   "2663C+26640"
+  ],
+  "jp": "ｌｆＢｒｅａｋＢｕｉｌｄｉｎｇ：２",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0335C",
+  "ptr": [
+   "2670C+26764",
+   "26724+26764"
+  ],
+  "jp": "ｂｔＡｎｉｍＥｆｆＳａｎｄ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03378",
+  "ptr": [
+   "26BA8+26BCC"
+  ],
+  "jp": "ｂｔＢｅｆＡｎｉｍＡｔｔａｃｋ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03398",
+  "ptr": [
+   "29EF0+29EF8",
+   "29F70+29F78",
+   "2A0E4+2A0EC",
+   "2DA5C+2DA64"
+  ],
+  "jp": "ｂｔＧｅｔＤｉｒ",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_033AC",
+  "ptr": [
+   "2A1FC+2A200"
+  ],
+  "jp": "{N01}{T2}大地、気をつけてください。{br}鉄鋼烈風の名は伊達ではありません。",
+  "en": "",
+  "max": 66,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_033F0",
+  "ptr": [
+   "2A204+2A20C"
+  ],
+  "jp": "{N02}{T1}……ミ……ュ………ズ……",
+  "en": "",
+  "max": 29,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03410",
+  "ptr": [
+   "2A308+2A384",
+   "2A324+2A384"
+  ],
+  "jp": "ＡｔｔａｃｋＥｖｅｎｔ：ＭＡＰ３",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03434",
+  "ptr": [
+   "2A3DC+2A3E0"
+  ],
+  "jp": "{N41}{T1}伝説は所詮伝説。{br}我が愛機スカトバッハの力とくと見よ！",
+  "en": "",
+  "max": 58,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03470",
+  "ptr": [
+   "2A3E4+2A3EC"
+  ],
+  "jp": "{N01}{T2}誰であろうと、邪魔はさせません。",
+  "en": "",
+  "max": 37,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03498",
+  "ptr": [
+   "2A464+2A468"
+  ],
+  "jp": "{N41}{T1}伝説とは世迷いごとを……{br}現実を教えてやろう！",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_034CC",
+  "ptr": [
+   "2A46C+2A474"
+  ],
+  "jp": "{N02}{T2}ザグレウスをなめんなあ！",
+  "en": "",
+  "max": 29,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_034EC",
+  "ptr": [
+   "2A4EC+2A4F0"
+  ],
+  "jp": "{N03}{T1}ぐー……",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_034FC",
+  "ptr": [
+   "2A4F4+2A4FC"
+  ],
+  "jp": "{N01}{T2}アルテミス姉さん！{br}しっかりしてください！！",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03530",
+  "ptr": [
+   "2A574+2A578"
+  ],
+  "jp": "{N03}{T1}むにゃ……むにゃ……",
+  "en": "",
+  "max": 25,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0354C",
+  "ptr": [
+   "2A57C+2A584"
+  ],
+  "jp": "{N02}{T2}アル姉！いつまで寝てんだ！！{br}しっかりしてくれよ！",
+  "en": "",
+  "max": 54,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03584",
+  "ptr": [
+   "2A60C+2A634"
+  ],
+  "jp": "ＡｔｔａｃｋＥｖｅｎｔ：ＭＡＰ５",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_035A8",
+  "ptr": [
+   "2A68C+2A690"
+  ],
+  "jp": "{N02}{T2}ごめんよ、セレン！",
+  "en": "",
+  "max": 23,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_035C0",
+  "ptr": [
+   "2A694+2A69C",
+   "2A728+2A730",
+   "2A7BC+2A7C4"
+  ],
+  "jp": "{N05}……………",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_035D0",
+  "ptr": [
+   "2A720+2A724"
+  ],
+  "jp": "{N03}{T2}ペンテウス……セレンを守って！",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_035F4",
+  "ptr": [
+   "2A7B4+2A7B8"
+  ],
+  "jp": "{N04}{T2}……い、痛かったかな？",
+  "en": "",
+  "max": 27,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03610",
+  "ptr": [
+   "2A844+2A848"
+  ],
+  "jp": "{N45}{T1}イザユカン……彼岸ノムコウヘ……",
+  "en": "",
+  "max": 37,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03638",
+  "ptr": [
+   "2A84C+2A854"
+  ],
+  "jp": "{N06}笑止……{br}誰であろうと、今の私達を止める事はできません！",
+  "en": "",
+  "max": 58,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03674",
+  "ptr": [
+   "2A8D4+2A8D8"
+  ],
+  "jp": "{N45}{T1}ヨクキタ……ヨクゾキタ……{br}知リ……絶望ヘト向カウガヨイ………",
+  "en": "",
+  "max": 66,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_036B8",
+  "ptr": [
+   "2A8DC+2A8E4"
+  ],
+  "jp": "{N01}{T2}！？",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_036C4",
+  "ptr": [
+   "2A964+2A968"
+  ],
+  "jp": "{N01}{T2}お願いです！退いてください！！",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_036E8",
+  "ptr": [
+   "2A96C+2A974"
+  ],
+  "jp": "{N48}退くほどの技量ならば、戦場へ赴きはせぬわ！",
+  "en": "",
+  "max": 45,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03718",
+  "ptr": [
+   "2AA48+2AA4C"
+  ],
+  "jp": "{N02}{T2}悪いけど時間がないんでね。{br}ちゃっちゃと終わらせてもらうよ！",
+  "en": "",
+  "max": 64,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0375C",
+  "ptr": [
+   "2AA50+2AA58"
+  ],
+  "jp": "{N48}笑止！うぬらはここで消えるのだ！！",
+  "en": "",
+  "max": 37,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03784",
+  "ptr": [
+   "2AB2C+2AB30"
+  ],
+  "jp": "{N03}{T2}数で戦いの優劣は決まるわけではありません。",
+  "en": "",
+  "max": 47,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_037B4",
+  "ptr": [
+   "2AB34+2AB3C"
+  ],
+  "jp": "{N47}要はぁ、勝てば良いんだろぉぉ？",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_037D8",
+  "ptr": [
+   "2AC10+2AC14"
+  ],
+  "jp": "{N04}{T2}オルフェウス、みんなやっつけちゃえー！",
+  "en": "",
+  "max": 43,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03804",
+  "ptr": [
+   "2AC18+2AC20"
+  ],
+  "jp": "{N47}いちいちぃ、うるさいんだよぉぉ！",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03828",
+  "ptr": [
+   "2ACF4+2ACF8"
+  ],
+  "jp": "{N05}{T2}コンディション、オールグリーン！{br}行くよペンテウス！！",
+  "en": "",
+  "max": 58,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03864",
+  "ptr": [
+   "2ACFC+2AD04"
+  ],
+  "jp": "{N46}鉄鋼羅漢ペンテウスか……{br}面白い、相手にとって不足はない。",
+  "en": "",
+  "max": 60,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_038A4",
+  "ptr": [
+   "2ADD4+2ADD8"
+  ],
+  "jp": "{N06}{T2}アクタイオン……私に力を……",
+  "en": "",
+  "max": 33,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_038C8",
+  "ptr": [
+   "2ADDC+2ADE4"
+  ],
+  "jp": "{N46}プライデリ、参る！！",
+  "en": "",
+  "max": 23,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_038E0",
+  "ptr": [
+   "2DB60+2DB68"
+  ],
+  "jp": "ｂｔｔＳｅｔＴａｒｇｅｔＦｌａｇＢｕｉｌｄｉｎｇ",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03914",
+  "ptr": [
+   "2DC08+2DC10"
+  ],
+  "jp": "ｂｔｔＭｏｖｅＵｎｉｔＡｕｔｏ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03E50",
+  "ptr": [
+   "2DCD4+2DCDC"
+  ],
+  "jp": "ｔｔＰｒｉｎｔＮｏ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03E64",
+  "ptr": [
+   "2DE14+2DED4"
+  ],
+  "jp": "ｂｔＰｒｉｎｔＮｏ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03E78",
+  "ptr": [
+   "2E34C+2E3A4"
+  ],
+  "jp": "ｂｔＰｕｔＵｎｉｔＤａｔａ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03E94",
+  "ptr": [
+   "2E7D0+2E7D8"
+  ],
+  "jp": "ｂｔＩｎＵｎｉｔＤａｔａ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03EB0",
+  "ptr": [
+   "2EA04+2EA0C"
+  ],
+  "jp": "ｂｔＯｕｔＵｎｉｔＤａｔａ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03ECC",
+  "ptr": [
+   "2EB70+2EB78"
+  ],
+  "jp": "ｌｆＰｕｔＵＤａｔａＳＯｎｅ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03EEC",
+  "ptr": [
+   "30028+30164",
+   "30038+30164"
+  ],
+  "jp": "ｌｆＰｕｔＡｔｔａｃｋＭｅｎｕＯｎｅ",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03F14",
+  "ptr": [
+   "308D0+308D8"
+  ],
+  "jp": "ｂｔＰｕｔＡｔｔａｃｋＳｔｔ：ａｔ＿ｎｏ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03F40",
+  "ptr": [
+   "31698+31754"
+  ],
+  "jp": "ｂｔＰｕｔＨｅｌｐ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03F74",
+  "ptr": [
+   "31E28+31ECC",
+   "31E3C+31ECC"
+  ],
+  "jp": "ｂｔＧｅｔＬｏｓｓＭｏｖｅＶａｌ",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03F98",
+  "ptr": [
+   "32864+3286C",
+   "328E4+328EC",
+   "32A84+32A8C",
+   "32B04+32B0C",
+   "336F0+336F8"
+  ],
+  "jp": "ｂｔＧｅｔＲａｎｇｅＮｏ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03FB4",
+  "ptr": [
+   "327E8+327F0"
+  ],
+  "jp": "ｂｔＳｅｔＲａｎｇｅ１Ｂｉｔ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03FD4",
+  "ptr": [
+   "32A08+32A10"
+  ],
+  "jp": "ｂｔＳｅｔＲａｎｇｅ２Ｂｉｔ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_03FF4",
+  "ptr": [
+   "33080+33088",
+   "33104+3310C",
+   "331B4+331BC",
+   "33230+33238"
+  ],
+  "jp": "ｂｔＧｅｔＲａｎｇｅＳｉｒｃｌｅＮｏ",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0401C",
+  "ptr": [
+   "333FC+33418"
+  ],
+  "jp": "ｂｔＳｅｔＲａｎｇｅＳＢｉｔＳｐｅｃｉａｌ",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04048",
+  "ptr": [
+   "33768+33770"
+  ],
+  "jp": "ｂｔＳｅｔＲａｎｇｅＳＢｉｔ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_041DC",
+  "ptr": [
+   "33C40+33C48"
+  ],
+  "jp": "ｔｔＰｌａｙｅｒＡｔｔａｃｋＵｎｉｔ",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04204",
+  "ptr": [
+   "341CC+341D4"
+  ],
+  "jp": "ｔｔＡｔｔａｃｋＭｅｎｕ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04220",
+  "ptr": [
+   "34C00+34C08"
+  ],
+  "jp": "{T2}お願いルーン、",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04234",
+  "ptr": [
+   "34C0C+34C14"
+  ],
+  "jp": "少しの間だけ辛抱して……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04250",
+  "ptr": [
+   "34C3C+34C44"
+  ],
+  "jp": "{T1}るるるるる～、ふーっっ！！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04270",
+  "ptr": [
+   "34C68+34C70",
+   "36704+3670C"
+  ],
+  "jp": "{T2}みんな早く……！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04284",
+  "ptr": [
+   "34C74+34C7C",
+   "36710+36718"
+  ],
+  "jp": "ドルガイヤーだけでは長く持ちません！！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_042AC",
+  "ptr": [
+   "34CF4+34CFC"
+  ],
+  "jp": "{T2}ルーン！しっかりして！！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_042C8",
+  "ptr": [
+   "34D24+34D2C"
+  ],
+  "jp": "{T1}るー……るるる……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_042E0",
+  "ptr": [
+   "34D50+34D58"
+  ],
+  "jp": "{T2}今すぐ私がそっちに……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_042FC",
+  "ptr": [
+   "34DDC+34DE4"
+  ],
+  "jp": "きゃっ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04308",
+  "ptr": [
+   "34E0C+34E14"
+  ],
+  "jp": "こんなムチャクチャに暴れられちゃ、",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0432C",
+  "ptr": [
+   "34E18+34E20"
+  ],
+  "jp": "コクピットに近づくなんて無理だぜ！！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04354",
+  "ptr": [
+   "34E50+34E58"
+  ],
+  "jp": "{T0}ディアナ！アル姉さん！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04370",
+  "ptr": [
+   "34E5C+34E64"
+  ],
+  "jp": "一瞬でいいの、オルフェウスの動きを止めて！！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_043A0",
+  "ptr": [
+   "34F8C+34FC8",
+   "34FA0+34FC8"
+  ],
+  "jp": "ｌｆＳｅｔＵｎｉｔＤｉｒ２",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_043BC",
+  "ptr": [
+   "35AA0+35AA8",
+   "36C74+36C7C"
+  ],
+  "jp": "ｂｔＧｅｔＡｃｔＭｅｎｕＩｎｆｏ",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_043E0",
+  "ptr": [
+   "355B4+355BC"
+  ],
+  "jp": "ｌｆＡｃｔＭｅｎｕ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_043F4",
+  "ptr": [
+   "360E8+360F0"
+  ],
+  "jp": "バイブレーション　ＯＮ／ＯＦＦ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "options",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04414",
+  "ptr": [
+   "360F4+360FC"
+  ],
+  "jp": "技ムービー　　　　ＯＮ／ＯＦＦ",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "options",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04434",
+  "ptr": [
+   "36100+36108"
+  ],
+  "jp": "ＥＸＩＴ",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "options",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04440",
+  "ptr": [
+   "363E0+363F4"
+  ],
+  "jp": "ｔｔＳｅａｒｃｈＵｎｉｔ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_044D4",
+  "ptr": [
+   "36F60+36F68",
+   "377F4+377FC"
+  ],
+  "jp": "ｌｆＭｏｖｅＮｅａｒｅｓｔＰｏｓＳｈｏｗ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04500",
+  "ptr": [
+   "370EC+37170",
+   "37108+37170",
+   "371C8+37250",
+   "371E4+37250"
+  ],
+  "jp": "ｂｔＣｏｍｐＣｈａｎｇｅＶｉｅｗ",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04524",
+  "ptr": [],
+  "jp": "ｂｔＣｏｍｐＺｏｏｍＶｉｅｗ",
+  "en": "",
+  "max": 28,
+  "fixed": true,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "No direct pointer found. Keep in place until proven relocatable."
+ },
+ {
+  "id": "exe_04544",
+  "ptr": [
+   "37314+3731C"
+  ],
+  "jp": "ｂｔＳｅｌｅｃｔＴａｒｇｅｔ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04564",
+  "ptr": [
+   "3823C+38260"
+  ],
+  "jp": "ｌｆＣｏｍｐＰｅｎ",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04578",
+  "ptr": [
+   "37FBC+37FC4"
+  ],
+  "jp": "{T1}るるるるる～、ふーっっ！！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_04598",
+  "ptr": [
+   "382A4+382AC"
+  ],
+  "jp": "ｂｔＣｏｍｐＭａｉｎ：ＤＯＲ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_045B8",
+  "ptr": [
+   "382B0+382B8"
+  ],
+  "jp": "ｂｔＣｏｍｐＭａｉｎ：ＤＲＡ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_045D8",
+  "ptr": [
+   "382BC+382C0"
+  ],
+  "jp": "ｂｔＣｏｍｐＭａｉｎ：？？？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B44",
+  "ptr": [
+   "7780+7788"
+  ],
+  "jp": "ＶＩＳ",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B4C",
+  "ptr": [
+   "BA68+BA6C"
+  ],
+  "jp": "{N99}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63B70",
+  "ptr": [
+   "10F5C+10F64",
+   "1184C+11854",
+   "11E00+11E08",
+   "11F40+11F48"
+  ],
+  "jp": "{N99}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63B74",
+  "ptr": [
+   "FB80+FB88",
+   "10190+10198",
+   "104D4+104DC",
+   "10FDC+10FE4",
+   "110D0+110D8",
+   "11E60+11E68"
+  ],
+  "jp": "はい",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B7C",
+  "ptr": [
+   "FB8C+FB94",
+   "1019C+101A4",
+   "104E0+104E8",
+   "10FE8+10FF0",
+   "110DC+110E4",
+   "11E6C+11E74"
+  ],
+  "jp": "いいえ",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B84",
+  "ptr": [
+   "F384+F38C",
+   "F468+F470",
+   "F54C+F554",
+   "F630+F638"
+  ],
+  "jp": "０",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B88",
+  "ptr": [
+   "F390+F398",
+   "F474+F47C",
+   "F558+F560",
+   "F63C+F644"
+  ],
+  "jp": "１",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B8C",
+  "ptr": [
+   "F39C+F3A4",
+   "F480+F488",
+   "F564+F56C",
+   "F648+F650"
+  ],
+  "jp": "２",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B90",
+  "ptr": [
+   "F3A8+F3B0",
+   "F48C+F494",
+   "F570+F578",
+   "F654+F65C"
+  ],
+  "jp": "３",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B94",
+  "ptr": [
+   "F3B4+F3BC",
+   "F498+F4A0",
+   "F57C+F584",
+   "F660+F668"
+  ],
+  "jp": "４",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B98",
+  "ptr": [
+   "F3C0+F3C8",
+   "F4A4+F4AC",
+   "F588+F590",
+   "F66C+F674"
+  ],
+  "jp": "５",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63B9C",
+  "ptr": [
+   "F3CC+F3D4",
+   "F4B0+F4B8",
+   "F594+F59C",
+   "F678+F680"
+  ],
+  "jp": "６",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BA0",
+  "ptr": [
+   "F3D8+F3E0",
+   "F4BC+F4C4",
+   "F5A0+F5A8",
+   "F684+F68C"
+  ],
+  "jp": "７",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BA4",
+  "ptr": [
+   "F3E4+F3EC",
+   "F4C8+F4D0",
+   "F5AC+F5B4",
+   "F690+F698"
+  ],
+  "jp": "８",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BA8",
+  "ptr": [
+   "F3F0+F3F8",
+   "F4D4+F4DC",
+   "F5B8+F5C0",
+   "F69C+F6A4"
+  ],
+  "jp": "９",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BB0",
+  "ptr": [
+   "F4FC+F504"
+  ],
+  "jp": "：",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BB4",
+  "ptr": [
+   "F6C4+F6CC"
+  ],
+  "jp": "　",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BB8",
+  "ptr": [
+   "F870+F878"
+  ],
+  "jp": "２話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BC0",
+  "ptr": [
+   "F88C+F894"
+  ],
+  "jp": "３話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BC8",
+  "ptr": [
+   "F8A8+F8B0"
+  ],
+  "jp": "４話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BD0",
+  "ptr": [
+   "F8C8+F8D0"
+  ],
+  "jp": "５話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BD8",
+  "ptr": [
+   "F8E4+F8EC"
+  ],
+  "jp": "６話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BE0",
+  "ptr": [
+   "F900+F908"
+  ],
+  "jp": "７話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BE8",
+  "ptr": [
+   "F920+F928"
+  ],
+  "jp": "８話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BF0",
+  "ptr": [
+   "F92C+F934"
+  ],
+  "jp": "体育祭",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63BF8",
+  "ptr": [
+   "F93C+F944"
+  ],
+  "jp": "９話",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63C00",
+  "ptr": [
+   "F990+F998"
+  ],
+  "jp": "１０話",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63C08",
+  "ptr": [
+   "FA0C+FA5C",
+   "FCA8+FCD0"
+  ],
+  "jp": "なし",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63C10",
+  "ptr": [
+   "FAEC+FAF4"
+  ],
+  "jp": "やめる",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "card",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63C18",
+  "ptr": [
+   "1022C+103F8",
+   "114C0+114C4",
+   "11C24+11C28"
+  ],
+  "jp": "{reset}",
+  "en": "",
+  "max": 1,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CAC",
+  "ptr": [
+   "1E148+1E150",
+   "1E1BC+1E1C4",
+   "1E230+1E238",
+   "1E2A4+1E2AC",
+   "1E318+1E320"
+  ],
+  "jp": "数が変",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_63CB4",
+  "ptr": [
+   "22680+22684"
+  ],
+  "jp": "{N99}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CB8",
+  "ptr": [
+   "23D58+23D60"
+  ],
+  "jp": "{N99}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CC0",
+  "ptr": [
+   "34BEC+34BF4",
+   "34CE0+34CE8",
+   "366F8+36700"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CC4",
+  "ptr": [
+   "34C30+34C38",
+   "34D18+34D20"
+  ],
+  "jp": "{N04}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CC8",
+  "ptr": [
+   "34E00+34E08"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CCC",
+  "ptr": [
+   "37FB0+37FB8"
+  ],
+  "jp": "{N04}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CEC",
+  "ptr": [
+   "38C60+38C68"
+  ],
+  "jp": "{N99}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CF8",
+  "ptr": [
+   "39678+3969C"
+  ],
+  "jp": "{T0}",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63CFC",
+  "ptr": [
+   "396A0+396A8"
+  ],
+  "jp": "{T1}",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D00",
+  "ptr": [
+   "3968C+396AC"
+  ],
+  "jp": "{T2}",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D04",
+  "ptr": [
+   "396F8+39700",
+   "39830+39838"
+  ],
+  "jp": "{N99}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D08",
+  "ptr": [
+   "3972C+39734"
+  ],
+  "jp": "{N19}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D0C",
+  "ptr": [
+   "39760+39768"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D10",
+  "ptr": [
+   "39794+3979C"
+  ],
+  "jp": "{N07}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D14",
+  "ptr": [
+   "397C8+397D0"
+  ],
+  "jp": "{N08}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D18",
+  "ptr": [
+   "397FC+39804"
+  ],
+  "jp": "{N09}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D1C",
+  "ptr": [
+   "39864+3986C"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D20",
+  "ptr": [
+   "39898+398A0"
+  ],
+  "jp": "{N02}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D24",
+  "ptr": [
+   "398CC+398D4"
+  ],
+  "jp": "{N03}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D28",
+  "ptr": [
+   "39900+39908"
+  ],
+  "jp": "{N04}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D2C",
+  "ptr": [
+   "39934+3993C"
+  ],
+  "jp": "{N05}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D30",
+  "ptr": [
+   "39968+39970"
+  ],
+  "jp": "{N06}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D34",
+  "ptr": [
+   "3999C+399A4"
+  ],
+  "jp": "{N15}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D38",
+  "ptr": [
+   "399D0+399D8"
+  ],
+  "jp": "{N18}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D3C",
+  "ptr": [
+   "39A04+39A0C"
+  ],
+  "jp": "{N10}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D40",
+  "ptr": [
+   "39A38+39A40"
+  ],
+  "jp": "{N11}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D44",
+  "ptr": [
+   "39A6C+39A74"
+  ],
+  "jp": "{N12}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D48",
+  "ptr": [
+   "39AA0+39AA8"
+  ],
+  "jp": "{N13}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D4C",
+  "ptr": [
+   "39AD4+39ADC"
+  ],
+  "jp": "{N14}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D50",
+  "ptr": [
+   "39B08+39B10"
+  ],
+  "jp": "{N16}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D54",
+  "ptr": [
+   "39B3C+39B44"
+  ],
+  "jp": "{N17}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D58",
+  "ptr": [
+   "39B70+39B78"
+  ],
+  "jp": "{N20}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D5C",
+  "ptr": [
+   "39BA4+39BAC"
+  ],
+  "jp": "{N21}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D60",
+  "ptr": [
+   "39BD8+39BE0"
+  ],
+  "jp": "{N22}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D64",
+  "ptr": [
+   "39C0C+39C14"
+  ],
+  "jp": "{N23}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D68",
+  "ptr": [
+   "39C40+39C48"
+  ],
+  "jp": "{N24}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D6C",
+  "ptr": [
+   "39C74+39C7C"
+  ],
+  "jp": "{N25}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D70",
+  "ptr": [
+   "39CA8+39CB0"
+  ],
+  "jp": "{N26}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D74",
+  "ptr": [
+   "39CDC+39CE4"
+  ],
+  "jp": "{N27}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D78",
+  "ptr": [
+   "39D10+39D18"
+  ],
+  "jp": "{N28}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D7C",
+  "ptr": [
+   "39D44+39D4C"
+  ],
+  "jp": "{N29}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D80",
+  "ptr": [
+   "39D78+39D80"
+  ],
+  "jp": "{N30}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D84",
+  "ptr": [
+   "39DAC+39DB4"
+  ],
+  "jp": "{N31}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D88",
+  "ptr": [
+   "39DE0+39DE8"
+  ],
+  "jp": "{N32}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D8C",
+  "ptr": [
+   "39E14+39E1C"
+  ],
+  "jp": "{N33}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D90",
+  "ptr": [
+   "39E48+39E50"
+  ],
+  "jp": "{N34}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D94",
+  "ptr": [
+   "39E7C+39E84"
+  ],
+  "jp": "{N35}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D98",
+  "ptr": [
+   "39EB0+39EB8"
+  ],
+  "jp": "{N36}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63D9C",
+  "ptr": [
+   "39EE4+39EEC"
+  ],
+  "jp": "{N37}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DA0",
+  "ptr": [
+   "39F18+39F20"
+  ],
+  "jp": "{N38}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DA4",
+  "ptr": [
+   "39F4C+39F54"
+  ],
+  "jp": "{N39}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DA8",
+  "ptr": [
+   "39F80+39F88"
+  ],
+  "jp": "{N40}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DAC",
+  "ptr": [
+   "39FB4+39FBC"
+  ],
+  "jp": "{N41}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DB0",
+  "ptr": [
+   "39FE8+39FF0"
+  ],
+  "jp": "{N42}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DB4",
+  "ptr": [
+   "3A01C+3A024"
+  ],
+  "jp": "{N43}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DB8",
+  "ptr": [
+   "3A050+3A058"
+  ],
+  "jp": "{N44}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DBC",
+  "ptr": [
+   "3A084+3A08C"
+  ],
+  "jp": "{N50}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DC0",
+  "ptr": [
+   "3A0B8+3A0C0"
+  ],
+  "jp": "{N45}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DC4",
+  "ptr": [
+   "3A0EC+3A0F4"
+  ],
+  "jp": "{N46}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DC8",
+  "ptr": [
+   "3A120+3A128"
+  ],
+  "jp": "{N47}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DCC",
+  "ptr": [
+   "3A154+3A15C"
+  ],
+  "jp": "{N48}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "exe_63DD0",
+  "ptr": [
+   "3A188+3A190"
+  ],
+  "jp": "{N49}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ }
+]

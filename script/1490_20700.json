@@ -1,0 +1,241 @@
+[
+ {
+  "id": "1490_20700_00004",
+  "ptr": [
+   "210+214"
+  ],
+  "jp": "ｔａｌｋ２０７００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1490_20700_00018",
+  "ptr": [
+   "36C+370"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1490_20700_00024",
+  "ptr": [
+   "38C+390",
+   "44C+450",
+   "588+58C",
+   "63C+640"
+  ],
+  "jp": "{N13}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1490_20700_00028",
+  "ptr": [
+   "39C+3A0"
+  ],
+  "jp": "{T2}手筈通り頼むぜ。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_0003C",
+  "ptr": [
+   "3EC+3F0",
+   "4AC+4B0"
+  ],
+  "jp": "{N50}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1490_20700_00040",
+  "ptr": [
+   "3FC+400"
+  ],
+  "jp": "他でも無いワンマンアーミー・ウラニアの頼みだ。{br}安易に断わるわけにもいくまい？",
+  "en": "",
+  "max": 77,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_00090",
+  "ptr": [
+   "45C+460"
+  ],
+  "jp": "{T2}ふっ、頼もしい事だ……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_000AC",
+  "ptr": [
+   "4BC+4C0"
+  ],
+  "jp": "まあ任せておけ。{br}この『塔』の軍団にな！",
+  "en": "",
+  "max": 39,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_000D4",
+  "ptr": [
+   "598+59C"
+  ],
+  "jp": "{T2}一応はお前も貴重な戦力だ。{br}しっかり頼むぜアクタイオン！",
+  "en": "",
+  "max": 57,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_00110",
+  "ptr": [
+   "5DC+5E0",
+   "8B0+8B4"
+  ],
+  "jp": "{N06}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1490_20700_00114",
+  "ptr": [
+   "5EC+5F0"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_00120",
+  "ptr": [
+   "64C+650"
+  ],
+  "jp": "{T2}ちっ愛想の悪いお嬢さんだ……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_00140",
+  "ptr": [
+   "8C0+8C4"
+  ],
+  "jp": "{T1}フォイゾン減少値……大………",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_00160",
+  "ptr": [
+   "8D0+8D4"
+  ],
+  "jp": "戦闘力８０％低下……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_00178",
+  "ptr": [
+   "950+954"
+  ],
+  "jp": "{N03}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1490_20700_0017C",
+  "ptr": [
+   "960+964"
+  ],
+  "jp": "これで暫らくは動きを止める筈です。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_001A0",
+  "ptr": [
+   "970+974"
+  ],
+  "jp": "さ、アクタイオンが再び動き出す前に！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1490_20700_001C8",
+  "ptr": [
+   "9D4+9D8"
+  ],
+  "jp": "ｌｉｎｅ２０７００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

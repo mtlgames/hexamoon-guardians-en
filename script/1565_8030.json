@@ -1,0 +1,1385 @@
+[
+ {
+  "id": "1565_8030_00004",
+  "ptr": [
+   "D48+D4C"
+  ],
+  "jp": "ＴＡＬＫ０８０３０",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1565_8030_00018",
+  "ptr": [
+   "EA8+EAC"
+  ],
+  "jp": "まさか向こうから乗り込んで来るとはな！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00040",
+  "ptr": [
+   "EC0+EC4"
+  ],
+  "jp": "ヤヌスゲートの制御が叶わぬのを逆手に取ったか！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00070",
+  "ptr": [
+   "ED8+EDC"
+  ],
+  "jp": "急げ！ゲート周辺の防備を固めるんだ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00098",
+  "ptr": [
+   "F48+F4C"
+  ],
+  "jp": "フッ……来たか……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_000AC",
+  "ptr": [
+   "F7C+F80"
+  ],
+  "jp": "……大した落ち着きようだな、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_000CC",
+  "ptr": [
+   "F94+F98"
+  ],
+  "jp": "全ておまえの計算の内というわけか？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_000F0",
+  "ptr": [
+   "FC8+FCC",
+   "18A0+18A4"
+  ],
+  "jp": "……うん？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_000FC",
+  "ptr": [
+   "FFC+1000"
+  ],
+  "jp": "……おまえは？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0010C",
+  "ptr": [
+   "1030+1034"
+  ],
+  "jp": "久しぶりだなシン……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00124",
+  "ptr": [
+   "1048+104C"
+  ],
+  "jp": "４年……いや５年ぶりか？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00140",
+  "ptr": [
+   "109C+10A0"
+  ],
+  "jp": "……ウラニア……なぜここにいる？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00164",
+  "ptr": [
+   "10B4+10B8"
+  ],
+  "jp": "一騎当千のワンマンアーミーも地に落ちたものよ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00194",
+  "ptr": [
+   "10CC+10D0"
+  ],
+  "jp": "敵の首級も上げず、おめおめ舞い戻るとはな。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_001C0",
+  "ptr": [
+   "1100+1104"
+  ],
+  "jp": "ああ、俺もヤキが回ったもんだぜ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_001E4",
+  "ptr": [
+   "1118+111C"
+  ],
+  "jp": "貴様の真意が見抜けんとはな……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00204",
+  "ptr": [
+   "1130+1134"
+  ],
+  "jp": "それを見極めるまでは……死んでも死に切れんのさ。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00238",
+  "ptr": [
+   "1164+1168"
+  ],
+  "jp": "……何？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00244",
+  "ptr": [
+   "1198+119C"
+  ],
+  "jp": "随分と回りくどいことをしたもんだ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00268",
+  "ptr": [
+   "11B0+11B4"
+  ],
+  "jp": "貴様はガーディアンを手に入れる気などなかった。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00298",
+  "ptr": [
+   "11C8+11CC"
+  ],
+  "jp": "いっそ敵にくれてやっても良かった。そうだな？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_002C8",
+  "ptr": [
+   "11FC+1200"
+  ],
+  "jp": "……ほう。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_002D4",
+  "ptr": [
+   "1230+1234"
+  ],
+  "jp": "アブセント・ハート……あんなものを使うとは。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00304",
+  "ptr": [
+   "1248+124C"
+  ],
+  "jp": "あの呪縛がある限り、いずれ全てはお前の物。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00330",
+  "ptr": [
+   "1260+1264"
+  ],
+  "jp": "俺達はいいように踊らされていたわけだ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00358",
+  "ptr": [
+   "1294+1298"
+  ],
+  "jp": "……だから何だ？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0036C",
+  "ptr": [
+   "12C8+12CC"
+  ],
+  "jp": "それは構わん。戦争とはそういうものだ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00394",
+  "ptr": [
+   "12E0+12E4"
+  ],
+  "jp": "……だが知っていたのか？その相手が誰なのか！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_003C4",
+  "ptr": [
+   "12F8+12FC"
+  ],
+  "jp": "お前は知っていてあの邪悪な呪いをかけたのか！？",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_003F4",
+  "ptr": [
+   "132C+1330"
+  ],
+  "jp": "フッ、何を言い出すかと思えば……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00418",
+  "ptr": [
+   "1360+1364"
+  ],
+  "jp": "昔の貴様はそんな真似をする男ではなかった！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00444",
+  "ptr": [
+   "1378+137C"
+  ],
+  "jp": "何故変わった？何のための心変わりだ！？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0046C",
+  "ptr": [
+   "13AC+13B0"
+  ],
+  "jp": "そうか、おまえだったのだな？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0048C",
+  "ptr": [
+   "13C4+13C8"
+  ],
+  "jp": "イシュタルにいらぬ入れ知恵をしたのは……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_004B8",
+  "ptr": [
+   "13F8+13FC"
+  ],
+  "jp": "ヘキサムーンはもうおまえの手の内だ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_004E0",
+  "ptr": [
+   "1410+1414"
+  ],
+  "jp": "ロスト・ガーディアンの力を手に入れて、",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00508",
+  "ptr": [
+   "1428+142C"
+  ],
+  "jp": "これ以上何を望む？何を求める！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0052C",
+  "ptr": [
+   "1450+1454",
+   "1CF0+1CF4",
+   "1D70+1D74",
+   "1F38+1F3C",
+   "20DC+20E0"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00538",
+  "ptr": [
+   "1484+1488"
+  ],
+  "jp": "貴様に近づけば何かわかるかもしれん。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00560",
+  "ptr": [
+   "149C+14A0"
+  ],
+  "jp": "そう思って軍に入ったが、無駄骨だったな。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0058C",
+  "ptr": [
+   "14D0+14D4"
+  ],
+  "jp": "シン！今ここで答えてもらおう！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_005AC",
+  "ptr": [
+   "14E8+14EC"
+  ],
+  "jp": "貴様の……本当の狙いを！！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_005C8",
+  "ptr": [
+   "151C+1520"
+  ],
+  "jp": "……それを知ってどうする？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_005E4",
+  "ptr": [
+   "1550+1554"
+  ],
+  "jp": "……答え如何では……斬る！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00600",
+  "ptr": [
+   "1598+159C"
+  ],
+  "jp": "ほぉ……私の邪魔をしようというのか？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00628",
+  "ptr": [
+   "15CC+15D0"
+  ],
+  "jp": "新兵時代、訓練中に貴様に受けたこの傷……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00654",
+  "ptr": [
+   "15E4+15E8"
+  ],
+  "jp": "この場で返しておくのも悪くない……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00678",
+  "ptr": [
+   "1618+161C"
+  ],
+  "jp": "フッ、おもしろい……私の邪魔をする者は",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_006A0",
+  "ptr": [
+   "1630+1634"
+  ],
+  "jp": "何者だろうと………容赦はせん！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_006C0",
+  "ptr": [
+   "16A4+16A8"
+  ],
+  "jp": "う！",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_006C8",
+  "ptr": [
+   "16D8+16DC"
+  ],
+  "jp": "うおっ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_006D4",
+  "ptr": [
+   "170C+1710"
+  ],
+  "jp": "……くぅぅ！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_006E4",
+  "ptr": [
+   "1740+1744"
+  ],
+  "jp": "ほぉ、両断したつもりだったが……やるな。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00710",
+  "ptr": [
+   "1758+175C"
+  ],
+  "jp": "じっとしていろ、今度は楽に殺してやる。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00738",
+  "ptr": [
+   "178C+1790"
+  ],
+  "jp": "シ……シン！貴様ぁ！！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00750",
+  "ptr": [
+   "17C0+17C4"
+  ],
+  "jp": "……心変わりと言ったな？ウラニア。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00774",
+  "ptr": [
+   "17D8+17DC"
+  ],
+  "jp": "違う……心変わりなどではない……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00798",
+  "ptr": [
+   "17F0+17F4"
+  ],
+  "jp": "生まれ変わったのだよ……私は……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_007BC",
+  "ptr": [
+   "1824+1828"
+  ],
+  "jp": "……ちぃ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_007C8",
+  "ptr": [
+   "18D4+18D8"
+  ],
+  "jp": "フッ、まぁいい……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_007DC",
+  "ptr": [
+   "1908+190C"
+  ],
+  "jp": "イシュタルを呼べ！……出迎えだ！行くぞ！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00808",
+  "ptr": [
+   "1964+1968"
+  ],
+  "jp": "う……うぅ！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00818",
+  "ptr": [
+   "1998+199C"
+  ],
+  "jp": "……くっ！……シンの名を語る偽物かとも",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00840",
+  "ptr": [
+   "19B0+19B4"
+  ],
+  "jp": "思ったが……あの太刀筋は間違いなくシン！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0086C",
+  "ptr": [
+   "19C8+19CC"
+  ],
+  "jp": "では……ではやはり！！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00884",
+  "ptr": [
+   "19FC+1A00"
+  ],
+  "jp": "どうしたシン！何がおまえを変えた！？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_008AC",
+  "ptr": [
+   "1AE0+1AE4"
+  ],
+  "jp": "い、いかん……あの２人を戦わせては……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_008D4",
+  "ptr": [
+   "1AF8+1AFC"
+  ],
+  "jp": "あの２人に殺し合いをさせてはいかん！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_008FC",
+  "ptr": [
+   "1B2C+1B30"
+  ],
+  "jp": "……そ、そうなる前に……俺の手で……シンを！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0092C",
+  "ptr": [
+   "1BB4+1BB8"
+  ],
+  "jp": "シン様！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00938",
+  "ptr": [
+   "1C30+1C34"
+  ],
+  "jp": "何だ？イシュタル。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0094C",
+  "ptr": [
+   "1CC8+1CCC"
+  ],
+  "jp": "は、はい……あ、あの……！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00968",
+  "ptr": [
+   "1D30+1D34"
+  ],
+  "jp": "あの……",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00974",
+  "ptr": [
+   "1D48+1D4C"
+  ],
+  "jp": "何でもありません……お気を付けて……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_0099C",
+  "ptr": [
+   "1DB0+1DB4"
+  ],
+  "jp": "あ！シ、シン様！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_009B0",
+  "ptr": [
+   "1DF0+1DF4"
+  ],
+  "jp": "こ……これを！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_009C0",
+  "ptr": [
+   "1E94+1E98"
+  ],
+  "jp": "……？",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_009C8",
+  "ptr": [
+   "1EC8+1ECC"
+  ],
+  "jp": "……昔、シン様が私に下さったお守りです……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_009F4",
+  "ptr": [
+   "1EE0+1EE4"
+  ],
+  "jp": "シン様の一族に代々伝わる物とか……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00A18",
+  "ptr": [
+   "1F78+1F7C"
+  ],
+  "jp": "……これをお返しします。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00A34",
+  "ptr": [
+   "1F90+1F94"
+  ],
+  "jp": "ご家族の魂が……シン様をお守りしますように……",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00A64",
+  "ptr": [
+   "1FDC+1FE0"
+  ],
+  "jp": "どんなことをしても……私があなたをお守りします。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00A98",
+  "ptr": [
+   "1FF4+1FF8"
+  ],
+  "jp": "あなたを守ること……それが私の仕事です。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00AC4",
+  "ptr": [
+   "213C+2140"
+  ],
+  "jp": "………うっ！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00AD4",
+  "ptr": [
+   "2190+2194"
+  ],
+  "jp": "くぅっ！……出るぞ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00AEC",
+  "ptr": [
+   "2300+2304"
+  ],
+  "jp": "もうすぐです！大地！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B04",
+  "ptr": [
+   "2318+231C"
+  ],
+  "jp": "もうすぐヤヌスゲートを抜けます！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B28",
+  "ptr": [
+   "234C+2350"
+  ],
+  "jp": "よっしゃ！このまま突っ込むぞ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B48",
+  "ptr": [
+   "2380+2384"
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B50",
+  "ptr": [
+   "246C+2470"
+  ],
+  "jp": "これが……ヘキサムーン！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B6C",
+  "ptr": [
+   "24A0+24A4"
+  ],
+  "jp": "大地！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B74",
+  "ptr": [
+   "24D4+24D8"
+  ],
+  "jp": "ん！",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B7C",
+  "ptr": [
+   "2528+252C"
+  ],
+  "jp": "おうおう、いるわいるわ、",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00B98",
+  "ptr": [
+   "2540+2544"
+  ],
+  "jp": "盛大なお出迎えだぜ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00BB0",
+  "ptr": [
+   "2580+2584"
+  ],
+  "jp": "あれは、モーガン・ル・フェイ！それに……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00BDC",
+  "ptr": [
+   "2598+259C"
+  ],
+  "jp": "それにレオ・ド・グランス！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00BF8",
+  "ptr": [
+   "25CC+25D0"
+  ],
+  "jp": "クロスロード鉄鋼兵団の指揮官イシュタル！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00C24",
+  "ptr": [
+   "25E4+25E8"
+  ],
+  "jp": "それに……反逆王シンの専用機です！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00C48",
+  "ptr": [
+   "2618+261C"
+  ],
+  "jp": "いきなり大将のお出ましか……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00C68",
+  "ptr": [
+   "2630+2634"
+  ],
+  "jp": "奴ら本気だね！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00C78",
+  "ptr": [
+   "2664+2668"
+  ],
+  "jp": "ムッチのお弁当……食べてるヒマなさそうだね！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00CA8",
+  "ptr": [
+   "2698+269C"
+  ],
+  "jp": "数が多ければいいってモンでもないのよね！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00CD4",
+  "ptr": [
+   "26CC+26D0"
+  ],
+  "jp": "来た！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00CDC",
+  "ptr": [
+   "272C+2730"
+  ],
+  "jp": "行くぜ！みんな！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00CF0",
+  "ptr": [
+   "2760+2764"
+  ],
+  "jp": "おう！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1565_8030_00CF8",
+  "ptr": [
+   "2794+2798"
+  ],
+  "jp": "だぁぁぁぁぁぁぁ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

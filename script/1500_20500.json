@@ -1,0 +1,1726 @@
+[
+ {
+  "id": "1500_20500_00004",
+  "ptr": [
+   "D74+D78"
+  ],
+  "jp": "ｔａｌｋ２０５００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1500_20500_00018",
+  "ptr": [
+   "1124+1128"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_00024",
+  "ptr": [
+   "1154+1158"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00030",
+  "ptr": [
+   "11A8+11AC",
+   "1278+127C",
+   "1640+1644",
+   "1700+1704",
+   "23D0+23D4",
+   "2774+2778",
+   "2844+2848",
+   "2924+2928",
+   "2B60+2B64",
+   "2C68+2C6C",
+   "2D2C+2D30",
+   "2E64+2E68",
+   "2F6C+2F70",
+   "3094+3098",
+   "36C8+36CC",
+   "3D24+3D28",
+   "3F0C+3F10",
+   "40E4+40E8"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_00034",
+  "ptr": [
+   "11B8+11BC"
+  ],
+  "jp": "{T1}……う！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00040",
+  "ptr": [
+   "11C8+11CC"
+  ],
+  "jp": "セレン！………あれは……セレンです！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00068",
+  "ptr": [
+   "1218+121C",
+   "15D0+15D4",
+   "16A0+16A4",
+   "1760+1764",
+   "25A8+25AC",
+   "27D4+27D8",
+   "28A4+28A8",
+   "3728+372C",
+   "4144+4148"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_0006C",
+  "ptr": [
+   "1228+122C"
+  ],
+  "jp": "じゃ、やっぱりあれもガーディアン！？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00094",
+  "ptr": [
+   "1288+128C"
+  ],
+  "jp": "{T1}えぇ……鉄鋼羅漢ペンテウス！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_000B4",
+  "ptr": [
+   "1298+129C"
+  ],
+  "jp": "………手強い相手です。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_000CC",
+  "ptr": [
+   "1354+1358"
+  ],
+  "jp": "{T2}イシュタル、いるな？ドルガイヤーは俺がやる！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_000FC",
+  "ptr": [
+   "136C+1370"
+  ],
+  "jp": "雑魚はおまえが好きにしろ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00118",
+  "ptr": [
+   "13A0+13A4"
+  ],
+  "jp": "{T1}ふん、見ていろと言ったのはどこのどいつだ？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00148",
+  "ptr": [
+   "13D4+13D8"
+  ],
+  "jp": "{T2}ならそうしているがいい。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00164",
+  "ptr": [
+   "13EC+13F0"
+  ],
+  "jp": "俺が全部片づける。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00178",
+  "ptr": [
+   "1420+1424"
+  ],
+  "jp": "{T1}い、いらぬとは言ってない！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00198",
+  "ptr": [
+   "144C+1450"
+  ],
+  "jp": "{T1}マックール！行け！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_001B0",
+  "ptr": [
+   "1480+1484"
+  ],
+  "jp": "御意。",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_001B8",
+  "ptr": [
+   "14B4+14B8"
+  ],
+  "jp": "{T2}そうそう、人の厚意は素直に受けるものだ。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_001E4",
+  "ptr": [
+   "15E0+15E4"
+  ],
+  "jp": "くそっ！またあいつか！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_001FC",
+  "ptr": [
+   "1650+1654"
+  ],
+  "jp": "{T1}こ、これは……！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00210",
+  "ptr": [
+   "16B0+16B4"
+  ],
+  "jp": "どうした、ミューズ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00228",
+  "ptr": [
+   "1710+1714"
+  ],
+  "jp": "{T1}大地！頭上に新手です！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00244",
+  "ptr": [
+   "1770+1774"
+  ],
+  "jp": "何！",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0024C",
+  "ptr": [
+   "184C+1850",
+   "1A94+1A98",
+   "1F34+1F38",
+   "4334+4338",
+   "451C+4520"
+  ],
+  "jp": "{N43}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_00250",
+  "ptr": [
+   "185C+1860"
+  ],
+  "jp": "{T2}フッ、貴様がウラニアか？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0026C",
+  "ptr": [
+   "186C+1870"
+  ],
+  "jp": "傭兵にしては良くやった。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00288",
+  "ptr": [
+   "187C+1880"
+  ],
+  "jp": "後は私が引き受ける。下がってよし！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_002AC",
+  "ptr": [
+   "1948+194C",
+   "19A8+19AC",
+   "1BF8+1BFC",
+   "1E48+1E4C",
+   "2124+2128",
+   "22E4+22E8",
+   "24BC+24C0",
+   "2688+268C",
+   "2A10+2A14",
+   "35EC+35F0",
+   "3900+3904",
+   "39C4+39C8",
+   "3E20+3E24",
+   "3FE8+3FEC"
+  ],
+  "jp": "{N13}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_002B0",
+  "ptr": [
+   "1958+195C"
+  ],
+  "jp": "{T2}……また妙なヤツをよこしたな。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_002D4",
+  "ptr": [
+   "19B8+19BC"
+  ],
+  "jp": "{T2}なんだ、その風車は。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_002EC",
+  "ptr": [
+   "19C8+19CC"
+  ],
+  "jp": "何かの役に立つのか？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00304",
+  "ptr": [
+   "1AA4+1AA8"
+  ],
+  "jp": "{T2}くっ……口の減らぬ男よ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00320",
+  "ptr": [
+   "1AB4+1AB8"
+  ],
+  "jp": "よかろう、見せてやる。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00338",
+  "ptr": [
+   "1AC4+1AC8"
+  ],
+  "jp": "この鉄鋼煉獄ティア・ナ・ノーグの力をな！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00364",
+  "ptr": [
+   "1B0C+1B10"
+  ],
+  "jp": "{T2}手出しは許さん！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00378",
+  "ptr": [
+   "1B1C+1B20"
+  ],
+  "jp": "手柄はすべて我が『世界』の軍団のものだ！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_003A4",
+  "ptr": [
+   "1B2C+1B30"
+  ],
+  "jp": "ふはははははは！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_003B8",
+  "ptr": [
+   "1C08+1C0C"
+  ],
+  "jp": "{T2}そうかい、そうかい。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_003D0",
+  "ptr": [
+   "1C18+1C1C"
+  ],
+  "jp": "だとよ、ペンテウス。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_003E8",
+  "ptr": [
+   "1C28+1C2C"
+  ],
+  "jp": "ここは、お手並み拝見と行こうぜ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0040C",
+  "ptr": [
+   "1C70+1C74"
+  ],
+  "jp": "{T2}お前さんも休んでりゃいい。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0042C",
+  "ptr": [
+   "1C80+1C84"
+  ],
+  "jp": "目覚めたばかりだろう？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00444",
+  "ptr": [
+   "1D4C+1D50",
+   "2BDC+2BE0",
+   "2DA8+2DAC",
+   "2EE0+2EE4",
+   "3008+300C",
+   "3284+3288",
+   "339C+33A0",
+   "3AB0+3AB4"
+  ],
+  "jp": "{N05}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_00448",
+  "ptr": [
+   "1D5C+1D60"
+  ],
+  "jp": "{T1}……了……解……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0045C",
+  "ptr": [
+   "1D6C+1D70"
+  ],
+  "jp": "スタンバイ…モード……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00474",
+  "ptr": [
+   "1D7C+1D80"
+  ],
+  "jp": "……パワー…リザーブ………",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00490",
+  "ptr": [
+   "1E58+1E5C"
+  ],
+  "jp": "{T2}さて、高みの見物としゃれ込むか。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_004B4",
+  "ptr": [
+   "1F44+1F48"
+  ],
+  "jp": "{T2}出でよ！我が『世界』軍団よ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_004D4",
+  "ptr": [
+   "1F54+1F58"
+  ],
+  "jp": "今宵はドラグーンの首級をシン様にささげるのだ！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00504",
+  "ptr": [
+   "1FA4+1FA8"
+  ],
+  "jp": "{N22}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_00508",
+  "ptr": [
+   "1FB4+1FB8"
+  ],
+  "jp": "ピギギ！ピギギ！ピピギ！！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00524",
+  "ptr": [
+   "2134+2138"
+  ],
+  "jp": "{T2}おっと！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00530",
+  "ptr": [
+   "2144+2148"
+  ],
+  "jp": "そうはいかんぜ、お姫様よ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0054C",
+  "ptr": [
+   "2240+2244",
+   "3548+354C"
+  ],
+  "jp": "ｔ[61]ｋ２０５００",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Malformed overlay error label. The original contains a single ASCII a."
+ },
+ {
+  "id": "1500_20500_0055C",
+  "ptr": [
+   "22F4+22F8"
+  ],
+  "jp": "{T2}ものには順序ってもんがある。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0057C",
+  "ptr": [
+   "2304+2308"
+  ],
+  "jp": "お前さんの相手は、あっちの風車だ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_005A0",
+  "ptr": [
+   "23E0+23E4"
+  ],
+  "jp": "{T1}邪魔をしないで！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_005B4",
+  "ptr": [
+   "23F0+23F4"
+  ],
+  "jp": "お願い、セレンを……セレンを返して！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_005DC",
+  "ptr": [
+   "24CC+24D0"
+  ],
+  "jp": "{T2}気持ちはわからんでもないが、",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_005FC",
+  "ptr": [
+   "24DC+24E0"
+  ],
+  "jp": "こっちも仕事なんでね。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00614",
+  "ptr": [
+   "24EC+24F0"
+  ],
+  "jp": "風車を倒したら、遊んでやるよ。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00634",
+  "ptr": [
+   "25B8+25BC"
+  ],
+  "jp": "またこいつか！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00644",
+  "ptr": [
+   "25C8+25CC"
+  ],
+  "jp": "……どく気はなさそうだな。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00660",
+  "ptr": [
+   "2698+269C"
+  ],
+  "jp": "{T2}わかったら回れ右しな。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0067C",
+  "ptr": [
+   "26A8+26AC"
+  ],
+  "jp": "そら、風車が来るぜ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00694",
+  "ptr": [
+   "2784+2788"
+  ],
+  "jp": "{T1}セレン！！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_006A4",
+  "ptr": [
+   "27E4+27E8"
+  ],
+  "jp": "ミューズ！そいつは後回しだ！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_006C4",
+  "ptr": [
+   "27F4+27F8"
+  ],
+  "jp": "風車野郎が来る！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_006D8",
+  "ptr": [
+   "2854+2858"
+  ],
+  "jp": "{T1}で、でも、セレンが……！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_006F4",
+  "ptr": [
+   "28B4+28B8"
+  ],
+  "jp": "どういう魂胆かわからねぇが、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00714",
+  "ptr": [
+   "28C4+28C8"
+  ],
+  "jp": "今んとこ、そいつに動く気はなさそうだ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0073C",
+  "ptr": [
+   "28D4+28D8"
+  ],
+  "jp": "先に邪魔者を片づけちまおうぜ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0075C",
+  "ptr": [
+   "2934+2938"
+  ],
+  "jp": "{T1}……わかりました。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00774",
+  "ptr": [
+   "2944+2948"
+  ],
+  "jp": "セレン……少しだけ辛抱しててね！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00798",
+  "ptr": [
+   "2A20+2A24"
+  ],
+  "jp": "{T2}結構、結構。話のわかるお姫様で助かるぜ。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_007C4",
+  "ptr": [
+   "2A30+2A34"
+  ],
+  "jp": "ま、せいぜいがんばってくれ。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_007E4",
+  "ptr": [
+   "2A40+2A44"
+  ],
+  "jp": "俺は一服させてもらうぜ。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00800",
+  "ptr": [
+   "2B70+2B74"
+  ],
+  "jp": "{T1}セレン、中にいるのはあなたなんでしょ？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0082C",
+  "ptr": [
+   "2BEC+2BF0",
+   "3018+301C",
+   "33AC+33B0"
+  ],
+  "jp": "{T1}パスワードエラー……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00844",
+  "ptr": [
+   "2BFC+2C00",
+   "33BC+33C0"
+  ],
+  "jp": "任務……継続………",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00858",
+  "ptr": [
+   "2C78+2C7C",
+   "30A4+30A8"
+  ],
+  "jp": "{T1}どうして？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00868",
+  "ptr": [
+   "2C88+2C8C",
+   "30B4+30B8"
+  ],
+  "jp": "私の声が聞こえていないの？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00884",
+  "ptr": [
+   "2D3C+2D40"
+  ],
+  "jp": "{T1}セレン、少しの間だけ眠っていて！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_008A8",
+  "ptr": [
+   "2DB8+2DBC"
+  ],
+  "jp": "{T1}回避行動……サクセスフル……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_008C8",
+  "ptr": [
+   "2E74+2E78"
+  ],
+  "jp": "{T1}かわされた！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_008D8",
+  "ptr": [
+   "2EF0+2EF4",
+   "3294+3298"
+  ],
+  "jp": "{T1}……………",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_008E8",
+  "ptr": [
+   "2F00+2F04"
+  ],
+  "jp": "損傷ゼロ……任務継続……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00904",
+  "ptr": [
+   "2F7C+2F80"
+  ],
+  "jp": "{T1}セレン！セレン、目を覚まして！！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00928",
+  "ptr": [
+   "2F8C+2F90"
+  ],
+  "jp": "あなたは操られている！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00940",
+  "ptr": [
+   "2F9C+2FA0"
+  ],
+  "jp": "お願い！私の知っているセレンに戻って！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00968",
+  "ptr": [
+   "3028+302C"
+  ],
+  "jp": "任務……継続……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_0097C",
+  "ptr": [
+   "3158+315C",
+   "3208+320C",
+   "3310+3314",
+   "3814+3818",
+   "3C48+3C4C"
+  ],
+  "jp": "{N04}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1500_20500_00980",
+  "ptr": [
+   "3168+316C"
+  ],
+  "jp": "{T1}セレン、すぐに助けるから！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_009A0",
+  "ptr": [
+   "3178+317C"
+  ],
+  "jp": "少しだけおとなしくしてて！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_009BC",
+  "ptr": [
+   "3218+321C"
+  ],
+  "jp": "{T1}かわされちゃったよ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_009D4",
+  "ptr": [
+   "32A4+32A8"
+  ],
+  "jp": "損傷ゼロ……オールグリーン……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_009F4",
+  "ptr": [
+   "3320+3324"
+  ],
+  "jp": "{T1}セレン、ルーだよ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00A0C",
+  "ptr": [
+   "3330+3334"
+  ],
+  "jp": "聞こえてないの？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00A20",
+  "ptr": [
+   "35FC+3600"
+  ],
+  "jp": "{T2}やれやれ、あっけなかったな。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00A40",
+  "ptr": [
+   "36D8+36DC"
+  ],
+  "jp": "{T1}大地！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00A4C",
+  "ptr": [
+   "3738+373C"
+  ],
+  "jp": "ああ、次はてめぇだ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00A64",
+  "ptr": [
+   "3748+374C"
+  ],
+  "jp": "覚悟しやがれ、青いの！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00A80",
+  "ptr": [
+   "3824+3828"
+  ],
+  "jp": "{T1}る～るるる！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00A90",
+  "ptr": [
+   "3834+3838"
+  ],
+  "jp": "セレンを……返せ～っ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00AA8",
+  "ptr": [
+   "3910+3914"
+  ],
+  "jp": "{T2}……威勢のいいことだ。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00AC4",
+  "ptr": [
+   "3920+3924"
+  ],
+  "jp": "さて、仕事、仕事。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00AD8",
+  "ptr": [
+   "39D4+39D8"
+  ],
+  "jp": "{T2}ペンテウス！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00AE8",
+  "ptr": [
+   "39E4+39E8"
+  ],
+  "jp": "起きろ、休憩は終りだ！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00B04",
+  "ptr": [
+   "3AC0+3AC4"
+  ],
+  "jp": "{T1}パスワード……確認……戦闘……モード……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00B30",
+  "ptr": [
+   "3AD0+3AD4"
+  ],
+  "jp": "全ウエポン……イネーブル……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00B50",
+  "ptr": [
+   "3AE0+3AE4"
+  ],
+  "jp": "ターゲット……サーチ……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00B6C",
+  "ptr": [
+   "3B28+3B2C"
+  ],
+  "jp": "{T1}デリート……スタート………",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00B8C",
+  "ptr": [
+   "3C58+3C5C"
+  ],
+  "jp": "{T1}うぅぅ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00B98",
+  "ptr": [
+   "3D34+3D38"
+  ],
+  "jp": "{T1}ルーン！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00BA4",
+  "ptr": [
+   "3D44+3D48"
+  ],
+  "jp": "強い……私たちだけでは、",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00BC0",
+  "ptr": [
+   "3D54+3D58"
+  ],
+  "jp": "ペンテウスのパワーにはかなわない……！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00BE8",
+  "ptr": [
+   "3E30+3E34"
+  ],
+  "jp": "{T2}大したもんだ、ペンテウス。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00C08",
+  "ptr": [
+   "3E40+3E44"
+  ],
+  "jp": "六分の力も出しちゃいないってのに。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00C2C",
+  "ptr": [
+   "3F1C+3F20"
+  ],
+  "jp": "{T1}こんな時……姉さんたちがいれば！！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00C54",
+  "ptr": [
+   "3FF8+3FFC"
+  ],
+  "jp": "{T2}力だけじゃない。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00C68",
+  "ptr": [
+   "4008+400C"
+  ],
+  "jp": "こいつぁ武器の塊だ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00C80",
+  "ptr": [
+   "4018+401C"
+  ],
+  "jp": "お姫様のオモチャにしとくのは勿体ないぜ。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00CAC",
+  "ptr": [
+   "40F4+40F8"
+  ],
+  "jp": "{T1}……セレン！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00CBC",
+  "ptr": [
+   "4154+4158"
+  ],
+  "jp": "……まずいぜ、こりゃあ。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00CD8",
+  "ptr": [
+   "4164+4168"
+  ],
+  "jp": "ちぃ～とばかし、甘く見てたかもな……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00D00",
+  "ptr": [
+   "4344+4348"
+  ],
+  "jp": "{T2}ふむ、そろそろか……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1500_20500_00D18",
+  "ptr": [
+   "452C+4530"
+  ],
+  "jp": "{T2}皆の者、このまま一気に片をつけるぞ！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

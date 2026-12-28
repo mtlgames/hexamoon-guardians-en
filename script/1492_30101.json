@@ -1,0 +1,2040 @@
+[
+ {
+  "id": "1492_30101_00004",
+  "ptr": [
+   "8EC+8F0",
+   "AD4+AD8",
+   "E10+E14",
+   "EFC+F00",
+   "10B0+10B4"
+  ],
+  "jp": "{R00}{G00}{B00}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1492_30101_00010",
+  "ptr": [
+   "904+908"
+  ],
+  "jp": "基本",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00018",
+  "ptr": [
+   "91C+920"
+  ],
+  "jp": "動作",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00020",
+  "ptr": [
+   "934+938",
+   "F14+F18"
+  ],
+  "jp": "戻る",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00028",
+  "ptr": [
+   "9A8+9AC",
+   "C98+C9C",
+   "F88+F8C",
+   "146C+1470"
+  ],
+  "jp": "{RA0}{GA0}{BB0}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1492_30101_00034",
+  "ptr": [
+   "AEC+AF0"
+  ],
+  "jp": "大地　　　　　　イシュタル　　　　　ＡＣ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00060",
+  "ptr": [
+   "B04+B08"
+  ],
+  "jp": "ミューズ　　　　ジャージ　　　　　　ＡＤ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0008C",
+  "ptr": [
+   "B1C+B20"
+  ],
+  "jp": "ディアナ　　　　３部長　　　　　　　ＡＥ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_000B8",
+  "ptr": [
+   "B34+B38"
+  ],
+  "jp": "アルテミス　　　いない　　　　　　　ＡＦ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_000E4",
+  "ptr": [
+   "B4C+B50"
+  ],
+  "jp": "ルーン　　　　　釜　　　　　　　　　ＡＧ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00110",
+  "ptr": [
+   "B64+B68"
+  ],
+  "jp": "セレン　　　　　級友Ａ　　　　　　　ＡＨ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0013C",
+  "ptr": [
+   "B7C+B80"
+  ],
+  "jp": "カグヤ　　　　　級友Ｂ　　　　　　　ＡＩ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00168",
+  "ptr": [
+   "B94+B98"
+  ],
+  "jp": "睦　　　　　　　級友Ｃ　　　　　　　ＡＪ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00194",
+  "ptr": [
+   "BAC+BB0"
+  ],
+  "jp": "台場　　　　　　級友Ｄ　　　　　　　ＡＫ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_001C0",
+  "ptr": [
+   "BC4+BC8"
+  ],
+  "jp": "葦浦　　　　　　級友Ｅ　　　　　　　ＡＬ",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_001EC",
+  "ptr": [
+   "BDC+BE0"
+  ],
+  "jp": "ガンマ　　　　　級友Ｆ　　　　　　　戻る",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00218",
+  "ptr": [
+   "BF4+BF8"
+  ],
+  "jp": "八木　　　　　　級友Ｇ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00230",
+  "ptr": [
+   "C0C+C10"
+  ],
+  "jp": "シン　　　　　　級友Ｈ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00248",
+  "ptr": [
+   "C24+C28"
+  ],
+  "jp": "ウラニア　　　　級友Ｉ",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00260",
+  "ptr": [
+   "1740+1744",
+   "1758+175C",
+   "1770+1774",
+   "18A4+18A8",
+   "18BC+18C0",
+   "18D4+18D8"
+  ],
+  "jp": "０１２３４５６７８９",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00278",
+  "ptr": [
+   "17B4+17B8",
+   "1930+1934"
+  ],
+  "jp": "は、ありません。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0028C",
+  "ptr": [
+   "1864+1868",
+   "1904+1908",
+   "1FA4+1FA8",
+   "20D0+20D4",
+   "2184+2188",
+   "2254+2258",
+   "22B0+22B4"
+  ],
+  "jp": "反転の{continue}",
+  "en": "",
+  "max": 7,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_00294",
+  "ptr": [
+   "1C2C+1C30",
+   "1FD0+1FD4"
+  ],
+  "jp": "への行き。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_002A0",
+  "ptr": [
+   "1D34+1D38",
+   "20FC+2100"
+  ],
+  "jp": "への行きは、ありません。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_002BC",
+  "ptr": [
+   "1DD0+1DD4",
+   "21B0+21B4"
+  ],
+  "jp": "からの戻り",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_002C8",
+  "ptr": [
+   "1E8C+1E90",
+   "2280+2284"
+  ],
+  "jp": "からの戻りは、ありません。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_002E4",
+  "ptr": [
+   "1EBC+1EC0",
+   "22C8+22CC"
+  ],
+  "jp": "素　がない",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0231C",
+  "ptr": [
+   "23FC"
+  ],
+  "jp": "素",
+  "en": "",
+  "max": 2,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02320",
+  "ptr": [
+   "2400"
+  ],
+  "jp": "肯定",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02328",
+  "ptr": [
+   "2404"
+  ],
+  "jp": "否定",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02330",
+  "ptr": [
+   "2408"
+  ],
+  "jp": "真顔",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02338",
+  "ptr": [
+   "240C"
+  ],
+  "jp": "積極",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02340",
+  "ptr": [
+   "2410"
+  ],
+  "jp": "消極",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02348",
+  "ptr": [
+   "2414"
+  ],
+  "jp": "意外",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02350",
+  "ptr": [
+   "2418"
+  ],
+  "jp": "微笑",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02358",
+  "ptr": [
+   "241C"
+  ],
+  "jp": "不機嫌",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02360",
+  "ptr": [
+   "2420"
+  ],
+  "jp": "照れ",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02368",
+  "ptr": [
+   "2424"
+  ],
+  "jp": "情けない",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02374",
+  "ptr": [
+   "2428"
+  ],
+  "jp": "あ然",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0237C",
+  "ptr": [
+   "242C"
+  ],
+  "jp": "笑い",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02384",
+  "ptr": [
+   "2430"
+  ],
+  "jp": "泣き",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0238C",
+  "ptr": [
+   "2434"
+  ],
+  "jp": "驚き",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02394",
+  "ptr": [
+   "2438"
+  ],
+  "jp": "怒り",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0239C",
+  "ptr": [
+   "243C"
+  ],
+  "jp": "しゅう恥",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023A8",
+  "ptr": [
+   "2440"
+  ],
+  "jp": "慢心",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023B0",
+  "ptr": [
+   "2444"
+  ],
+  "jp": "激怒",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023B8",
+  "ptr": [
+   "2448"
+  ],
+  "jp": "号泣",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023C0",
+  "ptr": [
+   "244C"
+  ],
+  "jp": "恐怖",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023C8",
+  "ptr": [
+   "2450"
+  ],
+  "jp": "めいてい",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023D4",
+  "ptr": [
+   "2454"
+  ],
+  "jp": "挑発",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023DC",
+  "ptr": [
+   "2458"
+  ],
+  "jp": "混乱",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023E4",
+  "ptr": [
+   "245C"
+  ],
+  "jp": "感激",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023EC",
+  "ptr": [
+   "2460"
+  ],
+  "jp": "その他",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_023F4",
+  "ptr": [],
+  "jp": "戻る",
+  "en": "",
+  "max": 4,
+  "fixed": true,
+  "box": "debug",
+  "status": "todo",
+  "notes": "No direct pointer found. Keep in place until proven relocatable."
+ },
+ {
+  "id": "1492_30101_02464",
+  "ptr": [
+   "255C"
+  ],
+  "jp": "夏の制服",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02470",
+  "ptr": [
+   "2564"
+  ],
+  "jp": "冬の制服",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0247C",
+  "ptr": [
+   "256C"
+  ],
+  "jp": "部屋着",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02484",
+  "ptr": [
+   "2574"
+  ],
+  "jp": "戦闘服Ａ",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02490",
+  "ptr": [
+   "257C"
+  ],
+  "jp": "戦闘服Ｂ",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0249C",
+  "ptr": [
+   "2584"
+  ],
+  "jp": "私服夏",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024A4",
+  "ptr": [
+   "258C"
+  ],
+  "jp": "私服冬",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024AC",
+  "ptr": [
+   "2594"
+  ],
+  "jp": "水着",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024B4",
+  "ptr": [
+   "259C"
+  ],
+  "jp": "浴衣",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024BC",
+  "ptr": [
+   "25A4"
+  ],
+  "jp": "体操着",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024C4",
+  "ptr": [
+   "2560"
+  ],
+  "jp": "{R80}夏の制服{R00}{br}",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024D4",
+  "ptr": [
+   "2568"
+  ],
+  "jp": "{R80}冬の制服{R00}{br}",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024E4",
+  "ptr": [
+   "2570"
+  ],
+  "jp": "{R80}部屋着{R00}{br}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_024F4",
+  "ptr": [
+   "2578"
+  ],
+  "jp": "{R80}戦闘服Ａ{R00}{br}",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02504",
+  "ptr": [
+   "2580"
+  ],
+  "jp": "{R80}戦闘服Ｂ{R00}{br}",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02514",
+  "ptr": [
+   "2588"
+  ],
+  "jp": "{R80}私服夏{R00}{br}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02524",
+  "ptr": [
+   "2590"
+  ],
+  "jp": "{R80}私服冬{R00}{br}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02534",
+  "ptr": [
+   "2598"
+  ],
+  "jp": "{R80}水着{R00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02540",
+  "ptr": [
+   "25A0"
+  ],
+  "jp": "{R80}浴衣{R00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0254C",
+  "ptr": [
+   "25A8"
+  ],
+  "jp": "{R80}体操着{R00}{br}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_025AC",
+  "ptr": [
+   "2B10"
+  ],
+  "jp": "素　　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_025BC",
+  "ptr": [
+   "2B40"
+  ],
+  "jp": "肯定　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_025CC",
+  "ptr": [
+   "2B70"
+  ],
+  "jp": "否定　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_025DC",
+  "ptr": [
+   "2BA0"
+  ],
+  "jp": "真顔　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_025EC",
+  "ptr": [
+   "2BD0"
+  ],
+  "jp": "積極　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_025FC",
+  "ptr": [
+   "2C00"
+  ],
+  "jp": "消極　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0260C",
+  "ptr": [
+   "2C30"
+  ],
+  "jp": "意外　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0261C",
+  "ptr": [
+   "2B1C"
+  ],
+  "jp": "微笑　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0262C",
+  "ptr": [
+   "2B4C"
+  ],
+  "jp": "不機嫌　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0263C",
+  "ptr": [
+   "2B7C"
+  ],
+  "jp": "照れ　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0264C",
+  "ptr": [
+   "2BAC"
+  ],
+  "jp": "情けない　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0265C",
+  "ptr": [
+   "2BDC"
+  ],
+  "jp": "あ然　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0266C",
+  "ptr": [
+   "2C0C"
+  ],
+  "jp": "笑い　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0267C",
+  "ptr": [
+   "2C3C"
+  ],
+  "jp": "泣き　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0268C",
+  "ptr": [
+   "2B28"
+  ],
+  "jp": "驚き　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0269C",
+  "ptr": [
+   "2B58"
+  ],
+  "jp": "怒り　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_026AC",
+  "ptr": [
+   "2B88"
+  ],
+  "jp": "しゅう恥　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_026BC",
+  "ptr": [
+   "2BB8"
+  ],
+  "jp": "慢心　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_026CC",
+  "ptr": [
+   "2BE8"
+  ],
+  "jp": "激怒　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_026DC",
+  "ptr": [
+   "2C18"
+  ],
+  "jp": "号泣　　　　{continue}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_026EC",
+  "ptr": [
+   "2C48"
+  ],
+  "jp": "恐怖",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_026F4",
+  "ptr": [
+   "2B34"
+  ],
+  "jp": "めいてい",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02700",
+  "ptr": [
+   "2B64"
+  ],
+  "jp": "挑発",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02708",
+  "ptr": [
+   "2B94"
+  ],
+  "jp": "混乱",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02710",
+  "ptr": [
+   "2BC4"
+  ],
+  "jp": "感激",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02718",
+  "ptr": [
+   "2BF4"
+  ],
+  "jp": "その他",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02720",
+  "ptr": [
+   "2C24"
+  ],
+  "jp": "{R00}{G00}{B00}戻る",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02730",
+  "ptr": [
+   "2B14"
+  ],
+  "jp": "{B80}素{B00}　　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02744",
+  "ptr": [
+   "2B44"
+  ],
+  "jp": "{B80}肯定{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02758",
+  "ptr": [
+   "2B74"
+  ],
+  "jp": "{B80}否定{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0276C",
+  "ptr": [
+   "2BA4"
+  ],
+  "jp": "{B80}真顔{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02780",
+  "ptr": [
+   "2BD4"
+  ],
+  "jp": "{B80}積極{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02794",
+  "ptr": [
+   "2C04"
+  ],
+  "jp": "{B80}消極{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_027A8",
+  "ptr": [
+   "2C34"
+  ],
+  "jp": "{B80}意外{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_027BC",
+  "ptr": [
+   "2B20"
+  ],
+  "jp": "{B80}微笑{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_027D0",
+  "ptr": [
+   "2B50"
+  ],
+  "jp": "{B80}不機嫌{B00}　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_027E4",
+  "ptr": [
+   "2B80"
+  ],
+  "jp": "{B80}照れ{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_027F8",
+  "ptr": [
+   "2BB0"
+  ],
+  "jp": "{B80}情けない{B00}　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0280C",
+  "ptr": [
+   "2BE0"
+  ],
+  "jp": "{B80}あ然{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02820",
+  "ptr": [
+   "2C10"
+  ],
+  "jp": "{B80}笑い{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02834",
+  "ptr": [
+   "2C40"
+  ],
+  "jp": "{B80}泣き{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02848",
+  "ptr": [
+   "2B2C"
+  ],
+  "jp": "{B80}驚き{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0285C",
+  "ptr": [
+   "2B5C"
+  ],
+  "jp": "{B80}怒り{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02870",
+  "ptr": [
+   "2B8C"
+  ],
+  "jp": "{B80}しゅう恥{B00}　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02884",
+  "ptr": [
+   "2BBC"
+  ],
+  "jp": "{B80}慢心{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02898",
+  "ptr": [
+   "2BEC"
+  ],
+  "jp": "{B80}激怒{B00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_028AC",
+  "ptr": [
+   "2C1C"
+  ],
+  "jp": "{B80}号泣　　　　{continue}",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_028C0",
+  "ptr": [
+   "2C4C"
+  ],
+  "jp": "{B80}恐怖{B00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_028CC",
+  "ptr": [
+   "2B38"
+  ],
+  "jp": "{B80}めいてい{B00}{br}",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_028DC",
+  "ptr": [
+   "2B68"
+  ],
+  "jp": "{B80}挑発{B00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_028E8",
+  "ptr": [
+   "2B98"
+  ],
+  "jp": "{B80}混乱{B00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_028F4",
+  "ptr": [
+   "2BC8"
+  ],
+  "jp": "{B80}感激{B00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02900",
+  "ptr": [
+   "2BF8"
+  ],
+  "jp": "{B80}その他{B00}{br}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02910",
+  "ptr": [
+   "2C28"
+  ],
+  "jp": "{R00}{G00}{B00}戻る",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02920",
+  "ptr": [
+   "2B18"
+  ],
+  "jp": "{R80}素{R00}　　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02934",
+  "ptr": [
+   "2B48"
+  ],
+  "jp": "{R80}肯定{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02948",
+  "ptr": [
+   "2B78"
+  ],
+  "jp": "{R80}否定{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_0295C",
+  "ptr": [
+   "2BA8"
+  ],
+  "jp": "{R80}真顔{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02970",
+  "ptr": [
+   "2BD8"
+  ],
+  "jp": "{R80}積極{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02984",
+  "ptr": [
+   "2C08"
+  ],
+  "jp": "{R80}消極{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02998",
+  "ptr": [
+   "2C38"
+  ],
+  "jp": "{R80}意外{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_029AC",
+  "ptr": [
+   "2B24"
+  ],
+  "jp": "{R80}微笑{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_029C0",
+  "ptr": [
+   "2B54"
+  ],
+  "jp": "{R80}不機嫌{R00}　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_029D4",
+  "ptr": [
+   "2B84"
+  ],
+  "jp": "{R80}照れ{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_029E8",
+  "ptr": [
+   "2BB4"
+  ],
+  "jp": "{R80}情けない{R00}　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_029FC",
+  "ptr": [
+   "2BE4"
+  ],
+  "jp": "{R80}あ然{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A10",
+  "ptr": [
+   "2C14"
+  ],
+  "jp": "{R80}笑い{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A24",
+  "ptr": [
+   "2C44"
+  ],
+  "jp": "{R80}泣き{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A38",
+  "ptr": [
+   "2B30"
+  ],
+  "jp": "{R80}驚き{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A4C",
+  "ptr": [
+   "2B60"
+  ],
+  "jp": "{R80}怒り{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A60",
+  "ptr": [
+   "2B90"
+  ],
+  "jp": "{R80}しゅう恥{R00}　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A74",
+  "ptr": [
+   "2BC0"
+  ],
+  "jp": "{R80}慢心{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A88",
+  "ptr": [
+   "2BF0"
+  ],
+  "jp": "{R80}激怒{R00}　　　　{continue}",
+  "en": "",
+  "max": 19,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02A9C",
+  "ptr": [
+   "2C20"
+  ],
+  "jp": "{R80}号泣　　　　{continue}",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02AB0",
+  "ptr": [
+   "2C50"
+  ],
+  "jp": "{R80}恐怖{R00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02ABC",
+  "ptr": [
+   "2B3C"
+  ],
+  "jp": "{R80}めいてい{R00}{br}",
+  "en": "",
+  "max": 15,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02ACC",
+  "ptr": [
+   "2B6C"
+  ],
+  "jp": "{R80}挑発{R00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02AD8",
+  "ptr": [
+   "2B9C"
+  ],
+  "jp": "{R80}混乱{R00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02AE4",
+  "ptr": [
+   "2BCC"
+  ],
+  "jp": "{R80}感激{R00}{br}",
+  "en": "",
+  "max": 11,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02AF0",
+  "ptr": [
+   "2BFC"
+  ],
+  "jp": "{R80}その他{R00}{br}",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1492_30101_02B00",
+  "ptr": [
+   "2C2C"
+  ],
+  "jp": "{R00}{G00}{B00}戻る",
+  "en": "",
+  "max": 13,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

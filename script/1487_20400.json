@@ -1,0 +1,427 @@
+[
+ {
+  "id": "1487_20400_00004",
+  "ptr": [
+   "300+304"
+  ],
+  "jp": "ｔａｌｋ２０４００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1487_20400_00018",
+  "ptr": [
+   "4A8+4AC"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1487_20400_00024",
+  "ptr": [
+   "4C0+4C4",
+   "590+594",
+   "7C4+7C8",
+   "AC8+ACC",
+   "B88+B8C",
+   "E94+E98"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1487_20400_00028",
+  "ptr": [
+   "4D0+4D4"
+  ],
+  "jp": "こいつはやっかいな相手だな……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00048",
+  "ptr": [
+   "528+52C",
+   "C48+C4C",
+   "DD4+DD8"
+  ],
+  "jp": "{N02}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1487_20400_0004C",
+  "ptr": [
+   "538+53C"
+  ],
+  "jp": "どうする？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00058",
+  "ptr": [
+   "5A0+5A4"
+  ],
+  "jp": "行くしかないだろ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_0006C",
+  "ptr": [
+   "5F8+5FC",
+   "CB8+CBC"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1487_20400_00070",
+  "ptr": [
+   "608+60C"
+  ],
+  "jp": "待って！あれを見て！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00088",
+  "ptr": [
+   "7D4+7D8"
+  ],
+  "jp": "しまった！いつの間に！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_000A0",
+  "ptr": [
+   "AD8+ADC"
+  ],
+  "jp": "この、ようやく捕まえたぜ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_000BC",
+  "ptr": [
+   "B28+B2C"
+  ],
+  "jp": "{N04}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1487_20400_000C0",
+  "ptr": [
+   "B38+B3C"
+  ],
+  "jp": "ふーっ！ふぎゃ～っ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_000D8",
+  "ptr": [
+   "B98+B9C"
+  ],
+  "jp": "くそっ！暴れるな！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_000EC",
+  "ptr": [
+   "BE8+BEC",
+   "E34+E38"
+  ],
+  "jp": "{N03}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1487_20400_000F0",
+  "ptr": [
+   "BF8+BFC"
+  ],
+  "jp": "ミューズ、早く！ルーンを救ってあげて！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00118",
+  "ptr": [
+   "C58+C5C"
+  ],
+  "jp": "これじゃいつまでもつかわからねぇ！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_0013C",
+  "ptr": [
+   "C68+C6C"
+  ],
+  "jp": "早くルーンの所へ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00150",
+  "ptr": [
+   "CC8+CCC"
+  ],
+  "jp": "……分かりました……あ！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_0016C",
+  "ptr": [
+   "DE4+DE8"
+  ],
+  "jp": "あ、いつつ……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_0017C",
+  "ptr": [
+   "E44+E48"
+  ],
+  "jp": "ミューズ！ディアナ！ルーンが！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_0019C",
+  "ptr": [
+   "EA4+EA8"
+  ],
+  "jp": "う……な、何だ～！？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_001B4",
+  "ptr": [
+   "FBC+FC0"
+  ],
+  "jp": "うっ……うう………",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_001C8",
+  "ptr": [
+   "100C+1010"
+  ],
+  "jp": "よくやってくれた。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_001DC",
+  "ptr": [
+   "1024+1028"
+  ],
+  "jp": "おかげで楽にこいつを捕まえることができたぜ。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_0020C",
+  "ptr": [
+   "103C+1040"
+  ],
+  "jp": "フハッ、フハハハハ………！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00228",
+  "ptr": [
+   "108C+1090"
+  ],
+  "jp": "返して！ルーンを………",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00240",
+  "ptr": [
+   "10A4+10A8"
+  ],
+  "jp": "ルーンを返して！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00254",
+  "ptr": [
+   "10D8+10DC"
+  ],
+  "jp": "絶対に……絶対に！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_00268",
+  "ptr": [
+   "10F0+10F4"
+  ],
+  "jp": "てめえらなんかにミューズの仲間はわたさねぇぞ！！",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_0029C",
+  "ptr": [
+   "1130+1134"
+  ],
+  "jp": "おもしろい！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1487_20400_002AC",
+  "ptr": [
+   "1148+114C"
+  ],
+  "jp": "奪える物なら奪ってみるがいい！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

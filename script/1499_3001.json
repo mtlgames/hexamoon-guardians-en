@@ -1,0 +1,392 @@
+[
+ {
+  "id": "1499_3001_00004",
+  "ptr": [
+   "3C8+3CC"
+  ],
+  "jp": "ＴＡＬＫ０３００１",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1499_3001_00018",
+  "ptr": [
+   "4FC+500"
+  ],
+  "jp": "あら、大地君……そちらは確かぁ……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0003C",
+  "ptr": [
+   "514+518"
+  ],
+  "jp": "あの時の留学生さん？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00054",
+  "ptr": [
+   "58C+590"
+  ],
+  "jp": "そ、そのせつはお世話になりました。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00078",
+  "ptr": [
+   "5C0+5C4"
+  ],
+  "jp": "いえいえ、いつでもいらっしゃいな。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0009C",
+  "ptr": [
+   "5D8+5DC"
+  ],
+  "jp": "ま、私としては……轟堂君の方が好みなんだけど。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_000CC",
+  "ptr": [
+   "650+654"
+  ],
+  "jp": "は……はぁ？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_000DC",
+  "ptr": [
+   "6A8+6AC"
+  ],
+  "jp": "……気にするなミューズ、冗談だ、冗談。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00104",
+  "ptr": [
+   "6F4+6F8"
+  ],
+  "jp": "あら？ホ・ン・キよ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0011C",
+  "ptr": [
+   "76C+770"
+  ],
+  "jp": "なおさら悪い！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0012C",
+  "ptr": [
+   "800+804"
+  ],
+  "jp": "家庭科室よ、女子はここで授業を受けることが……",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0015C",
+  "ptr": [
+   "834+838"
+  ],
+  "jp": "切れ味の悪そうな刀だな～。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00178",
+  "ptr": [
+   "868+86C"
+  ],
+  "jp": "え～と、それ武器じゃないと思うんですけど……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_001A8",
+  "ptr": [
+   "89C+8A0"
+  ],
+  "jp": "次行ってみよ～！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_001BC",
+  "ptr": [
+   "988+98C"
+  ],
+  "jp": "うん？どうした轟堂君？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_001D4",
+  "ptr": [
+   "9F0+9F4"
+  ],
+  "jp": "ちょっと、ミューズ達に学校内の案内を……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00200",
+  "ptr": [
+   "A30+A34"
+  ],
+  "jp": "そうか、感心だな。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00214",
+  "ptr": [
+   "A48+A4C"
+  ],
+  "jp": "どうですかプリンセス？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0022C",
+  "ptr": [
+   "A60+A64"
+  ],
+  "jp": "何かわからないことなどありませんか？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00254",
+  "ptr": [
+   "AC8+ACC"
+  ],
+  "jp": "う～ん……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00260",
+  "ptr": [
+   "B30+B34"
+  ],
+  "jp": "そ、そうですね……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00274",
+  "ptr": [
+   "B48+B4C"
+  ],
+  "jp": "厨房の調味料の置き場所がまだ少し……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0029C",
+  "ptr": [
+   "BC0+BC4"
+  ],
+  "jp": "……何故それを私に聞かれるのですかな？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_002C4",
+  "ptr": [
+   "C00+C04"
+  ],
+  "jp": "え？な、何故って……その……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_002E4",
+  "ptr": [
+   "C90+C94"
+  ],
+  "jp": "ミュ……ミューズ！そこまで！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00304",
+  "ptr": [
+   "D98+D9C"
+  ],
+  "jp": "いけない、もう授業が始まっちゃう。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00328",
+  "ptr": [
+   "DB0+DB4"
+  ],
+  "jp": "続きはまた今度ね。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_0033C",
+  "ptr": [
+   "DF0+DF4"
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00344",
+  "ptr": [
+   "E48+E4C"
+  ],
+  "jp": "やれやれ、それじゃ教室に帰るか。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1499_3001_00368",
+  "ptr": [
+   "F24+F28"
+  ],
+  "jp": "ふふ、ついに……ついに見つけたわ！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

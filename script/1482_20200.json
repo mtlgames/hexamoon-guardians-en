@@ -1,0 +1,1272 @@
+[
+ {
+  "id": "1482_20200_00004",
+  "ptr": [
+   "A00+A04"
+  ],
+  "jp": "ｔａｌｋ２０２００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1482_20200_00018",
+  "ptr": [
+   "B18+B1C"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1482_20200_00024",
+  "ptr": [
+   "B30+B34",
+   "BB0+BB4",
+   "C80+C84"
+  ],
+  "jp": "{N14}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1482_20200_00028",
+  "ptr": [
+   "B40+B44"
+  ],
+  "jp": "フッ………………見つけた。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00044",
+  "ptr": [
+   "B58+B5C"
+  ],
+  "jp": "投下準備！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00050",
+  "ptr": [
+   "BC0+BC4"
+  ],
+  "jp": "うまく行ったか……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00064",
+  "ptr": [
+   "C18+C1C"
+  ],
+  "jp": "{N22}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1482_20200_00068",
+  "ptr": [
+   "C28+C2C"
+  ],
+  "jp": "ピキピキ！ピキキ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0007C",
+  "ptr": [
+   "C90+C94"
+  ],
+  "jp": "何？……",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00088",
+  "ptr": [
+   "CA8+CAC"
+  ],
+  "jp": "フッ……そうか、来たか。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_000A4",
+  "ptr": [
+   "D84+D88",
+   "EA0+EA4"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1482_20200_000A8",
+  "ptr": [
+   "D94+D98"
+  ],
+  "jp": "くそっ！遅かったか！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_000C0",
+  "ptr": [
+   "DAC+DB0"
+  ],
+  "jp": "会長！いたぞ！敵だ！………会長！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_000E4",
+  "ptr": [
+   "DC4+DC8"
+  ],
+  "jp": "くそっ！通じねぇのかよ！？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00100",
+  "ptr": [
+   "E38+E3C",
+   "F88+F8C",
+   "11D4+11D8",
+   "1854+1858",
+   "1F40+1F44"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1482_20200_00104",
+  "ptr": [
+   "E48+E4C"
+  ],
+  "jp": "あっ……あれは！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00118",
+  "ptr": [
+   "EB0+EB4"
+  ],
+  "jp": "あぁ……俺にも分かるぜ、",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00134",
+  "ptr": [
+   "EC8+ECC"
+  ],
+  "jp": "初めて見る相手なのによぉ……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00154",
+  "ptr": [
+   "EE0+EE4"
+  ],
+  "jp": "ドルガイヤーの記憶が俺の中に流れて来やがる！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00184",
+  "ptr": [
+   "F30+F34"
+  ],
+  "jp": "あいつは……あいつはザグレウス！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_001A8",
+  "ptr": [
+   "F98+F9C",
+   "12AC+12B0"
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_001B0",
+  "ptr": [
+   "FB0+FB4"
+  ],
+  "jp": "龍の右腕……鉄鋼烈風ザグレウスです！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_001D8",
+  "ptr": [
+   "1024+1028"
+  ],
+  "jp": "{N51}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1482_20200_001DC",
+  "ptr": [
+   "1034+1038"
+  ],
+  "jp": "ウウッ……！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_001EC",
+  "ptr": [
+   "104C+1050"
+  ],
+  "jp": "敵……アイツハ敵……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00204",
+  "ptr": [
+   "11E4+11E8"
+  ],
+  "jp": "きゃあ！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00210",
+  "ptr": [
+   "1260+1264"
+  ],
+  "jp": "ガーディアンが復活したってこた、",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00234",
+  "ptr": [
+   "1278+127C"
+  ],
+  "jp": "近くにプリンセスがいるってことか！？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0025C",
+  "ptr": [
+   "12C4+12C8"
+  ],
+  "jp": "感じます……この感じ……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00278",
+  "ptr": [
+   "12DC+12E0"
+  ],
+  "jp": "ディアナが……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00288",
+  "ptr": [
+   "1308+130C"
+  ],
+  "jp": "プリンセス・ディアナが近くにいます！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_002B0",
+  "ptr": [
+   "133C+1340"
+  ],
+  "jp": "どこだ！？どこにいる？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_002C8",
+  "ptr": [
+   "1370+1374"
+  ],
+  "jp": "……ザグレウスの中です！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_002E4",
+  "ptr": [
+   "13A4+13A8"
+  ],
+  "jp": "なに？…………あっ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_002FC",
+  "ptr": [
+   "14C4+14C8"
+  ],
+  "jp": "くっ！どうなってんだよ！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00318",
+  "ptr": [
+   "14DC+14E0"
+  ],
+  "jp": "何でプリンセスがこっちを攻撃するんだ！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00340",
+  "ptr": [
+   "14F4+14F8"
+  ],
+  "jp": "ミューズ、何かの間違いじゃねぇのか！？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00368",
+  "ptr": [
+   "1528+152C"
+  ],
+  "jp": "いいえ、間違いありません、",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00384",
+  "ptr": [
+   "1540+1544"
+  ],
+  "jp": "私には分かるんです……ザグレウスの中には……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_003B4",
+  "ptr": [
+   "1558+155C"
+  ],
+  "jp": "ディアナが………でも……でも……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_003D8",
+  "ptr": [
+   "15A8+15AC"
+  ],
+  "jp": "ド……ドル……ガイヤー………！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_003F8",
+  "ptr": [
+   "15F8+15FC"
+  ],
+  "jp": "……操られてる？クロスロードにか！？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00420",
+  "ptr": [
+   "162C+1630"
+  ],
+  "jp": "うかつでした。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00430",
+  "ptr": [
+   "1644+1648"
+  ],
+  "jp": "予測出来ることだったのに……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00450",
+  "ptr": [
+   "1678+167C"
+  ],
+  "jp": "どうする！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0045C",
+  "ptr": [
+   "16AC+16B0"
+  ],
+  "jp": "ディアナを目覚めさせます！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00478",
+  "ptr": [
+   "16E0+16E4"
+  ],
+  "jp": "できるのか？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00488",
+  "ptr": [
+   "1714+1718"
+  ],
+  "jp": "ザグレウスのコックピットさえわかれば……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_004B4",
+  "ptr": [
+   "1748+174C"
+  ],
+  "jp": "わかるぜ！奴のコックピットは……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_004D8",
+  "ptr": [
+   "1760+1764"
+  ],
+  "jp": "頭だ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_004E0",
+  "ptr": [
+   "1864+1868"
+  ],
+  "jp": "{T2}ディアナ！お願い、じっとしてて！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00504",
+  "ptr": [
+   "1890+1894",
+   "1F9C+1FA0"
+  ],
+  "jp": "{N02}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1482_20200_00508",
+  "ptr": [
+   "18A0+18A4"
+  ],
+  "jp": "{T1}ウッ……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00514",
+  "ptr": [
+   "18B0+18B4"
+  ],
+  "jp": "敵……敵……倒ス……！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0052C",
+  "ptr": [
+   "1970+1974"
+  ],
+  "jp": "くそ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00534",
+  "ptr": [
+   "1988+198C"
+  ],
+  "jp": "これじゃ危なっかしくて近づけやしねぇぜ！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00560",
+  "ptr": [
+   "19A0+19A4"
+  ],
+  "jp": "まったくこの暴れ馬……いや暴れ鳥か。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00588",
+  "ptr": [
+   "19CC+19D0"
+  ],
+  "jp": "ロボットでなけりゃ、走り回らせて",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_005AC",
+  "ptr": [
+   "19E4+19E8"
+  ],
+  "jp": "疲れたとこをふん捕まえてやるんだが……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_005D4",
+  "ptr": [
+   "1A18+1A1C"
+  ],
+  "jp": "疲れさせる……！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_005E8",
+  "ptr": [
+   "1A30+1A34"
+  ],
+  "jp": "フォイゾン……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_005F8",
+  "ptr": [
+   "1A48+1A4C"
+  ],
+  "jp": "フォイゾンを消耗させればいいんだわ……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00620",
+  "ptr": [
+   "1A7C+1A80"
+  ],
+  "jp": "ふぉいぞん？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00630",
+  "ptr": [
+   "1AB0+1AB4"
+  ],
+  "jp": "はい。",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00638",
+  "ptr": [
+   "1AC8+1ACC"
+  ],
+  "jp": "ガーディアン達の力の源……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00654",
+  "ptr": [
+   "1AE0+1AE4"
+  ],
+  "jp": "それがフォイゾンです。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0066C",
+  "ptr": [
+   "1B0C+1B10"
+  ],
+  "jp": "フォイゾンを使い切ってしまえば、",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00690",
+  "ptr": [
+   "1B24+1B28"
+  ],
+  "jp": "回復するまでガーディアンは動けません！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_006B8",
+  "ptr": [
+   "1B58+1B5C"
+  ],
+  "jp": "ガーディアンも、疲れるってことか？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_006DC",
+  "ptr": [
+   "1B70+1B74"
+  ],
+  "jp": "どうすりゃいい？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_006F0",
+  "ptr": [
+   "1B88+1B8C"
+  ],
+  "jp": "やっぱり、走り回らせんのか？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00710",
+  "ptr": [
+   "1BBC+1BC0"
+  ],
+  "jp": "スピードでは鉄鋼烈風にかないません。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00738",
+  "ptr": [
+   "1BD4+1BD8"
+  ],
+  "jp": "……攻撃しましょう。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00750",
+  "ptr": [
+   "1C00+1C04"
+  ],
+  "jp": "急速な自己修復には、",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00768",
+  "ptr": [
+   "1C18+1C1C"
+  ],
+  "jp": "大量のフォイゾンが消費されるはずです。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00790",
+  "ptr": [
+   "1C4C+1C50"
+  ],
+  "jp": "……ぶん殴って、",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_007A4",
+  "ptr": [
+   "1C64+1C68"
+  ],
+  "jp": "ノばしちまえばいいってことか？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_007C4",
+  "ptr": [
+   "1C98+1C9C"
+  ],
+  "jp": "ええっと……はい。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_007D8",
+  "ptr": [
+   "1CCC+1CD0"
+  ],
+  "jp": "そりゃ話が早え～や。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_007F0",
+  "ptr": [
+   "1CE4+1CE8"
+  ],
+  "jp": "お～し、安心しなミューズ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0080C",
+  "ptr": [
+   "1CFC+1D00"
+  ],
+  "jp": "お前を必ず姉ちゃんのとこへ連れてってやる！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00838",
+  "ptr": [
+   "1D74+1D78"
+  ],
+  "jp": "いけね、攻撃しちまった。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00854",
+  "ptr": [
+   "1D8C+1D90"
+  ],
+  "jp": "どうすりゃいい、ミューズ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00870",
+  "ptr": [
+   "1DA4+1DA8"
+  ],
+  "jp": "あいつ、敵に操られてるだけなんだろ！？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00898",
+  "ptr": [
+   "1DD8+1DDC"
+  ],
+  "jp": "そうです……そうです！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_008B0",
+  "ptr": [
+   "1DF0+1DF4"
+  ],
+  "jp": "早くディアナを目覚めさせないと！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_008D4",
+  "ptr": [
+   "1E08+1E0C"
+  ],
+  "jp": "……このままじゃ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_008E8",
+  "ptr": [
+   "1E3C+1E40"
+  ],
+  "jp": "とっ捕まえりゃ、正気に戻せるのか？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0090C",
+  "ptr": [
+   "1E70+1E74"
+  ],
+  "jp": "え？は……はい！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00920",
+  "ptr": [
+   "1EA4+1EA8"
+  ],
+  "jp": "よっしゃ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_0092C",
+  "ptr": [
+   "1EBC+1EC0"
+  ],
+  "jp": "今からザグレウスに近づく！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00948",
+  "ptr": [
+   "1ED4+1ED8"
+  ],
+  "jp": "舌かむなよ！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00958",
+  "ptr": [
+   "1F50+1F54"
+  ],
+  "jp": "{T2}大地！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00964",
+  "ptr": [
+   "1F60+1F64"
+  ],
+  "jp": "ザグレウスのスピードが鈍りました！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_00988",
+  "ptr": [
+   "1F70+1F74"
+  ],
+  "jp": "近づくなら今です！！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_009A0",
+  "ptr": [
+   "1FAC+1FB0"
+  ],
+  "jp": "{T1}ハァ……ハァ……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1482_20200_009B4",
+  "ptr": [
+   "1FBC+1FC0"
+  ],
+  "jp": "敵……敵メ………！！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

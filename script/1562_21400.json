@@ -1,0 +1,28 @@
+[
+ {
+  "id": "1562_21400_00004",
+  "ptr": [
+   "58+5C"
+  ],
+  "jp": "ｔａｌｋ２１４００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1562_21400_00018",
+  "ptr": [
+   "B8+BC"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ }
+]

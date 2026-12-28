@@ -1,0 +1,145 @@
+[
+ {
+  "id": "1531_6011_00004",
+  "ptr": [
+   "160+164"
+  ],
+  "jp": "ＴＡＬＫ０６０１１",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1531_6011_00018",
+  "ptr": [
+   "440+444"
+  ],
+  "jp": "ミューズ、２４－０１",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_00030",
+  "ptr": [
+   "488+48C"
+  ],
+  "jp": "ミューズ、２４－０２",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_00048",
+  "ptr": [
+   "4D0+4D4"
+  ],
+  "jp": "ミューズ、３０－０２",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_00060",
+  "ptr": [
+   "518+51C"
+  ],
+  "jp": "ミューズ、？？－０１－１",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_0007C",
+  "ptr": [
+   "560+564"
+  ],
+  "jp": "ミューズ、？？－０１－２",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_00098",
+  "ptr": [
+   "5A8+5AC"
+  ],
+  "jp": "ミューズ、？？－０１－３",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_000B4",
+  "ptr": [
+   "5F0+5F4"
+  ],
+  "jp": "ミューズ、？？－０１－４",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_000D0",
+  "ptr": [
+   "638+63C"
+  ],
+  "jp": "ミューズ、？？－０２－１",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_000EC",
+  "ptr": [
+   "680+684"
+  ],
+  "jp": "ミューズ、？？－０２－２",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1531_6011_00108",
+  "ptr": [
+   "6C8+6CC"
+  ],
+  "jp": "ミューズ、？？－０２－３",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

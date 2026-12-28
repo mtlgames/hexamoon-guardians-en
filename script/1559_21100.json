@@ -1,0 +1,745 @@
+[
+ {
+  "id": "1559_21100_00004",
+  "ptr": [
+   "558+55C"
+  ],
+  "jp": "ｔａｌｋ２１１００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1559_21100_00018",
+  "ptr": [
+   "738+73C",
+   "DD8+DDC"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_00024",
+  "ptr": [
+   "758+75C"
+  ],
+  "jp": "{N14}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_00028",
+  "ptr": [
+   "768+76C"
+  ],
+  "jp": "{T2}やはり追って来たか！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00044",
+  "ptr": [
+   "778+77C"
+  ],
+  "jp": "これ以上シン様には近づけさせんぞ！！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0006C",
+  "ptr": [
+   "A3C+A40"
+  ],
+  "jp": "{N02}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_00070",
+  "ptr": [
+   "A4C+A50"
+  ],
+  "jp": "{T2}ナメられたもんだねぇ。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0008C",
+  "ptr": [
+   "AB8+ABC"
+  ],
+  "jp": "{N06}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_00090",
+  "ptr": [
+   "AC8+ACC"
+  ],
+  "jp": "{T1}この程度の鋼板、ドラゴンガイヤーには紙も同然。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_000C4",
+  "ptr": [
+   "B34+B38"
+  ],
+  "jp": "{N03}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_000C8",
+  "ptr": [
+   "B44+B48"
+  ],
+  "jp": "{T2}セレン、出力に変化は？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_000E4",
+  "ptr": [
+   "BB0+BB4"
+  ],
+  "jp": "{N05}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_000E8",
+  "ptr": [
+   "BC0+BC4"
+  ],
+  "jp": "{T1}問題ないよ、アル姉。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00100",
+  "ptr": [
+   "BD0+BD4"
+  ],
+  "jp": "むしろ上昇してるぐらい！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0011C",
+  "ptr": [
+   "C3C+C40"
+  ],
+  "jp": "{N01}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_00120",
+  "ptr": [
+   "C4C+C50"
+  ],
+  "jp": "{T2}御願いします、大地。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00138",
+  "ptr": [
+   "CA8+CAC"
+  ],
+  "jp": "{N00}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1559_21100_0013C",
+  "ptr": [
+   "CB8+CBC"
+  ],
+  "jp": "おうっ！任しときなって！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00158",
+  "ptr": [
+   "E60+E64"
+  ],
+  "jp": "シン様！！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00164",
+  "ptr": [
+   "EA0+EA4"
+  ],
+  "jp": "……いいザマだな。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00178",
+  "ptr": [
+   "ED4+ED8"
+  ],
+  "jp": "脱出します。お支度を！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00190",
+  "ptr": [
+   "F08+F0C"
+  ],
+  "jp": "脱出だと？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0019C",
+  "ptr": [
+   "F3C+F40"
+  ],
+  "jp": "ヘルシーカーを爆破します……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_001BC",
+  "ptr": [
+   "F54+F58"
+  ],
+  "jp": "ドラゴンガイヤーもろとも！！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_001DC",
+  "ptr": [
+   "F88+F8C"
+  ],
+  "jp": "フッ……女の浅知恵とはこの事だな。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00200",
+  "ptr": [
+   "FBC+FC0"
+  ],
+  "jp": "シン様？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0020C",
+  "ptr": [
+   "FF0+FF4"
+  ],
+  "jp": "手ぬるいと言っている！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00224",
+  "ptr": [
+   "1008+100C"
+  ],
+  "jp": "あの化物がその程度で倒せると思うか！！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0024C",
+  "ptr": [
+   "103C+1040"
+  ],
+  "jp": "……し、しかし……！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00264",
+  "ptr": [
+   "1070+1074"
+  ],
+  "jp": "『十字路』に誘い込め。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0027C",
+  "ptr": [
+   "10B0+10B4"
+  ],
+  "jp": "……シン……様？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00290",
+  "ptr": [
+   "10E4+10E8"
+  ],
+  "jp": "聞こえなかったか？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_002A4",
+  "ptr": [
+   "10FC+1100"
+  ],
+  "jp": "『十字路』だ！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_002B4",
+  "ptr": [
+   "1130+1134"
+  ],
+  "jp": "……私に……『ウロボロスの顎』を開けと……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_002E0",
+  "ptr": [
+   "1164+1168"
+  ],
+  "jp": "お前に度重なる失敗を償う機会をやろうと言うのだ。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00314",
+  "ptr": [
+   "117C+1180"
+  ],
+  "jp": "ためらうことはあるまい。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00330",
+  "ptr": [
+   "11A4+11A8",
+   "123C+1240"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0033C",
+  "ptr": [
+   "11E4+11E8"
+  ],
+  "jp": "はっきり言わなくてはわからんのか？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00360",
+  "ptr": [
+   "11FC+1200"
+  ],
+  "jp": "わが栄光のために……『死ね』と言っている！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0038C",
+  "ptr": [
+   "1254+1258"
+  ],
+  "jp": "ハッ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00394",
+  "ptr": [
+   "1288+128C"
+  ],
+  "jp": "そこかぁ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_003A0",
+  "ptr": [
+   "12C8+12CC"
+  ],
+  "jp": "い……いねぇ。逃げられたか！？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_003C0",
+  "ptr": [
+   "1318+131C"
+  ],
+  "jp": "動体反応！下よ、大地！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_003D8",
+  "ptr": [
+   "1330+1334"
+  ],
+  "jp": "中央部に向かってる！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_003F0",
+  "ptr": [
+   "1364+1368"
+  ],
+  "jp": "まぁ、大胆だこと。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00404",
+  "ptr": [
+   "1398+139C"
+  ],
+  "jp": "露骨ね。",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00410",
+  "ptr": [
+   "13B0+13B4"
+  ],
+  "jp": "ワナ……いえ、誘っているのかしら？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00434",
+  "ptr": [
+   "13E4+13E8"
+  ],
+  "jp": "ワナで結構！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00444",
+  "ptr": [
+   "13FC+1400"
+  ],
+  "jp": "乗ってやろうぜ、大地！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0045C",
+  "ptr": [
+   "1430+1434"
+  ],
+  "jp": "ぜ～んぜん負ける気しないもんね！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00480",
+  "ptr": [
+   "1464+1468"
+  ],
+  "jp": "……行きましょう、大地。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_0049C",
+  "ptr": [
+   "147C+1480"
+  ],
+  "jp": "きっと、あの人です。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_004B4",
+  "ptr": [
+   "14B0+14B4"
+  ],
+  "jp": "あの人？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_004C0",
+  "ptr": [
+   "14C8+14CC"
+  ],
+  "jp": "あのトンガリ頭のことか？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_004DC",
+  "ptr": [
+   "14FC+1500"
+  ],
+  "jp": "ええ……",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_004E8",
+  "ptr": [
+   "1514+1518"
+  ],
+  "jp": "私は、行かなくてはならない。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1559_21100_00508",
+  "ptr": [
+   "152C+1530"
+  ],
+  "jp": "……そんな気がするんです。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

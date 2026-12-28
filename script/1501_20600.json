@@ -1,0 +1,210 @@
+[
+ {
+  "id": "1501_20600_00004",
+  "ptr": [
+   "19C+1A0"
+  ],
+  "jp": "ｔａｌｋ２０６００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1501_20600_00018",
+  "ptr": [
+   "23C+240"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1501_20600_00024",
+  "ptr": [
+   "334+338"
+  ],
+  "jp": "{N05}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1501_20600_00028",
+  "ptr": [
+   "344+348"
+  ],
+  "jp": "{T1}システム……パワーダウン……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_00048",
+  "ptr": [
+   "354+358"
+  ],
+  "jp": "オートリカバリー……カウントスタート……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_00074",
+  "ptr": [
+   "3C0+3C4"
+  ],
+  "jp": "{N04}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1501_20600_00078",
+  "ptr": [
+   "3D0+3D4"
+  ],
+  "jp": "{T2}やったね。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_00088",
+  "ptr": [
+   "3E0+3E4"
+  ],
+  "jp": "これでしばらくペンテウスは動けないよね？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_000B4",
+  "ptr": [
+   "44C+450"
+  ],
+  "jp": "{N02}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1501_20600_000B8",
+  "ptr": [
+   "45C+460"
+  ],
+  "jp": "{T2}ああ。",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_000C4",
+  "ptr": [
+   "46C+470"
+  ],
+  "jp": "このまま一気に片づけるぜ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_000E0",
+  "ptr": [
+   "4F0+4F4"
+  ],
+  "jp": "{N44}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1501_20600_000E4",
+  "ptr": [
+   "500+504"
+  ],
+  "jp": "ちっ！タービンをやられたか。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_00104",
+  "ptr": [
+   "510+514"
+  ],
+  "jp": "整備班、１度ヘルシーカーに帰還する！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_0012C",
+  "ptr": [
+   "520+524"
+  ],
+  "jp": "新しい機体の準備を急がせろ！！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1501_20600_0014C",
+  "ptr": [
+   "5B8+5BC"
+  ],
+  "jp": "ｔｔＢｅｔＢａｔｔｌｅ０５",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

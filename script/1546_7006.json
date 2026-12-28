@@ -1,0 +1,808 @@
+[
+ {
+  "id": "1546_7006_00004",
+  "ptr": [
+   "804+808"
+  ],
+  "jp": "ＴＡＬＫ０７００６",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1546_7006_00030",
+  "ptr": [
+   "9D4+9D8"
+  ],
+  "jp": "７００６、ディアナと、１回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00050",
+  "ptr": [
+   "A24+A28"
+  ],
+  "jp": "７００６、アルテミスと、１回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00070",
+  "ptr": [
+   "A74+A78"
+  ],
+  "jp": "７００６、ルーンと、１回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0008C",
+  "ptr": [
+   "AC4+AC8"
+  ],
+  "jp": "７００６、セレンと、１回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_000A8",
+  "ptr": [
+   "BE8+BEC"
+  ],
+  "jp": "７００６、ディアナと、ＯＫ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_000C4",
+  "ptr": [
+   "C38+C3C"
+  ],
+  "jp": "７００６、アルテミスと、ＯＫ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_000E4",
+  "ptr": [
+   "C88+C8C"
+  ],
+  "jp": "７００６、ルーンと、ＯＫ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00100",
+  "ptr": [
+   "CD8+CDC"
+  ],
+  "jp": "ミューズ～どうしたんだ、心配したんだぜ？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0012C",
+  "ptr": [
+   "D00+D04"
+  ],
+  "jp": "え？な、何がですか？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00144",
+  "ptr": [
+   "D28+D2C"
+  ],
+  "jp": "シューギョーシキにも出ないでどうしたの？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00170",
+  "ptr": [
+   "D40+D44"
+  ],
+  "jp": "……何かあったの？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00184",
+  "ptr": [
+   "D68+D6C"
+  ],
+  "jp": "い、いえ、別に……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00198",
+  "ptr": [
+   "D90+D94"
+  ],
+  "jp": "さっき、何で逃げたりしたんだ？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_001B8",
+  "ptr": [
+   "DB8+DBC"
+  ],
+  "jp": "え、あ、に、逃げたりなんか……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_001D8",
+  "ptr": [
+   "DE0+DE4"
+  ],
+  "jp": "名前呼んだんだぜ？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_001EC",
+  "ptr": [
+   "E08+E0C"
+  ],
+  "jp": "え？そ、そうなんですか？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00208",
+  "ptr": [
+   "E20+E24"
+  ],
+  "jp": "聞こえなかったんですね……きっと……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00230",
+  "ptr": [
+   "E48+E4C"
+  ],
+  "jp": "……聞こえなかったって？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0024C",
+  "ptr": [
+   "E70+E74"
+  ],
+  "jp": "ん？これ何かしら？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00260",
+  "ptr": [
+   "E98+E9C"
+  ],
+  "jp": "……包帯？……ミューズ、",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0027C",
+  "ptr": [
+   "EB0+EB4"
+  ],
+  "jp": "おめぇどっかケガしてんのか？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0029C",
+  "ptr": [
+   "ED8+EDC"
+  ],
+  "jp": "い、いえ、ケガなんてどこにも……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_002C0",
+  "ptr": [
+   "F00+F04"
+  ],
+  "jp": "いいから見せてみろ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_002D8",
+  "ptr": [
+   "F28+F2C"
+  ],
+  "jp": "あ、大地、大丈夫ですから、本当に……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00300",
+  "ptr": [
+   "F50+F54"
+  ],
+  "jp": "いいから見せろって！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00318",
+  "ptr": [
+   "F78+F7C"
+  ],
+  "jp": "ミューズ？それ……どうしたの？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00338",
+  "ptr": [
+   "FA0+FA4"
+  ],
+  "jp": "ミューズ！？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00348",
+  "ptr": [
+   "FC8+FCC"
+  ],
+  "jp": "な、何でもありません。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00360",
+  "ptr": [
+   "FE0+FE4"
+  ],
+  "jp": "す、少し……かぶれてしまっただけです……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0038C",
+  "ptr": [
+   "1008+100C"
+  ],
+  "jp": "少しって、そんなに包帯巻いてるじゃねぇか？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_003B8",
+  "ptr": [
+   "1020+1024"
+  ],
+  "jp": "釜先生には診てもらったのかよ？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_003D8",
+  "ptr": [
+   "1048+104C"
+  ],
+  "jp": "そんな……大ゲサです……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_003F4",
+  "ptr": [
+   "1070+1074"
+  ],
+  "jp": "大ゲサなモンか。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00408",
+  "ptr": [
+   "1088+108C"
+  ],
+  "jp": "何か大ごとだったらどうすんだよ？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0042C",
+  "ptr": [
+   "10B0+10B4"
+  ],
+  "jp": "そうよ、トライアースには私達ヘキサムーンの",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00458",
+  "ptr": [
+   "10C8+10CC"
+  ],
+  "jp": "人間には合わない物があるのかもしれないし……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00488",
+  "ptr": [
+   "10F0+10F4"
+  ],
+  "jp": "立てるのか？何なら俺がおぶって……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_004AC",
+  "ptr": [
+   "1118+111C"
+  ],
+  "jp": "いえ、本当に大丈夫ですから、この通り。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_004D4",
+  "ptr": [
+   "1140+1144"
+  ],
+  "jp": "本当にご心配かけてすみません。包帯だらけの姿が",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00504",
+  "ptr": [
+   "1158+115C"
+  ],
+  "jp": "みっともなくて、つい隠れてしまったんです。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00530",
+  "ptr": [
+   "1170+1174"
+  ],
+  "jp": "それだけです……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00544",
+  "ptr": [
+   "1198+119C"
+  ],
+  "jp": "………本当かよ？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00558",
+  "ptr": [
+   "11C0+11C4"
+  ],
+  "jp": "えぇ……さ、教室に戻りましょう。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0057C",
+  "ptr": [
+   "11E8+11EC"
+  ],
+  "jp": "包帯だらけの姿を見られたくなくて隠れてた",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_005A8",
+  "ptr": [
+   "1200+1204"
+  ],
+  "jp": "……な～んて、ミューズらしくないわよね。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_005D4",
+  "ptr": [
+   "1218+121C"
+  ],
+  "jp": "……どうする大地？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_005E8",
+  "ptr": [
+   "1240+1244"
+  ],
+  "jp": "う～ん……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_005F4",
+  "ptr": [
+   "1258+125C"
+  ],
+  "jp": "{R80}{G80}{B00}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1546_7006_00600",
+  "ptr": [
+   "1268+126C"
+  ],
+  "jp": "　　無理矢理にでも保健室に連れて行く",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00628",
+  "ptr": [
+   "1280+1284"
+  ],
+  "jp": "　　大丈夫って言ってるし、様子を見る",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00650",
+  "ptr": [
+   "12E4+12E8"
+  ],
+  "jp": "{RA0}{GA0}{BB0}{continue}",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1546_7006_0065C",
+  "ptr": [
+   "136C+1370"
+  ],
+  "jp": "え？あ……だ、大地？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00674",
+  "ptr": [
+   "1394+1398"
+  ],
+  "jp": "そんな格好して大丈夫もくそもあっか！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_0069C",
+  "ptr": [
+   "13AC+13B0"
+  ],
+  "jp": "保健室に行くぞ！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_006B0",
+  "ptr": [
+   "13D4+13D8"
+  ],
+  "jp": "え？あ！ほ、本当に大丈夫ですから……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_006D8",
+  "ptr": [
+   "13FC+1400"
+  ],
+  "jp": "いいから！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_006E4",
+  "ptr": [
+   "1424+1428"
+  ],
+  "jp": "あっ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_006EC",
+  "ptr": [
+   "15A0+15A4"
+  ],
+  "jp": "７００６、ディアナと、ＮＧ",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00708",
+  "ptr": [
+   "15F0+15F4"
+  ],
+  "jp": "７００６、アルテミスと、ＮＧ",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00728",
+  "ptr": [
+   "1640+1644"
+  ],
+  "jp": "７００６、ルーンと、ＮＧ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1546_7006_00744",
+  "ptr": [
+   "1690+1694"
+  ],
+  "jp": "７００６、セレンと、ＮＧ",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

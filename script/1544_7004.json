@@ -1,0 +1,171 @@
+[
+ {
+  "id": "1544_7004_00004",
+  "ptr": [
+   "220+224"
+  ],
+  "jp": "ＴＡＬＫ０７００４",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1544_7004_00018",
+  "ptr": [
+   "450+454"
+  ],
+  "jp": "７００４、ディアナと、１回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00038",
+  "ptr": [
+   "4A0+4A4"
+  ],
+  "jp": "７００４、アルテミスと、１回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00058",
+  "ptr": [
+   "4F0+4F4"
+  ],
+  "jp": "７００４、ルーンと、１回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00074",
+  "ptr": [
+   "540+544"
+  ],
+  "jp": "７００４、セレンと、１回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00090",
+  "ptr": [
+   "654+658"
+  ],
+  "jp": "７００４、ディアナと、２回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_000B0",
+  "ptr": [
+   "6A4+6A8"
+  ],
+  "jp": "７００４、アルテミスと、２回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_000D0",
+  "ptr": [
+   "6F4+6F8"
+  ],
+  "jp": "７００４、ルーンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_000EC",
+  "ptr": [
+   "744+748"
+  ],
+  "jp": "７００４、セレンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00108",
+  "ptr": [
+   "864+868"
+  ],
+  "jp": "７００４、ディアナと、屋上に",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00128",
+  "ptr": [
+   "8B4+8B8"
+  ],
+  "jp": "７００４、アルテミスと、屋上に",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00148",
+  "ptr": [
+   "904+908"
+  ],
+  "jp": "７００４、ルーンと、屋上に",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1544_7004_00164",
+  "ptr": [
+   "954+958"
+  ],
+  "jp": "７００４、セレンと、屋上に",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

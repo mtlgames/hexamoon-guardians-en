@@ -1,0 +1,266 @@
+[
+ {
+  "id": "1484_20000_00004",
+  "ptr": [
+   "330+334"
+  ],
+  "jp": "ｔａｌｋ２００００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1484_20000_00018",
+  "ptr": [
+   "3E8+3EC"
+  ],
+  "jp": "戦闘マップテストプログラム",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00034",
+  "ptr": [
+   "3F8+3FC",
+   "73C+740"
+  ],
+  "jp": "Ｌ１Ｒ１：番号増減１",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_0004C",
+  "ptr": [
+   "408+40C",
+   "74C+750"
+  ],
+  "jp": "Ｌ２Ｒ２：番号増減１０",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00064",
+  "ptr": [
+   "418+41C",
+   "75C+760"
+  ],
+  "jp": "○ボタン：決定",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00074",
+  "ptr": [
+   "434+438",
+   "76C+770"
+  ],
+  "jp": "ＭａｐＮｏ：{R40}{G40}{Bff}{H0}",
+  "en": "",
+  "max": 23,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_0008C",
+  "ptr": [
+   "72C+730"
+  ],
+  "jp": "{Rff}{Gff}{Bff}戦闘マップテストプログラム",
+  "en": "",
+  "max": 35,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_000B0",
+  "ptr": [
+   "864+868"
+  ],
+  "jp": "{Rff}{Gff}{Bff}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1484_20000_000BC",
+  "ptr": [
+   "874+878"
+  ],
+  "jp": "ＭＡＰ０１　学校　　　　フリーメニュー",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_000E4",
+  "ptr": [
+   "884+888"
+  ],
+  "jp": "ＭＡＰ０２　街　　　　　ＭＡＰ１４",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00108",
+  "ptr": [
+   "894+898"
+  ],
+  "jp": "ＭＡＰ０３　湿原　　　　ＭＡＰ１５",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_0012C",
+  "ptr": [
+   "8A4+8A8"
+  ],
+  "jp": "ＭＡＰ０４　森　　　　　ＭＡＰ１６",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00150",
+  "ptr": [
+   "8B4+8B8"
+  ],
+  "jp": "ＭＡＰ０５　　　　　　　ＭＡＰ１７",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00174",
+  "ptr": [
+   "8C4+8C8"
+  ],
+  "jp": "ＭＡＰ０６　　　　　　　ＭＡＰ１８",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00198",
+  "ptr": [
+   "8D4+8D8"
+  ],
+  "jp": "ＭＡＰ０７　郊外　　　　ＭＡＰ１９",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_001BC",
+  "ptr": [
+   "8E4+8E8"
+  ],
+  "jp": "ＭＡＰ０８　火山地帯　　ＭＡＰ２０　水面テスト",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_001EC",
+  "ptr": [
+   "8F4+8F8"
+  ],
+  "jp": "ＭＡＰ０９　　　　　　　ＭＡＰ２１　歪みテスト",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_0021C",
+  "ptr": [
+   "904+908"
+  ],
+  "jp": "ＭＡＰ１０　　　　　　　ＭＡＰ２２",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_00240",
+  "ptr": [
+   "914+918"
+  ],
+  "jp": "ＭＡＰ１１　　　　　　　全体アニメーション",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1484_20000_0026C",
+  "ptr": [
+   "924+928"
+  ],
+  "jp": "ＭＡＰ１２　　　　　　　ショーキャラ劇テスト",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

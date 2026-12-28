@@ -1,0 +1,145 @@
+[
+ {
+  "id": "1535_6015_00004",
+  "ptr": [
+   "110+114"
+  ],
+  "jp": "ＴＡＬＫ０６０１５",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1535_6015_00018",
+  "ptr": [
+   "3F0+3F4"
+  ],
+  "jp": "睦、２４－０１",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_00028",
+  "ptr": [
+   "438+43C"
+  ],
+  "jp": "睦、２４－０２",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_00038",
+  "ptr": [
+   "480+484"
+  ],
+  "jp": "睦、３０－０２",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_00048",
+  "ptr": [
+   "4C8+4CC"
+  ],
+  "jp": "睦、？？－０１－１",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_0005C",
+  "ptr": [
+   "510+514"
+  ],
+  "jp": "睦、？？－０１－２",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_00070",
+  "ptr": [
+   "558+55C"
+  ],
+  "jp": "睦、？？－０１－３",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_00084",
+  "ptr": [
+   "5A0+5A4"
+  ],
+  "jp": "睦、？？－０１－４",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_00098",
+  "ptr": [
+   "5E8+5EC"
+  ],
+  "jp": "睦、？？－０２－１",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_000AC",
+  "ptr": [
+   "630+634"
+  ],
+  "jp": "睦、？？－０２－２",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1535_6015_000C0",
+  "ptr": [
+   "678+67C"
+  ],
+  "jp": "睦、？？－０２－３",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

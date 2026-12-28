@@ -1,0 +1,210 @@
+[
+ {
+  "id": "1541_7001_00004",
+  "ptr": [
+   "27C+280"
+  ],
+  "jp": "ＴＡＬＫ０７００１",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1541_7001_00018",
+  "ptr": [
+   "4AC+4B0"
+  ],
+  "jp": "７００１、ディアナと、１回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_00038",
+  "ptr": [
+   "4FC+500"
+  ],
+  "jp": "７００１、アルテミスと、１回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_00058",
+  "ptr": [
+   "54C+550"
+  ],
+  "jp": "７００１、ルーンと、１回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_00074",
+  "ptr": [
+   "59C+5A0"
+  ],
+  "jp": "ミューズちゃん？講堂に行く途中で",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_00098",
+  "ptr": [
+   "5B4+5B8"
+  ],
+  "jp": "見たような気もするけど……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_000B4",
+  "ptr": [
+   "5DC+5E0"
+  ],
+  "jp": "そう言えば終業式の時いなかったな？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_000D8",
+  "ptr": [
+   "5F4+5F8"
+  ],
+  "jp": "どうしたんだろ？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_000EC",
+  "ptr": [
+   "708+70C"
+  ],
+  "jp": "７００１、ディアナと、２回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_0010C",
+  "ptr": [
+   "758+75C"
+  ],
+  "jp": "７００１、アルテミスと、２回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_0012C",
+  "ptr": [
+   "7A8+7AC"
+  ],
+  "jp": "７００１、ルーンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_00148",
+  "ptr": [
+   "7F8+7FC"
+  ],
+  "jp": "７００１、セレンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_00164",
+  "ptr": [
+   "918+91C"
+  ],
+  "jp": "７００１、ディアナと、屋上に",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_00184",
+  "ptr": [
+   "968+96C"
+  ],
+  "jp": "７００１、アルテミスと、屋上に",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_001A4",
+  "ptr": [
+   "9B8+9BC"
+  ],
+  "jp": "７００１、ルーンと、屋上に",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1541_7001_001C0",
+  "ptr": [
+   "A08+A0C"
+  ],
+  "jp": "７００１、セレンと、屋上に",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

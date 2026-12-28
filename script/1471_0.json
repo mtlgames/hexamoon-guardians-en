@@ -1,0 +1,41 @@
+[
+ {
+  "id": "1471_0_00004",
+  "ptr": [
+   "64+68"
+  ],
+  "jp": "ｔａｌｋ０００００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1471_0_00018",
+  "ptr": [
+   "250+254"
+  ],
+  "jp": "{Rff}{Gff}{Bff}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1471_0_00024",
+  "ptr": [
+   "744+748"
+  ],
+  "jp": "ありえない",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ }
+]

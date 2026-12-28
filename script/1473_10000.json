@@ -1,0 +1,6755 @@
+[
+ {
+  "id": "1473_10000_00004",
+  "ptr": [
+   "41EC+41F0"
+  ],
+  "jp": "ＴＡＬＫ１００００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1473_10000_00018",
+  "ptr": [
+   "42BC+42C0"
+  ],
+  "jp": "……ミュ……ミューズ。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00030",
+  "ptr": [
+   "43F8+43FC"
+  ],
+  "jp": "ミューズ……ミューズ！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0004C",
+  "ptr": [
+   "4474+4478"
+  ],
+  "jp": "！！",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00054",
+  "ptr": [
+   "44E8+44EC"
+  ],
+  "jp": "……気がついた？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00068",
+  "ptr": [
+   "4528+452C"
+  ],
+  "jp": "む……睦？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00074",
+  "ptr": [
+   "45A0+45A4"
+  ],
+  "jp": "……良かった……",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00088",
+  "ptr": [
+   "45E0+45E4"
+  ],
+  "jp": "お……俺ぁ……？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0009C",
+  "ptr": [
+   "4620+4624"
+  ],
+  "jp": "……丸１日眠ってたのよ。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_000B8",
+  "ptr": [
+   "4638+463C"
+  ],
+  "jp": "まったく、よく寝るわね～。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_000D4",
+  "ptr": [
+   "4678+467C"
+  ],
+  "jp": "そうか……俺ぁ……俺ぁ……あいつに負けて……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00104",
+  "ptr": [
+   "46B8+46BC"
+  ],
+  "jp": "……あれ？意外と平然としてるな～。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00128",
+  "ptr": [
+   "4708+470C"
+  ],
+  "jp": "あ……先生！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00138",
+  "ptr": [
+   "4748+474C"
+  ],
+  "jp": "……え！？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00144",
+  "ptr": [
+   "47A4+47A8"
+  ],
+  "jp": "あら轟堂君……目が覚めた？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00160",
+  "ptr": [
+   "47BC+47C0"
+  ],
+  "jp": "顔色いいじゃない。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00174",
+  "ptr": [
+   "47FC+4800"
+  ],
+  "jp": "あ……え？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00180",
+  "ptr": [
+   "4830+4834"
+  ],
+  "jp": "……熱も引いたようねぇ……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0019C",
+  "ptr": [
+   "4848+484C"
+  ],
+  "jp": "大丈夫？気分悪くない？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_001B4",
+  "ptr": [
+   "48C0+48C4"
+  ],
+  "jp": "え、あ……は……はぁ……先生……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_001D8",
+  "ptr": [
+   "48D8+48DC"
+  ],
+  "jp": "何で……先生がここに？……ん？ここ？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00200",
+  "ptr": [
+   "48F0+48F4"
+  ],
+  "jp": "てゆーか、ここはどこだ？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0021C",
+  "ptr": [
+   "4930+4934"
+  ],
+  "jp": "ほ……保健室？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0022C",
+  "ptr": [
+   "4948+494C"
+  ],
+  "jp": "か、釜先生！？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0023C",
+  "ptr": [
+   "4960+4964"
+  ],
+  "jp": "え？あ？お？……む……睦～！？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0025C",
+  "ptr": [
+   "49B8+49BC"
+  ],
+  "jp": "……おっそ～い。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00270",
+  "ptr": [
+   "4A04+4A08"
+  ],
+  "jp": "じゃ、行きましょうか。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00288",
+  "ptr": [
+   "4A1C+4A20"
+  ],
+  "jp": "立てる？轟堂君。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0029C",
+  "ptr": [
+   "4A5C+4A60"
+  ],
+  "jp": "どこへ？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_002A8",
+  "ptr": [
+   "4AB4+4AB8"
+  ],
+  "jp": "みんなのトコに決まってるでしょ？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_002CC",
+  "ptr": [
+   "4B50+4B54"
+  ],
+  "jp": "……あぁ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_002D8",
+  "ptr": [
+   "4BFC+4C00"
+  ],
+  "jp": "な……何だぁこいつぁ！？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_002F4",
+  "ptr": [
+   "4C30+4C34"
+  ],
+  "jp": "轟堂～！！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00300",
+  "ptr": [
+   "4C70+4C74",
+   "70CC+70D0"
+  ],
+  "jp": "……え？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0030C",
+  "ptr": [
+   "4D10+4D14"
+  ],
+  "jp": "ダイチ～！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00318",
+  "ptr": [
+   "4DB0+4DB4"
+  ],
+  "jp": "てめぇ！生きてやがったかぁ！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00338",
+  "ptr": [
+   "4E50+4E54"
+  ],
+  "jp": "お体の方はもういいのですか！？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00358",
+  "ptr": [
+   "4EF0+4EF4"
+  ],
+  "jp": "歩いたりして大丈夫なの！？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00374",
+  "ptr": [
+   "4F90+4F94"
+  ],
+  "jp": "……本当に良かった。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0038C",
+  "ptr": [
+   "5030+5034"
+  ],
+  "jp": "水臭いぞ轟堂～！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_003A0",
+  "ptr": [
+   "5048+504C"
+  ],
+  "jp": "バット１本残して消えおって～……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_003C4",
+  "ptr": [
+   "5060+5064"
+  ],
+  "jp": "わしゃ～どれだけ心配したことか～！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_003E8",
+  "ptr": [
+   "5100+5104"
+  ],
+  "jp": "本当ですよ！私達にまで秘密にするなんて！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00414",
+  "ptr": [
+   "5140+5144"
+  ],
+  "jp": "あ？お？み、みんな……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0042C",
+  "ptr": [
+   "5158+515C"
+  ],
+  "jp": "ガンマ、八木、おめぇ達まで？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0044C",
+  "ptr": [
+   "518C+5190"
+  ],
+  "jp": "ようこそ機動要塞ガンダルバへ……轟堂大地君。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0047C",
+  "ptr": [
+   "51CC+51D0"
+  ],
+  "jp": "ガ……ガンダルバ？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00490",
+  "ptr": [
+   "5234+5238"
+  ],
+  "jp": "無事で何よりだ、轟堂君。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_004AC",
+  "ptr": [
+   "5274+5278"
+  ],
+  "jp": "か……会長！？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_004BC",
+  "ptr": [
+   "52B4+52B8"
+  ],
+  "jp": "全員、揃ったようだな。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_004D4",
+  "ptr": [
+   "532C+5330"
+  ],
+  "jp": "……ガンダルバってな、いったい何なんだ？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00500",
+  "ptr": [
+   "536C+5370",
+   "749C+74A0"
+  ],
+  "jp": "……うむ。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0050C",
+  "ptr": [
+   "53A0+53A4"
+  ],
+  "jp": "そのお話……私にも聞かせてください。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00534",
+  "ptr": [
+   "54B8+54BC"
+  ],
+  "jp": "ミューズ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00540",
+  "ptr": [
+   "5558+555C"
+  ],
+  "jp": "ミュ～ズ～！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00550",
+  "ptr": [
+   "55F8+55FC"
+  ],
+  "jp": "おお、ミューズさん！？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00568",
+  "ptr": [
+   "5698+569C"
+  ],
+  "jp": "ミューズ！？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00578",
+  "ptr": [
+   "5738+573C"
+  ],
+  "jp": "ミュー……ズ？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00588",
+  "ptr": [
+   "5778+577C"
+  ],
+  "jp": "……ミューズ！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00598",
+  "ptr": [
+   "5818+581C"
+  ],
+  "jp": "大地……",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_005A4",
+  "ptr": [
+   "5830+5834"
+  ],
+  "jp": "よかった……本当に……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_005BC",
+  "ptr": [
+   "58A0+58A4"
+  ],
+  "jp": "……葦浦君。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_005CC",
+  "ptr": [
+   "58E0+58E4"
+  ],
+  "jp": "申しわけありません。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_005E4",
+  "ptr": [
+   "58F8+58FC"
+  ],
+  "jp": "お引き止めしたんですが、どうしても……と。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00610",
+  "ptr": [
+   "59A0+59A4"
+  ],
+  "jp": "私は大丈夫です。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00624",
+  "ptr": [
+   "59B8+59BC"
+  ],
+  "jp": "出血さえ止まれば、なんてことありません。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00650",
+  "ptr": [
+   "59F8+59FC"
+  ],
+  "jp": "……で、でもよ。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00664",
+  "ptr": [
+   "5A70+5A74"
+  ],
+  "jp": "大丈夫です。ほら！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00678",
+  "ptr": [
+   "5B10+5B14"
+  ],
+  "jp": "あっ、ダメよ！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00688",
+  "ptr": [
+   "5B50+5B54"
+  ],
+  "jp": "……なんともありません。ね？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_006A8",
+  "ptr": [
+   "5BA8+5BAC"
+  ],
+  "jp": "ミューズ……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_006B8",
+  "ptr": [
+   "5BDC+5BE0"
+  ],
+  "jp": "……これで全員揃いました。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_006D4",
+  "ptr": [
+   "5C58+5C5C"
+  ],
+  "jp": "……アルテミス？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_006E8",
+  "ptr": [
+   "5C8C+5C90"
+  ],
+  "jp": "……そろそろ教えていただけないでしょうか？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00714",
+  "ptr": [
+   "5CA4+5CA8"
+  ],
+  "jp": "会長さん……あなた達のこと……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00734",
+  "ptr": [
+   "5CBC+5CC0"
+  ],
+  "jp": "そして……本当のことを……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00750",
+  "ptr": [
+   "5CF0+5CF4"
+  ],
+  "jp": "本当の……こと？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00764",
+  "ptr": [
+   "5D6C+5D70"
+  ],
+  "jp": "……『ヴァ・ハーラ』",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0077C",
+  "ptr": [
+   "5DAC+5DB0"
+  ],
+  "jp": "……ヴァ・ハーラ？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00790",
+  "ptr": [
+   "5DEC+5DF0"
+  ],
+  "jp": "それが、反逆王に……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_007A8",
+  "ptr": [
+   "5E04+5E08"
+  ],
+  "jp": "プリンセス・ミューズの兄上に",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_007C8",
+  "ptr": [
+   "5E1C+5E20"
+  ],
+  "jp": "取り憑いている者の正体です。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_007E8",
+  "ptr": [
+   "5E68+5E6C",
+   "A94C+A950",
+   "BCA8+BCAC",
+   "D700+D704"
+  ],
+  "jp": "……！！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_007F4",
+  "ptr": [
+   "5EF8+5EFC"
+  ],
+  "jp": "な、何だと？そいつぁ一体何者なんだ！？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0081C",
+  "ptr": [
+   "5F38+5F3C"
+  ],
+  "jp": "宇宙の歪みが生んだ邪悪な意識体……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00840",
+  "ptr": [
+   "5F78+5F7C"
+  ],
+  "jp": "そいつがミューズの兄貴を操ってるってのか！？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00870",
+  "ptr": [
+   "6014+6018"
+  ],
+  "jp": "ヴァ……ハーラ……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00884",
+  "ptr": [
+   "606C+6070"
+  ],
+  "jp": "そいつが……そいつが本当の敵……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_008A8",
+  "ptr": [
+   "60E4+60E8"
+  ],
+  "jp": "そいつぁ一体何をしようってんだ！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_008CC",
+  "ptr": [
+   "60FC+6100"
+  ],
+  "jp": "それに……何であんたがそんなこと知ってるんだ！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_008FC",
+  "ptr": [
+   "6114+6118"
+  ],
+  "jp": "機動要塞って一体何なんだ！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00918",
+  "ptr": [
+   "6154+6158"
+  ],
+  "jp": "あんた……あんた達ぁ……一体何者なんだ！？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00944",
+  "ptr": [
+   "617C+6180",
+   "6248+624C",
+   "63CC+63D0",
+   "7F18+7F1C",
+   "805C+8060",
+   "82F4+82F8",
+   "839C+83A0",
+   "9EC4+9EC8",
+   "A9E4+A9E8",
+   "B16C+B170",
+   "C188+C18C"
+  ],
+  "jp": "……………",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00950",
+  "ptr": [
+   "61BC+61C0"
+  ],
+  "jp": "話してくれるんだろうなぁ……会長！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00974",
+  "ptr": [
+   "6210+6214"
+  ],
+  "jp": "ここでは何だ……少し歩こうか……轟堂君。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_009A0",
+  "ptr": [
+   "62F4+62F8"
+  ],
+  "jp": "さて……何からどう話したらいいものかな。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_009CC",
+  "ptr": [
+   "6334+6338"
+  ],
+  "jp": "もったいつけんなよ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_009E4",
+  "ptr": [
+   "6374+6378"
+  ],
+  "jp": "少々込み入った話なものでね。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00A04",
+  "ptr": [
+   "638C+6390"
+  ],
+  "jp": "どう説明したら理解してもらえるか……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00A2C",
+  "ptr": [
+   "6424+6428"
+  ],
+  "jp": "ヴァ・ハーラって言ったな……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00A4C",
+  "ptr": [
+   "643C+6440"
+  ],
+  "jp": "ミューズの兄貴に取り憑いてるって、",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00A70",
+  "ptr": [
+   "6454+6458"
+  ],
+  "jp": "そいつぁ一体何者なんだ？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00A8C",
+  "ptr": [
+   "6494+6498"
+  ],
+  "jp": "ヘキサムーンのあるこの宇宙とも",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00AAC",
+  "ptr": [
+   "64AC+64B0"
+  ],
+  "jp": "地球のある宇宙とも、時間と空間を遙かに隔てた",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00ADC",
+  "ptr": [
+   "64C4+64C8"
+  ],
+  "jp": "別の宇宙が存在する。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00AF4",
+  "ptr": [
+   "652C+6530"
+  ],
+  "jp": "そこで生じた空間の歪みから生まれし",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00B18",
+  "ptr": [
+   "6544+6548"
+  ],
+  "jp": "邪悪な意識体……それがヴァ・ハーラ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00B40",
+  "ptr": [
+   "65AC+65B0"
+  ],
+  "jp": "……どこかで聞いたことはあります。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00B64",
+  "ptr": [
+   "65C4+65C8"
+  ],
+  "jp": "この宇宙には実体を持たない",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00B80",
+  "ptr": [
+   "65DC+65E0"
+  ],
+  "jp": "意識のみの存在がいるという話を……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00BA4",
+  "ptr": [
+   "6644+6648"
+  ],
+  "jp": "その……ヴァ・ハーラってのがそうなのか？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00BD0",
+  "ptr": [
+   "66AC+66B0"
+  ],
+  "jp": "そうです。しかも歪んだ悪の意識しか持たない、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00C00",
+  "ptr": [
+   "66C4+66C8"
+  ],
+  "jp": "我々とは決して相容れぬ存在です。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00C24",
+  "ptr": [
+   "671C+6720"
+  ],
+  "jp": "で、そのナントカって奴ぁ何を狙っているんだ？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00C54",
+  "ptr": [
+   "6734+6738"
+  ],
+  "jp": "あんたの話じゃ、こことは違う宇宙から",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00C7C",
+  "ptr": [
+   "674C+6750"
+  ],
+  "jp": "わざわざヘキサムーンに来たことになる。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00CA4",
+  "ptr": [
+   "67B4+67B8"
+  ],
+  "jp": "そうです。なぜ、何の為に兄の体に取り憑いてまで",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00CD4",
+  "ptr": [
+   "67CC+67D0"
+  ],
+  "jp": "ガーディアンを手に入れようとするのですか！？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00D04",
+  "ptr": [
+   "6834+6838"
+  ],
+  "jp": "……よくはわからないけど、これだけの設備を",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00D30",
+  "ptr": [
+   "684C+6850"
+  ],
+  "jp": "持つあなた達でも倒せない程の相手でしょう？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00D5C",
+  "ptr": [
+   "68B4+68B8"
+  ],
+  "jp": "そうだよ、十分凄い力持ってるじゃんか？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00D84",
+  "ptr": [
+   "691C+6920"
+  ],
+  "jp": "この上、ガーディアンの強大なエネルギーを手にし",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00DB4",
+  "ptr": [
+   "6934+6938"
+  ],
+  "jp": "一体何をしようと言うのですか？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00DD4",
+  "ptr": [
+   "699C+69A0"
+  ],
+  "jp": "……ガーディアンは道具に過ぎません。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00DFC",
+  "ptr": [
+   "69B4+69B8"
+  ],
+  "jp": "目的を達するために必要な、道具です。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00E24",
+  "ptr": [
+   "6A54+6A58"
+  ],
+  "jp": "道具？……ガーディアンが？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00E40",
+  "ptr": [
+   "6ABC+6AC0"
+  ],
+  "jp": "ガーディアンの力を何に使うというんです？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00E6C",
+  "ptr": [
+   "6AD4+6AD8"
+  ],
+  "jp": "まさか……会長さん達を倒す為に？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00E90",
+  "ptr": [
+   "6B14+6B18"
+  ],
+  "jp": "奴の狙いがその程度のことなら",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00EB0",
+  "ptr": [
+   "6B2C+6B30"
+  ],
+  "jp": "まだ良いのですが……",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00EC8",
+  "ptr": [
+   "6B78+6B7C",
+   "BCD0+BCD4"
+  ],
+  "jp": "……？",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00ED0",
+  "ptr": [
+   "6BE0+6BE4"
+  ],
+  "jp": "奴は宇宙を作り変えようとしている。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00EF4",
+  "ptr": [
+   "6BF8+6BFC"
+  ],
+  "jp": "全てを混沌に返し、自分が新たな創造主に、",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00F20",
+  "ptr": [
+   "6C10+6C14"
+  ],
+  "jp": "神になろうとしているのです。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00F40",
+  "ptr": [
+   "6C88+6C8C"
+  ],
+  "jp": "う……！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00F4C",
+  "ptr": [
+   "6CF0+6CF4"
+  ],
+  "jp": "宇宙を？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00F58",
+  "ptr": [
+   "6D58+6D5C"
+  ],
+  "jp": "そ……そりゃ～一体？？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00F70",
+  "ptr": [
+   "6DC0+6DC4"
+  ],
+  "jp": "……途方もない話ですね……",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00F8C",
+  "ptr": [
+   "6DD8+6DDC"
+  ],
+  "jp": "でも……新宇宙の創造とヘキサムーン……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00FB4",
+  "ptr": [
+   "6DF0+6DF4"
+  ],
+  "jp": "どんな関係があるというのですか？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_00FD8",
+  "ptr": [
+   "6E58+6E5C"
+  ],
+  "jp": "そうです。いくらガーディアンといえども",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01000",
+  "ptr": [
+   "6E70+6E74"
+  ],
+  "jp": "それ程の力があるとは思えません。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01024",
+  "ptr": [
+   "6EC8+6ECC"
+  ],
+  "jp": "そう、ガーディアンだけでは無理です。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0104C",
+  "ptr": [
+   "6EE0+6EE4"
+  ],
+  "jp": "ですからヘキサムーンが必要だったのです。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01078",
+  "ptr": [
+   "6F48+6F4C"
+  ],
+  "jp": "奴はガーディアンを手に入れる手段として",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_010A0",
+  "ptr": [
+   "6F60+6F64"
+  ],
+  "jp": "ヘキサムーンを支配しただけではない。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_010C8",
+  "ptr": [
+   "6F78+6F7C"
+  ],
+  "jp": "むしろヘキサムーンこそが重要だったのです。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_010F4",
+  "ptr": [
+   "6FD0+6FD4"
+  ],
+  "jp": "どういうことだよ？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01108",
+  "ptr": [
+   "708C+7090"
+  ],
+  "jp": "このヘキサムーンこそが……宇宙の源なのです。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01138",
+  "ptr": [
+   "716C+7170"
+  ],
+  "jp": "ヘ……ヘキサムーンが？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01150",
+  "ptr": [
+   "71D4+71D8"
+  ],
+  "jp": "宇宙の……源？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01160",
+  "ptr": [
+   "723C+7240"
+  ],
+  "jp": "現在、ヘキサムーンは天体の形をしています。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0118C",
+  "ptr": [
+   "7254+7258"
+  ],
+  "jp": "が、いずれ拡散し、ひとつの宇宙となるのです。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_011BC",
+  "ptr": [
+   "726C+7270"
+  ],
+  "jp": "そしてそこで生まれたのが、ヴァ・ハーラと我々。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_011EC",
+  "ptr": [
+   "72D4+72D8"
+  ],
+  "jp": "ということは、会長達は未来から来た……？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01218",
+  "ptr": [
+   "732C+7330"
+  ],
+  "jp": "未来と言う言葉が適当かどうか……文字通り、",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01244",
+  "ptr": [
+   "7344+7348"
+  ],
+  "jp": "別の宇宙と考えていただいた方がいいのかも。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01270",
+  "ptr": [
+   "73AC+73B0"
+  ],
+  "jp": "……ヘキサムーンが爆発して宇宙になって、",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0129C",
+  "ptr": [
+   "73C4+73C8"
+  ],
+  "jp": "そこでヴァ・ハーラと会長達が生まれて、",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_012C4",
+  "ptr": [
+   "73DC+73E0"
+  ],
+  "jp": "ヴァ・ハーラがヘキサムーンにやって来て……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_012F0",
+  "ptr": [
+   "7434+7438"
+  ],
+  "jp": "な、何だか頭が痛くなってきたな。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01314",
+  "ptr": [
+   "753C+7540"
+  ],
+  "jp": "ヘ、ヘキサムーンなくなっちゃうの～！！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0133C",
+  "ptr": [
+   "7594+7598"
+  ],
+  "jp": "プリンセス、ご心配には及びません。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01360",
+  "ptr": [
+   "75AC+75B0"
+  ],
+  "jp": "それはまだまだ……私達には量り知れない程",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0138C",
+  "ptr": [
+   "75C4+75C8"
+  ],
+  "jp": "遠い未来の話です。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_013A0",
+  "ptr": [
+   "762C+7630"
+  ],
+  "jp": "そ、その宇宙で……あなた方が？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_013C0",
+  "ptr": [
+   "7694+7698"
+  ],
+  "jp": "そうです。そこで我々はヴァ・ハーラと共に",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_013EC",
+  "ptr": [
+   "76AC+76B0"
+  ],
+  "jp": "生まれ……永い時を戦って来たのです。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01414",
+  "ptr": [
+   "7770+7774"
+  ],
+  "jp": "で……それがどうしてその……別の宇宙から",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01440",
+  "ptr": [
+   "7788+778C"
+  ],
+  "jp": "こっちの宇宙……うぅややこしい！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01464",
+  "ptr": [
+   "77A0+77A4"
+  ],
+  "jp": "に来ることになっちまったんだ！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01488",
+  "ptr": [
+   "77E0+77E4"
+  ],
+  "jp": "ある時、ヴァ・ハーラが宇宙空間に開いた",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_014B0",
+  "ptr": [
+   "77F8+77FC"
+  ],
+  "jp": "小さな時空のほころびを見つけたのです。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_014D8",
+  "ptr": [
+   "7898+789C"
+  ],
+  "jp": "時空のほころびってぇ……あ！まさか！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01500",
+  "ptr": [
+   "78D8+78DC"
+  ],
+  "jp": "そう……ヘキサムーンの古代文明が築いた時空の門。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01534",
+  "ptr": [
+   "7940+7944"
+  ],
+  "jp": "……ヤヌスゲート！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01548",
+  "ptr": [
+   "7980+7984"
+  ],
+  "jp": "ヤヌスゲートに入り込んだ奴がたどり着いた場所。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01578",
+  "ptr": [
+   "7998+799C"
+  ],
+  "jp": "それは、まだ宇宙を形造る前のヘキサムーン！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_015A4",
+  "ptr": [
+   "7A00+7A04"
+  ],
+  "jp": "ちょうど、ヤヌスゲートが発掘されて、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_015CC",
+  "ptr": [
+   "7A18+7A1C"
+  ],
+  "jp": "その調整が行なわれていた頃だったのね……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_015F8",
+  "ptr": [
+   "7A58+7A5C"
+  ],
+  "jp": "奴はヘキサムーンの中心に眠るエネルギー……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01624",
+  "ptr": [
+   "7A98+7A9C"
+  ],
+  "jp": "いずれ宇宙を形成することとなる巨大なパワーを",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01654",
+  "ptr": [
+   "7AB0+7AB4"
+  ],
+  "jp": "自分の意志で操り、新たなビッグバンを",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0167C",
+  "ptr": [
+   "7AC8+7ACC"
+  ],
+  "jp": "引き起こそうとしているのです。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0169C",
+  "ptr": [
+   "7B30+7B34"
+  ],
+  "jp": "しかしそれには、ヘキサムーンの強固な外殻を",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_016C8",
+  "ptr": [
+   "7B48+7B4C"
+  ],
+  "jp": "破壊しなければなりません。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_016E4",
+  "ptr": [
+   "7BB0+7BB4"
+  ],
+  "jp": "そのために……ガーディアンを！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01708",
+  "ptr": [
+   "7C60+7C64"
+  ],
+  "jp": "奴は自分が落下した地点の調査に来た部隊の隊長",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01738",
+  "ptr": [
+   "7C78+7C7C"
+  ],
+  "jp": "……その肉体を奪いヘキサムーンを占拠。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01760",
+  "ptr": [
+   "7CAC+7CB0"
+  ],
+  "jp": "第３の地に封印されたロストガーディアンの捜索と",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01790",
+  "ptr": [
+   "7CC4+7CC8"
+  ],
+  "jp": "その復活に向け、動き出したのです。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_017B4",
+  "ptr": [
+   "7D90+7D94"
+  ],
+  "jp": "そうだったのですか……",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_017CC",
+  "ptr": [
+   "7DF8+7DFC"
+  ],
+  "jp": "やはり……狙いはヘキサムーンの破壊だったのね。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_017FC",
+  "ptr": [
+   "7E60+7E64"
+  ],
+  "jp": "そのために……シンは……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01818",
+  "ptr": [
+   "7EC8+7ECC"
+  ],
+  "jp": "あぁ……そいつに利用されちまってたわけだ。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01844",
+  "ptr": [
+   "809C+80A0"
+  ],
+  "jp": "……兄を……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01854",
+  "ptr": [
+   "80DC+80E0"
+  ],
+  "jp": "……はい？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01860",
+  "ptr": [
+   "811C+8120"
+  ],
+  "jp": "……兄を救うことはできないでしょうか？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01888",
+  "ptr": [
+   "8134+8138"
+  ],
+  "jp": "ヴァ・ハーラの支配から解放してあげることは！？",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_018B8",
+  "ptr": [
+   "81AC+81B0"
+  ],
+  "jp": "わかりません。プリンセスの兄上の意識が",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_018E0",
+  "ptr": [
+   "81C4+81C8"
+  ],
+  "jp": "どこまで残っているのか……あるいはもう……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0190C",
+  "ptr": [
+   "81DC+81E0"
+  ],
+  "jp": "完全に消されてしまっているかもしれません。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01938",
+  "ptr": [
+   "821C+8220"
+  ],
+  "jp": "………もし……そうなら？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01954",
+  "ptr": [
+   "825C+8260"
+  ],
+  "jp": "……もし……そうなら……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01970",
+  "ptr": [
+   "8274+8278"
+  ],
+  "jp": "お救いすることは難しいかと。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01990",
+  "ptr": [
+   "82B4+82B8"
+  ],
+  "jp": "………やはり……そうですか。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_019B0",
+  "ptr": [
+   "8340+8344"
+  ],
+  "jp": "だ……大丈夫です……すみません。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_019D4",
+  "ptr": [
+   "8374+8378"
+  ],
+  "jp": "バカ……あやまるな。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_019EC",
+  "ptr": [
+   "8468+846C"
+  ],
+  "jp": "で、あんた達は何者なんだ？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01A08",
+  "ptr": [
+   "84A8+84AC"
+  ],
+  "jp": "我々はガンダルバ……はるか彼方……太古の時より",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01A38",
+  "ptr": [
+   "84C0+84C4"
+  ],
+  "jp": "ヴァ・ハーラと戦うことを宿命付けられた一族。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01A68",
+  "ptr": [
+   "8500+8504"
+  ],
+  "jp": "ガンダルバ？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01A78",
+  "ptr": [
+   "85A0+85A4"
+  ],
+  "jp": "太古の……昔から？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01A8C",
+  "ptr": [
+   "8648+864C"
+  ],
+  "jp": "そう……我々の一族は代々奴と戦ってきた。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01AB8",
+  "ptr": [
+   "8660+8664"
+  ],
+  "jp": "宇宙の歴史と同じくらいの昔から……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01ADC",
+  "ptr": [
+   "8700+8704"
+  ],
+  "jp": "どうして？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01AE8",
+  "ptr": [
+   "8768+876C"
+  ],
+  "jp": "何故そうなったのか知る術はありません。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01B10",
+  "ptr": [
+   "8780+8784"
+  ],
+  "jp": "ただ……我々は戦うのみなのです……奴を倒す為に。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01B44",
+  "ptr": [
+   "8798+879C"
+  ],
+  "jp": "それが我ら一族に課せられた使命なのです。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01B70",
+  "ptr": [
+   "8838+883C"
+  ],
+  "jp": "……悲しいさだめですね。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01B8C",
+  "ptr": [
+   "88A0+88A4"
+  ],
+  "jp": "そう、だが逃れることはできません。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01BB0",
+  "ptr": [
+   "88E0+88E4"
+  ],
+  "jp": "釜先生や生徒会の奴らもその……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01BD0",
+  "ptr": [
+   "88F8+88FC"
+  ],
+  "jp": "あんたらの仲間なのか？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01BE8",
+  "ptr": [
+   "8998+899C"
+  ],
+  "jp": "えぇ、月乃葉学園の生徒達はもちろん",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01C0C",
+  "ptr": [
+   "89B0+89B4"
+  ],
+  "jp": "教職員の中にも我々の仲間が大勢います。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01C34",
+  "ptr": [
+   "89C8+89CC"
+  ],
+  "jp": "ずぅ～っと前から。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01C48",
+  "ptr": [
+   "8A20+8A24"
+  ],
+  "jp": "釜先生は我らの中ではベテランの戦士だ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01C70",
+  "ptr": [
+   "8A60+8A64"
+  ],
+  "jp": "釜先生がね～。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01C80",
+  "ptr": [
+   "8AC8+8ACC"
+  ],
+  "jp": "世の中わからんもんじゃの～。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01CA0",
+  "ptr": [
+   "8B14+8B18"
+  ],
+  "jp": "……しっかしバカでけぇな。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01CBC",
+  "ptr": [
+   "8B2C+8B30"
+  ],
+  "jp": "いつの間にこんなもんこしらえてたんだ？？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01CE8",
+  "ptr": [
+   "8BCC+8BD0"
+  ],
+  "jp": "フフ……反対よ、轟堂君。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01D04",
+  "ptr": [
+   "8BE4+8BE8"
+  ],
+  "jp": "この機動要塞の上に、月乃葉学園が建設されたの。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01D34",
+  "ptr": [
+   "8BFC+8C00"
+  ],
+  "jp": "戦闘母艦のアイランドとしてね。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01D54",
+  "ptr": [
+   "8C64+8C68"
+  ],
+  "jp": "私もビックリしたわ～、最初に知らされた時は。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01D84",
+  "ptr": [
+   "8C7C+8C80"
+  ],
+  "jp": "ほら、大地達がヘキサムーンに飛び立った晩よ。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01DB4",
+  "ptr": [
+   "8C94+8C98"
+  ],
+  "jp": "会長、『これから忙しくなるぞ』って。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01DDC",
+  "ptr": [
+   "8CFC+8D00"
+  ],
+  "jp": "その日から、夜を日に継いでの突貫工事じゃ。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01E08",
+  "ptr": [
+   "8D14+8D18"
+  ],
+  "jp": "１ヶ月かけて発進準備を整えてのう。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01E2C",
+  "ptr": [
+   "8D7C+8D80"
+  ],
+  "jp": "そして昨日、加勢に来たっていうわけ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01E54",
+  "ptr": [
+   "8DF4+8DF8"
+  ],
+  "jp": "……１ヶ月？俺達がヘキサムーンに来てからまだ",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01E84",
+  "ptr": [
+   "8E0C+8E10"
+  ],
+  "jp": "ひと晩かそこらしかたってねぇぜ？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01EA8",
+  "ptr": [
+   "8E74+8E78"
+  ],
+  "jp": "地球とヘキサムーンでは時間の速度が違うのだよ。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01ED8",
+  "ptr": [
+   "8E8C+8E90"
+  ],
+  "jp": "ヘキサムーンの１日は地球の約１ヶ月……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01F00",
+  "ptr": [
+   "8ECC+8ED0"
+  ],
+  "jp": "何だ～？んな話聞いてねぇぜ！？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01F20",
+  "ptr": [
+   "8F6C+8F70"
+  ],
+  "jp": "え、あ？……言ってませんでした？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01F44",
+  "ptr": [
+   "8FAC+8FB0"
+  ],
+  "jp": "聞いてねぇ。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01F54",
+  "ptr": [
+   "8FEC+8FF0"
+  ],
+  "jp": "あ！す……すいません！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01F70",
+  "ptr": [
+   "9064+9068"
+  ],
+  "jp": "ま、いいけどよぉ。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01F84",
+  "ptr": [
+   "90CC+90D0"
+  ],
+  "jp": "そうじゃそうじゃ。ミューズさんは悪うない。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01FB0",
+  "ptr": [
+   "90E4+90E8"
+  ],
+  "jp": "轟堂が聞かんかっただけじゃ。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01FD0",
+  "ptr": [
+   "9168+916C"
+  ],
+  "jp": "うるせぇ、ガンマ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_01FE4",
+  "ptr": [
+   "9180+9184"
+  ],
+  "jp": "大体、何でてめぇや八木までここにいるんだ？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02010",
+  "ptr": [
+   "91E8+91EC"
+  ],
+  "jp": "轟堂先輩やミューズさん達いなくなっちゃうし、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02040",
+  "ptr": [
+   "9200+9204"
+  ],
+  "jp": "な～んか葉月先輩の動きも怪しいし……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02068",
+  "ptr": [
+   "9268+926C"
+  ],
+  "jp": "私が発進準備のお手伝いをしてるのを",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0208C",
+  "ptr": [
+   "9280+9284"
+  ],
+  "jp": "かぎつけられちゃって……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_020A8",
+  "ptr": [
+   "9298+929C"
+  ],
+  "jp": "ごまかしきれなくなっちゃったの。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_020CC",
+  "ptr": [
+   "9300+9304"
+  ],
+  "jp": "さすがヒトミ！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_020DC",
+  "ptr": [
+   "93A0+93A4"
+  ],
+  "jp": "フフ……甘いんですよね。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_020F8",
+  "ptr": [
+   "93B8+93BC"
+  ],
+  "jp": "この私に隠し事しようってのが。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02118",
+  "ptr": [
+   "9420+9424"
+  ],
+  "jp": "わしも葉月のはからいで",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02130",
+  "ptr": [
+   "9438+943C"
+  ],
+  "jp": "この要塞に乗せてもらえたんじゃ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02154",
+  "ptr": [
+   "94A0+94A4"
+  ],
+  "jp": "だってぇ……岩馬君ったら大地がいなくなった途端",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02184",
+  "ptr": [
+   "94B8+94BC"
+  ],
+  "jp": "すっかり元気なくしちゃって",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_021A0",
+  "ptr": [
+   "94D0+94D4"
+  ],
+  "jp": "見てられなかったんだもん。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_021BC",
+  "ptr": [
+   "9538+953C"
+  ],
+  "jp": "う～、怪しい～。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_021D0",
+  "ptr": [
+   "95A0+95A4"
+  ],
+  "jp": "ガンマ……ひょっとしてぇ……？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_021F0",
+  "ptr": [
+   "95E0+95E4"
+  ],
+  "jp": "バカもん！生涯のライバルを失うということは、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02220",
+  "ptr": [
+   "95F8+95FC"
+  ],
+  "jp": "男にとってこの上なく寂しいことなのじゃ……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0224C",
+  "ptr": [
+   "9610+9614"
+  ],
+  "jp": "のぅ、轟堂？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0225C",
+  "ptr": [
+   "9668+966C"
+  ],
+  "jp": "俺ぁ全然平気だったがなぁ。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02278",
+  "ptr": [
+   "96E0+96E4"
+  ],
+  "jp": "……冷たいのう。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0228C",
+  "ptr": [
+   "9748+974C"
+  ],
+  "jp": "ま、要するに、大地がいない間に色々あってさ、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_022BC",
+  "ptr": [
+   "9760+9764"
+  ],
+  "jp": "みんなしてこの要塞に乗って駆けつけたってわけよ！",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_022F0",
+  "ptr": [
+   "97D8+97DC"
+  ],
+  "jp": "やれやれ、ヘキサムーンくんだりまで来て、",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0231C",
+  "ptr": [
+   "97F0+97F4"
+  ],
+  "jp": "てめえらのツラを拝まなきゃなんねぇとは……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02348",
+  "ptr": [
+   "9868+986C"
+  ],
+  "jp": "なによぉ～、迷惑だっての～？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02368",
+  "ptr": [
+   "98D0+98D4"
+  ],
+  "jp": "……睦さん。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02378",
+  "ptr": [
+   "9948+994C"
+  ],
+  "jp": "ミューズ？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02384",
+  "ptr": [
+   "9970+9974",
+   "99CC+99D0"
+  ],
+  "jp": "……",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0238C",
+  "ptr": [
+   "9A0C+9A10"
+  ],
+  "jp": "……ま、い～か。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_023A0",
+  "ptr": [
+   "9A80+9A84"
+  ],
+  "jp": "で、どこまで連れていく気だ？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_023C0",
+  "ptr": [
+   "9AE8+9AEC"
+  ],
+  "jp": "もう、ずいぶん昇ったよねぇ？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_023E0",
+  "ptr": [
+   "9B34+9B38"
+  ],
+  "jp": "ここです。",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_023EC",
+  "ptr": [
+   "9BC4+9BC8"
+  ],
+  "jp": "へ？",
+  "en": "",
+  "max": 4,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_023F4",
+  "ptr": [
+   "9C04+9C08"
+  ],
+  "jp": "ここからならよく見える。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02410",
+  "ptr": [
+   "9C44+9C48"
+  ],
+  "jp": "見えるって？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02420",
+  "ptr": [
+   "9CF0+9CF4"
+  ],
+  "jp": "ペンドラゴン級機動攻撃要塞母艦ガンダルバ２世！",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02450",
+  "ptr": [
+   "9D08+9D0C"
+  ],
+  "jp": "……それがこの艦の正式名称だ。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02470",
+  "ptr": [
+   "9D48+9D4C"
+  ],
+  "jp": "ペ、ペンドラ……？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02484",
+  "ptr": [
+   "9F1C+9F20"
+  ],
+  "jp": "……きれい。",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02494",
+  "ptr": [
+   "9F5C+9F60"
+  ],
+  "jp": "……肝心なことをまだ聞いちゃいねぇ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_024BC",
+  "ptr": [
+   "9FC4+9FC8"
+  ],
+  "jp": "……うん？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_024C8",
+  "ptr": [
+   "A004+A008"
+  ],
+  "jp": "あんた達はヴァ・ハーラを追ってたんだろ？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_024F4",
+  "ptr": [
+   "A01C+A020"
+  ],
+  "jp": "何で地球に来てたんだ？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0250C",
+  "ptr": [
+   "A084+A088"
+  ],
+  "jp": "そう言えばそうじゃの～。まっすぐヘキサムーンに",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0253C",
+  "ptr": [
+   "A09C+A0A0"
+  ],
+  "jp": "向かえば良さそうなもんじゃ……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0255C",
+  "ptr": [
+   "A0DC+A0E0"
+  ],
+  "jp": "そのとおりだ。異常を察知した我々もすぐに",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02588",
+  "ptr": [
+   "A0F4+A0F8"
+  ],
+  "jp": "奴の消えた時空のほころびをつきとめ、追跡した。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_025B8",
+  "ptr": [
+   "A10C+A110"
+  ],
+  "jp": "しかし、わずかに位相がずれてしまったのだ。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_025E4",
+  "ptr": [
+   "A174+A178"
+  ],
+  "jp": "それで……たどり着いた所がトライアース？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02610",
+  "ptr": [
+   "A1B4+A1B8"
+  ],
+  "jp": "そう、ゲートを通過し、我々がたどり着いたのは、",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02640",
+  "ptr": [
+   "A1CC+A1D0"
+  ],
+  "jp": "ヴァ・ハーラが転移したと思われるポイントより",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02670",
+  "ptr": [
+   "A1E4+A1E8"
+  ],
+  "jp": "さらに５０年昔の地球でした。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02690",
+  "ptr": [
+   "A23C+A240"
+  ],
+  "jp": "……で？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0269C",
+  "ptr": [
+   "A2A4+A2A8"
+  ],
+  "jp": "奴の狙いがヘキサムーンの破壊であることも、",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_026C8",
+  "ptr": [
+   "A2BC+A2C0"
+  ],
+  "jp": "そしてそのためにロストガーディアンを狙うことも",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_026F8",
+  "ptr": [
+   "A2D4+A2D8"
+  ],
+  "jp": "わかっていました。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0270C",
+  "ptr": [
+   "A32C+A330"
+  ],
+  "jp": "だが、奴が動き出すまでにはまだ５０年あった。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0273C",
+  "ptr": [
+   "A344+A348"
+  ],
+  "jp": "その間に我々は唯一伝承が残っていたガーディアン",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0276C",
+  "ptr": [
+   "A35C+A360"
+  ],
+  "jp": "『ドルガイヤー』の封印地を確保したのです。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02798",
+  "ptr": [
+   "A3B4+A3B8"
+  ],
+  "jp": "そしてその地下にこの機動要塞を隠し、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_027C0",
+  "ptr": [
+   "A3CC+A3D0"
+  ],
+  "jp": "その上に校舎を建て運命の日を待っていたのです。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_027F0",
+  "ptr": [
+   "A424+A428"
+  ],
+  "jp": "交代でコールドスリープに入り、学園の管理、",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0281C",
+  "ptr": [
+   "A43C+A440"
+  ],
+  "jp": "運営を行ないながら機動要塞の改装を続ける……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0284C",
+  "ptr": [
+   "A454+A458"
+  ],
+  "jp": "それは長い日々だった……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02868",
+  "ptr": [
+   "A494+A498"
+  ],
+  "jp": "……何で高校なんだ？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02880",
+  "ptr": [
+   "A4AC+A4B0"
+  ],
+  "jp": "そんなもの造る必要が何であったんだ？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_028A8",
+  "ptr": [
+   "A524+A528"
+  ],
+  "jp": "君を探すためだよ！……轟堂大地君！！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_028D0",
+  "ptr": [
+   "A564+A568"
+  ],
+  "jp": "お……俺？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_028DC",
+  "ptr": [
+   "A5A4+A5A8"
+  ],
+  "jp": "伝承によりドラグーンとなれる者はドルガイヤーの",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0290C",
+  "ptr": [
+   "A5BC+A5C0"
+  ],
+  "jp": "眠る地に生まれた少年であることはわかっていた。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0293C",
+  "ptr": [
+   "A5D4+A5D8"
+  ],
+  "jp": "我々はあらゆる方法でその少年を探し続けた。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02968",
+  "ptr": [
+   "A62C+A630"
+  ],
+  "jp": "月乃葉を中心に、ありとあらゆる場所に",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02990",
+  "ptr": [
+   "A644+A648"
+  ],
+  "jp": "常に観察の目を光らせていました。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_029B4",
+  "ptr": [
+   "A69C+A6A0"
+  ],
+  "jp": "少しでも可能性がある少年はすべてマークし、",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_029E0",
+  "ptr": [
+   "A6B4+A6B8"
+  ],
+  "jp": "その少年の通う幼稚園、保育園、小学校、中学校、",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02A10",
+  "ptr": [
+   "A6CC+A6D0"
+  ],
+  "jp": "くまなく工作員をもぐりこませた。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02A34",
+  "ptr": [
+   "A70C+A710"
+  ],
+  "jp": "我々の月乃葉学園に入学するよう導くために……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02A64",
+  "ptr": [
+   "A74C+A750"
+  ],
+  "jp": "じゃあ……じゃあ、俺も？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02A80",
+  "ptr": [
+   "A78C+A790"
+  ],
+  "jp": "そう、君もその１人。君が学園に入学してからも",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02AB0",
+  "ptr": [
+   "A7A4+A7A8"
+  ],
+  "jp": "我々は慎重に調査、観察を続けた。そして遂に、",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02AE0",
+  "ptr": [
+   "A7BC+A7C0"
+  ],
+  "jp": "君がドラグーンであることを確信したのだよ！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02B0C",
+  "ptr": [
+   "A7FC+A800"
+  ],
+  "jp": "轟堂大地君！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02B1C",
+  "ptr": [
+   "A83C+A840"
+  ],
+  "jp": "そ、それじゃあ！？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02B30",
+  "ptr": [
+   "A87C+A880"
+  ],
+  "jp": "３月９日……あの日、あの時刻にヤヌスゲートが",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02B60",
+  "ptr": [
+   "A894+A898"
+  ],
+  "jp": "開くであろうことは、空間の歪みから",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02B84",
+  "ptr": [
+   "A8AC+A8B0"
+  ],
+  "jp": "１５時間以上も前に我々は割り出していた。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02BB0",
+  "ptr": [
+   "A8EC+A8F0"
+  ],
+  "jp": "そこで君を補習の名目で呼び出したのだ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02BD8",
+  "ptr": [
+   "A98C+A990"
+  ],
+  "jp": "我々の予定通りの時間に君が校庭に現われ、",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02C04",
+  "ptr": [
+   "A9A4+A9A8"
+  ],
+  "jp": "予定通りの時間にヤヌスゲートが開き、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02C2C",
+  "ptr": [
+   "A9BC+A9C0"
+  ],
+  "jp": "予定通りにプリンセスが現れた……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02C50",
+  "ptr": [
+   "AA5C+AA60"
+  ],
+  "jp": "これが真相だ。……偶然などではなかったのだ。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02C80",
+  "ptr": [
+   "AA74+AA78"
+  ],
+  "jp": "君がプリンセス達と出会ったのも、",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02CA4",
+  "ptr": [
+   "AA8C+AA90"
+  ],
+  "jp": "君が……龍の騎士となったのも！！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02CC8",
+  "ptr": [
+   "AB2C+AB30"
+  ],
+  "jp": "ヘキサムーンが……宇宙に……？",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02CE8",
+  "ptr": [
+   "ABCC+ABD0"
+  ],
+  "jp": "ドラゴンガイヤーの力で……ビッグバンを？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02D14",
+  "ptr": [
+   "AC34+AC38"
+  ],
+  "jp": "何てこった……敵の狙いはヘキサムーンなんて",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02D40",
+  "ptr": [
+   "AC4C+AC50"
+  ],
+  "jp": "ちっぽけなものじゃなかったわけか……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02D68",
+  "ptr": [
+   "ACB4+ACB8"
+  ],
+  "jp": "新宇宙の創造……途方もないことを考えるものね。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02D98",
+  "ptr": [
+   "AD1C+AD20"
+  ],
+  "jp": "何にせよ我々の想像以上の敵のようですね。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02DC4",
+  "ptr": [
+   "AD84+AD88"
+  ],
+  "jp": "兄は……いえ、ヴァ・ハーラは今、どこに？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02DF0",
+  "ptr": [
+   "ADEC+ADF0"
+  ],
+  "jp": "それが……",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02DFC",
+  "ptr": [
+   "AE54+AE58"
+  ],
+  "jp": "……わからないのです。",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02E14",
+  "ptr": [
+   "AE6C+AE70"
+  ],
+  "jp": "あの後すぐに周囲をスキャンしたのですが……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02E40",
+  "ptr": [
+   "AED4+AED8"
+  ],
+  "jp": "消えていたんです。忽然と。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02E5C",
+  "ptr": [
+   "AF3C+AF40"
+  ],
+  "jp": "あんなバカでかいもんが、不可解なことにのう。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02E8C",
+  "ptr": [
+   "AFA4+AFA8"
+  ],
+  "jp": "いかに驚異的な再生能力を備えるとはいえ、",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02EB8",
+  "ptr": [
+   "AFBC+AFC0"
+  ],
+  "jp": "このガンダルバの激突をまともに受けて、",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02EE0",
+  "ptr": [
+   "AFD4+AFD8"
+  ],
+  "jp": "すぐに動ける状態にあったとは考えにくい。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02F0C",
+  "ptr": [
+   "B03C+B040"
+  ],
+  "jp": "きっと……回収されたのでしょう。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02F30",
+  "ptr": [
+   "B094+B098"
+  ],
+  "jp": "てことは……",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02F40",
+  "ptr": [
+   "B0FC+B100"
+  ],
+  "jp": "配下がいるということです。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02F5C",
+  "ptr": [
+   "B114+B118"
+  ],
+  "jp": "クロスロード鉄鋼兵団は、",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02F78",
+  "ptr": [
+   "B12C+B130"
+  ],
+  "jp": "まだ滅びてはいないということなのです！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02FA0",
+  "ptr": [
+   "B1AC+B1B0"
+  ],
+  "jp": "おそらく、あまり時間はない。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02FC0",
+  "ptr": [
+   "B1C4+B1C8"
+  ],
+  "jp": "確実に敵は次の手段を講じて来るでしょう。",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_02FEC",
+  "ptr": [
+   "B1DC+B1E0"
+  ],
+  "jp": "今こうしている間にも……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03008",
+  "ptr": [
+   "B2C8+B2CC"
+  ],
+  "jp": "な……何だ……今の？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03020",
+  "ptr": [
+   "B368+B36C"
+  ],
+  "jp": "地震～？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0302C",
+  "ptr": [
+   "B408+B40C"
+  ],
+  "jp": "……何か……妙な揺れ方だったわねぇ……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03054",
+  "ptr": [
+   "B4B8+B4BC"
+  ],
+  "jp": "私だ。",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0305C",
+  "ptr": [
+   "B4EC+B4F0"
+  ],
+  "jp": "あ、台場君、みんなを連れてすぐ艦橋に戻って！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0308C",
+  "ptr": [
+   "B52C+B530"
+  ],
+  "jp": "何事ですか！？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0309C",
+  "ptr": [
+   "B560+B564"
+  ],
+  "jp": "何か……何かが起こりそうな気配なの！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_030C4",
+  "ptr": [
+   "B5A0+B5A4"
+  ],
+  "jp": "……何ですって？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_030D8",
+  "ptr": [
+   "B6AC+B6B0"
+  ],
+  "jp": "何だ！何だ！何があったってんだ！？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_030FC",
+  "ptr": [
+   "B6C4+B6C8"
+  ],
+  "jp": "ヴァ・ハーラが動き出したのか！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03120",
+  "ptr": [
+   "B704+B708"
+  ],
+  "jp": "……報告を！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03130",
+  "ptr": [
+   "B738+B73C"
+  ],
+  "jp": "ただの地震ではありません！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0314C",
+  "ptr": [
+   "B750+B754"
+  ],
+  "jp": "震源の数が多過ぎます！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03164",
+  "ptr": [
+   "B784+B788"
+  ],
+  "jp": "ウエスタパレスを中心とした放射線状に……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03190",
+  "ptr": [
+   "B79C+B7A0"
+  ],
+  "jp": "いや、違う！これは！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_031A8",
+  "ptr": [
+   "B7D0+B7D4"
+  ],
+  "jp": "何かが……何かが地上に現れようとしているわ。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_031D8",
+  "ptr": [
+   "B7E8+B7EC"
+  ],
+  "jp": "巨大な何かが……それも無数に！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_031F8",
+  "ptr": [
+   "B81C+B820"
+  ],
+  "jp": "あ！地表に出ます！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0320C",
+  "ptr": [
+   "B85C+B860"
+  ],
+  "jp": "モニターを！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0321C",
+  "ptr": [
+   "B89C+B8A0",
+   "D044+D048"
+  ],
+  "jp": "な……何だ？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0322C",
+  "ptr": [
+   "B93C+B940"
+  ],
+  "jp": "あ！見てぇ！！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0323C",
+  "ptr": [
+   "B9E8+B9EC"
+  ],
+  "jp": "な……何だ……ありゃあ？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03258",
+  "ptr": [
+   "BA1C+BA20"
+  ],
+  "jp": "きゃぁぁぁぁぁ！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0326C",
+  "ptr": [
+   "BA5C+BA60"
+  ],
+  "jp": "どうした？ミューズ！？",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03284",
+  "ptr": [
+   "BAC4+BAC8"
+  ],
+  "jp": "あ……あぁあぁ……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03298",
+  "ptr": [
+   "BB2C+BB30"
+  ],
+  "jp": "うっ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_032A0",
+  "ptr": [
+   "BB88+BB8C"
+  ],
+  "jp": "あぁ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_032A8",
+  "ptr": [
+   "BBF0+BBF4"
+  ],
+  "jp": "……くっ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_032B4",
+  "ptr": [
+   "BC58+BC5C"
+  ],
+  "jp": "そ……そんな！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_032C4",
+  "ptr": [
+   "BDA8+BDAC"
+  ],
+  "jp": "に……人間？",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_032D4",
+  "ptr": [
+   "BDE8+BDEC"
+  ],
+  "jp": "クリスタルにされた人々で造られたタワーです。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03304",
+  "ptr": [
+   "BE50+BE54"
+  ],
+  "jp": "そんな！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03310",
+  "ptr": [
+   "BEF0+BEF4"
+  ],
+  "jp": "何ということをぉ！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03324",
+  "ptr": [
+   "BF90+BF94"
+  ],
+  "jp": "ひどい、ひどいよぉ！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0333C",
+  "ptr": [
+   "BFF8+BFFC"
+  ],
+  "jp": "……うっ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03348",
+  "ptr": [
+   "C098+C09C"
+  ],
+  "jp": "……何て惨い。",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03358",
+  "ptr": [
+   "C138+C13C"
+  ],
+  "jp": "ゆ、許せねぇ……許せねぇ！！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03378",
+  "ptr": [
+   "C1E4+C1E8"
+  ],
+  "jp": "もう１本……いえ……次々出て来るわ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_033A0",
+  "ptr": [
+   "C2DC+C2E0"
+  ],
+  "jp": "な……何を始める気かしら？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_033BC",
+  "ptr": [
+   "C334+C338"
+  ],
+  "jp": "……葦浦君！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_033CC",
+  "ptr": [
+   "C39C+C3A0",
+   "CAEC+CAF0"
+  ],
+  "jp": "はい！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_033D4",
+  "ptr": [
+   "C424+C428"
+  ],
+  "jp": "サ、サーキット？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_033E8",
+  "ptr": [
+   "C43C+C440"
+  ],
+  "jp": "巨大な、ジオメトロ・サーキットです！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03410",
+  "ptr": [
+   "C470+C474"
+  ],
+  "jp": "何をしやがるつもりだ！？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0342C",
+  "ptr": [
+   "C4A4+C4A8"
+  ],
+  "jp": "前回ヤヌスゲートが開いてからどれくらい",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03454",
+  "ptr": [
+   "C4BC+C4C0"
+  ],
+  "jp": "時間が経っている？",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03468",
+  "ptr": [
+   "C4F0+C4F4"
+  ],
+  "jp": "ローカルバリューで５．７９ラジアン。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03490",
+  "ptr": [
+   "C508+C50C"
+  ],
+  "jp": "グローバルで９１．６ディグリー……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_034B4",
+  "ptr": [
+   "C520+C524"
+  ],
+  "jp": "地球時間に換算すると約２２時間という所です！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_034E4",
+  "ptr": [
+   "C554+C558"
+  ],
+  "jp": "何だ！？会長！どういうことだ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03504",
+  "ptr": [
+   "C588+C58C"
+  ],
+  "jp": "ヤヌスゲートを開くつもりなのだよ。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03528",
+  "ptr": [
+   "C5BC+C5C0"
+  ],
+  "jp": "タワーの中の人々の命を糧とし、",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03548",
+  "ptr": [
+   "C5D4+C5D8"
+  ],
+  "jp": "ヘキサムーンそのものを呑み込むほどの、",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03570",
+  "ptr": [
+   "C5EC+C5F0"
+  ],
+  "jp": "巨大なゲートをな！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03584",
+  "ptr": [
+   "C620+C624"
+  ],
+  "jp": "そんな！そんなことしたら向こうの宇宙の",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_035AC",
+  "ptr": [
+   "C638+C63C"
+  ],
+  "jp": "同じ座標にある『月』と干渉しあっちゃう！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_035D8",
+  "ptr": [
+   "C66C+C670"
+  ],
+  "jp": "すると、どうなるんじゃ？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_035F4",
+  "ptr": [
+   "C6A0+C6A4"
+  ],
+  "jp": "カップ１杯のホットチョコレートに、",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03618",
+  "ptr": [
+   "C6B8+C6BC"
+  ],
+  "jp": "もう１杯分注いだらどうなるかわかる？",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03640",
+  "ptr": [
+   "C6EC+C6F0"
+  ],
+  "jp": "はぁ？",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03648",
+  "ptr": [
+   "C720+C724"
+  ],
+  "jp": "あふれちゃうでしょ？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03660",
+  "ptr": [
+   "C754+C758"
+  ],
+  "jp": "『パウリの排他原理』ですな。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03680",
+  "ptr": [
+   "C788+C78C"
+  ],
+  "jp": "同じ座標に２つの物体が",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03698",
+  "ptr": [
+   "C7A0+C7A4"
+  ],
+  "jp": "同時に存在することはできない……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_036BC",
+  "ptr": [
+   "C7D4+C7D8"
+  ],
+  "jp": "ヘキサムーンのある座標には、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_036DC",
+  "ptr": [
+   "C7EC+C7F0"
+  ],
+  "jp": "あなた方の月が存在しています。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_036FC",
+  "ptr": [
+   "C820+C824"
+  ],
+  "jp": "じゃ、ヘキサムーンを包むほどの",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0371C",
+  "ptr": [
+   "C838+C83C"
+  ],
+  "jp": "ゲートが開いちまったら……！！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0373C",
+  "ptr": [
+   "C86C+C870"
+  ],
+  "jp": "あふれちゃう……ってこと？",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03758",
+  "ptr": [
+   "C8A0+C8A4"
+  ],
+  "jp": "そう、お互いを排除しあって、",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03778",
+  "ptr": [
+   "C8B8+C8BC"
+  ],
+  "jp": "月もヘキサムーンも粉々に砕け散るわ！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_037A0",
+  "ptr": [
+   "C8EC+C8F0"
+  ],
+  "jp": "な……何と！……それはぁ！！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_037C0",
+  "ptr": [
+   "C920+C924"
+  ],
+  "jp": "そんなことになったら……",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_037DC",
+  "ptr": [
+   "C938+C93C"
+  ],
+  "jp": "トライアースも、ただではすみません！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03804",
+  "ptr": [
+   "C96C+C970"
+  ],
+  "jp": "ヴァ・ハーラ……地殻を破るために",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03828",
+  "ptr": [
+   "C984+C988"
+  ],
+  "jp": "２重３重の手段を用意してたってわけね。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03850",
+  "ptr": [
+   "C9B8+C9BC"
+  ],
+  "jp": "野郎……ふざけた真似を！！",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0386C",
+  "ptr": [
+   "C9EC+C9F0"
+  ],
+  "jp": "ヤヌスゲートが作動するまで……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0388C",
+  "ptr": [
+   "CA04+CA08"
+  ],
+  "jp": "我々の時計であと２時間……！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_038AC",
+  "ptr": [
+   "CA38+CA3C"
+  ],
+  "jp": "会長！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_038B4",
+  "ptr": [
+   "CA6C+CA70"
+  ],
+  "jp": "うむ！",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_038BC",
+  "ptr": [
+   "CAA0+CAA4"
+  ],
+  "jp": "ミューズ！みんな！……行くぜ！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_038DC",
+  "ptr": [
+   "CAB8+CABC"
+  ],
+  "jp": "今度こそ最後の戦いだ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_038F4",
+  "ptr": [
+   "CB20+CB24"
+  ],
+  "jp": "待ってよ！ミューズの身体はまだ……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03918",
+  "ptr": [
+   "CB54+CB58"
+  ],
+  "jp": "あ……",
+  "en": "",
+  "max": 6,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03920",
+  "ptr": [
+   "CB88+CB8C"
+  ],
+  "jp": "わ、私は大丈夫です！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03938",
+  "ptr": [
+   "CBBC+CBC0"
+  ],
+  "jp": "何言ってんの！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03948",
+  "ptr": [
+   "CBD4+CBD8"
+  ],
+  "jp": "立ってるのがやっとじゃない！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03968",
+  "ptr": [
+   "CBEC+CBF0"
+  ],
+  "jp": "これでまた出血したらどうするつもり！？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03990",
+  "ptr": [
+   "CC20+CC24"
+  ],
+  "jp": "で、でも……！",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_039A0",
+  "ptr": [
+   "CC54+CC58"
+  ],
+  "jp": "サポート要員をつける必要があるかもしれんな。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_039D0",
+  "ptr": [
+   "CC88+CC8C"
+  ],
+  "jp": "サポート要員？",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_039E0",
+  "ptr": [
+   "CCBC+CCC0"
+  ],
+  "jp": "……睦！",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_039EC",
+  "ptr": [
+   "CCF0+CCF4"
+  ],
+  "jp": "はい～？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_039F8",
+  "ptr": [
+   "CE44+CE48"
+  ],
+  "jp": "龍がこちらに向かっている。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03A14",
+  "ptr": [
+   "CE78+CE7C"
+  ],
+  "jp": "何！？……くっ！もう１歩というところで！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03A40",
+  "ptr": [
+   "CEAC+CEB0"
+  ],
+  "jp": "シン様のご様子はどうなのだ？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03A60",
+  "ptr": [
+   "CEE0+CEE4"
+  ],
+  "jp": "恐るべき回復力よ。",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03A74",
+  "ptr": [
+   "CEF8+CEFC"
+  ],
+  "jp": "ウエスタパレスからお救いした時には、",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03A9C",
+  "ptr": [
+   "CF10+CF14"
+  ],
+  "jp": "もはや助かるまいと思うたが……",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03ABC",
+  "ptr": [
+   "CF44+CF48"
+  ],
+  "jp": "しかし、まだ時間がかかる。",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03AD8",
+  "ptr": [
+   "CF5C+CF60"
+  ],
+  "jp": "今動かすわけにはいかん。",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03AF4",
+  "ptr": [
+   "CF90+CF94"
+  ],
+  "jp": "敵は待ってはくれぬ。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03B0C",
+  "ptr": [
+   "CFA8+CFAC"
+  ],
+  "jp": "我々で迎え撃つのだ……ガーディアンをな！！",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03B38",
+  "ptr": [
+   "D010+D014"
+  ],
+  "jp": "ぐぅお！おあ…あぁ……あぁぁぁぁぁぁ！！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03B64",
+  "ptr": [
+   "D078+D07C"
+  ],
+  "jp": "わ……わからない！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03B78",
+  "ptr": [
+   "D0AC+D0B0"
+  ],
+  "jp": "測定値がおかしい……こんな波形が出るはずがない！",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03BAC",
+  "ptr": [
+   "D0C4+D0C8"
+  ],
+  "jp": "こんな……異常な数値が！……あっ！！",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03BD4",
+  "ptr": [
+   "D0F8+D0FC"
+  ],
+  "jp": "あぁぁぁぁぁぁ！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03BE8",
+  "ptr": [
+   "D19C+D1A0"
+  ],
+  "jp": "うっ！……うぅっ！！",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03C00",
+  "ptr": [
+   "D1B4+D1B8"
+  ],
+  "jp": "……や……やめろ！……やめろシン！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03C24",
+  "ptr": [
+   "D1CC+D1D0"
+  ],
+  "jp": "それ以上……それ以上私の中に入るな！……あぁ！！",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03C58",
+  "ptr": [
+   "D200+D204"
+  ],
+  "jp": "あ……あぁぁ！！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03C6C",
+  "ptr": [
+   "D234+D238"
+  ],
+  "jp": "うわぁぁ！！",
+  "en": "",
+  "max": 12,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03C7C",
+  "ptr": [
+   "D350+D354"
+  ],
+  "jp": "……何故恐れる……何故おまえの心の中には",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03CA8",
+  "ptr": [
+   "D368+D36C"
+  ],
+  "jp": "孤独が巣くっているのだ？",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03CC4",
+  "ptr": [
+   "D39C+D3A0"
+  ],
+  "jp": "……うぅ！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03CD0",
+  "ptr": [
+   "D3D0+D3D4"
+  ],
+  "jp": "長い……永遠に尽きることのない孤独……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03CF8",
+  "ptr": [
+   "D3E8+D3EC"
+  ],
+  "jp": "戦いと……死しかおまえの中にはないのか？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03D24",
+  "ptr": [
+   "D41C+D420"
+  ],
+  "jp": "……何故だ！？何故俺は戦い続けねばならない？",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03D54",
+  "ptr": [
+   "D434+D438"
+  ],
+  "jp": "何故ガンダルバは俺を追って来るのだ！？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03D7C",
+  "ptr": [
+   "D468+D46C"
+  ],
+  "jp": "おまえがヴァ・ハーラだからだ。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03D9C",
+  "ptr": [
+   "D49C+D4A0"
+  ],
+  "jp": "何故、俺はヴァ・ハーラなのだ！？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03DC0",
+  "ptr": [
+   "D4D0+D4D4"
+  ],
+  "jp": "おまえが闇を受け入れたからだ……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03DE4",
+  "ptr": [
+   "D504+D508"
+  ],
+  "jp": "うぅ……おまえの中には何故悲しみがある！？",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03E10",
+  "ptr": [
+   "D51C+D520"
+  ],
+  "jp": "おまえの悲しみは余りに深い……この……この俺をも",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03E44",
+  "ptr": [
+   "D534+D538"
+  ],
+  "jp": "飲み込もうとしている！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03E60",
+  "ptr": [
+   "D568+D56C"
+  ],
+  "jp": "……おまえが俺の友を殺したからだ……何故殺した！？",
+  "en": "",
+  "max": 50,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03E94",
+  "ptr": [
+   "D59C+D5A0"
+  ],
+  "jp": "……おまえが殺さなかったからだ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03EB8",
+  "ptr": [
+   "D5D0+D5D4"
+  ],
+  "jp": "……何？",
+  "en": "",
+  "max": 8,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03EC4",
+  "ptr": [
+   "D604+D608"
+  ],
+  "jp": "……見える……見えるぞ……おまえの心の底が……",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03EF4",
+  "ptr": [
+   "D61C+D620"
+  ],
+  "jp": "違う……おまえは友の死を悲しんでいるのではない。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03F28",
+  "ptr": [
+   "D634+D638"
+  ],
+  "jp": "……おまえの悲しみはもっと古い……そして深い。",
+  "en": "",
+  "max": 46,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03F58",
+  "ptr": [
+   "D668+D66C"
+  ],
+  "jp": "……う！？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03F64",
+  "ptr": [
+   "D69C+D6A0"
+  ],
+  "jp": "そうだ……おまえも望んでいたんだ。心の奥底で……",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03F98",
+  "ptr": [
+   "D6B4+D6B8"
+  ],
+  "jp": "全てが終わるのを……フ……フフ……フハハハハ……",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_03FCC",
+  "ptr": [
+   "D6CC+D6D0"
+  ],
+  "jp": "とっくの昔に絶望していたのだ……生きることにな。",
+  "en": "",
+  "max": 48,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04000",
+  "ptr": [
+   "D734+D738"
+  ],
+  "jp": "おまえの奥底に巣くっているものは絶望だ！",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0402C",
+  "ptr": [
+   "D74C+D750"
+  ],
+  "jp": "おまえは全ての終わりを願っている！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04050",
+  "ptr": [
+   "D764+D768"
+  ],
+  "jp": "だから、友の死をも願っていた！",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04070",
+  "ptr": [
+   "D798+D79C"
+  ],
+  "jp": "嘘だ！俺はそんなもの望んでなどいない！",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04098",
+  "ptr": [
+   "D7B0+D7B4"
+  ],
+  "jp": "俺は……俺は絶望などしていない！！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_040BC",
+  "ptr": [
+   "D7E4+D7E8"
+  ],
+  "jp": "嘘はつけんぞ……俺は今おまえの中にいる……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_040E8",
+  "ptr": [
+   "D7FC+D800"
+  ],
+  "jp": "そしておまえも今、俺の中にいる……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_0410C",
+  "ptr": [
+   "D830+D834"
+  ],
+  "jp": "俺は……俺はぁ！",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04120",
+  "ptr": [
+   "D864+D868"
+  ],
+  "jp": "俺は……おまえだ……そしておまえは……俺……",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04150",
+  "ptr": [
+   "D898+D89C"
+  ],
+  "jp": "俺は……俺は……俺は……俺は！！",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04174",
+  "ptr": [
+   "D8E4+D8E8"
+  ],
+  "jp": "う……うわぁぁぁぁぁぁぁ！！",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1473_10000_04194",
+  "ptr": [
+   "D964+D968"
+  ],
+  "jp": "うわぁぁぁぁぁぁぁぁ！！",
+  "en": "",
+  "max": 24,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

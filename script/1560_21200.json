@@ -1,0 +1,321 @@
+[
+ {
+  "id": "1560_21200_00004",
+  "ptr": [
+   "324+328"
+  ],
+  "jp": "ｔａｌｋ２１２００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1560_21200_00018",
+  "ptr": [
+   "4B4+4B8"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1560_21200_00024",
+  "ptr": [
+   "4D4+4D8",
+   "7E0+7E4",
+   "8C0+8C4",
+   "9A0+9A4",
+   "B1C+B20"
+  ],
+  "jp": "{N14}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1560_21200_00028",
+  "ptr": [
+   "4E4+4E8"
+  ],
+  "jp": "{T2}ヘルシーカーの主動力炉……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00048",
+  "ptr": [
+   "4F4+4F8"
+  ],
+  "jp": "重力子コライド・アクティベーター……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00070",
+  "ptr": [
+   "53C+540"
+  ],
+  "jp": "{T2}通称……『ウロボロス』……",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00090",
+  "ptr": [
+   "54C+550"
+  ],
+  "jp": "フッ……ここが……私の……墓場か。",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_000B4",
+  "ptr": [
+   "780+784",
+   "850+854",
+   "930+934",
+   "A10+A14"
+  ],
+  "jp": "{N45}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1560_21200_000B8",
+  "ptr": [
+   "790+794"
+  ],
+  "jp": "オ待チ申シ上ゲテオリマシタゾ……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_000DC",
+  "ptr": [
+   "7F0+7F4"
+  ],
+  "jp": "{T2}……トゥアーザ・デ・ダナーン？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00100",
+  "ptr": [
+   "800+804"
+  ],
+  "jp": "ブラカンか……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00110",
+  "ptr": [
+   "860+864"
+  ],
+  "jp": "サヨウ……です・さーてぃーん……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00134",
+  "ptr": [
+   "870+874"
+  ],
+  "jp": "『死』ノぶらかんニゴザイマスル……",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00158",
+  "ptr": [
+   "8D0+8D4"
+  ],
+  "jp": "{T2}死神のお前が地獄への道先案内か……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00180",
+  "ptr": [
+   "8E0+8E4"
+  ],
+  "jp": "まさに……適任だな。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00198",
+  "ptr": [
+   "940+944"
+  ],
+  "jp": "『龍』ハ既ニ『十字路』ニ迷イ込ミオリマスル。",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_001C8",
+  "ptr": [
+   "950+954"
+  ],
+  "jp": "コノぶらかんガ、オ連レ申シマスルユエ……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_001F4",
+  "ptr": [
+   "9B0+9B4"
+  ],
+  "jp": "{T2}すまないな、死神。",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_0020C",
+  "ptr": [
+   "9C0+9C4"
+  ],
+  "jp": "お前の世話になるとは思わなかったよ……",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_00234",
+  "ptr": [
+   "A20+A24"
+  ],
+  "jp": "クククク……モッタイナキオコトバ……",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_0025C",
+  "ptr": [
+   "A30+A34"
+  ],
+  "jp": "命ノ息有ル肉ナルモノ悉クニ等シク死ノ安寧ヲ！",
+  "en": "",
+  "max": 44,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_0028C",
+  "ptr": [
+   "A40+A44"
+  ],
+  "jp": "カ、カ、カ、カ、カ、カ、カ……！！",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_002B0",
+  "ptr": [
+   "B2C+B30"
+  ],
+  "jp": "{T2}死の……安寧……",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1560_21200_002C4",
+  "ptr": [
+   "B3C+B40"
+  ],
+  "jp": "そうかも……しれない……そうなのかも……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]

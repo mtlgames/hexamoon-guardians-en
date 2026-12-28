@@ -1,0 +1,145 @@
+[
+ {
+  "id": "1534_6014_00004",
+  "ptr": [
+   "138+13C"
+  ],
+  "jp": "ＴＡＬＫ０６０１４",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1534_6014_00018",
+  "ptr": [
+   "418+41C"
+  ],
+  "jp": "ルーン、２４－０１",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_0002C",
+  "ptr": [
+   "460+464"
+  ],
+  "jp": "ルーン、２４－０２",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_00040",
+  "ptr": [
+   "4A8+4AC"
+  ],
+  "jp": "ルーン、３０－０２",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_00054",
+  "ptr": [
+   "4F0+4F4"
+  ],
+  "jp": "ルーン、？？－０１－１",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_0006C",
+  "ptr": [
+   "538+53C"
+  ],
+  "jp": "ルーン、？？－０１－２",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_00084",
+  "ptr": [
+   "580+584"
+  ],
+  "jp": "ルーン、？？－０１－３",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_0009C",
+  "ptr": [
+   "5C8+5CC"
+  ],
+  "jp": "ルーン、？？－０１－４",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_000B4",
+  "ptr": [
+   "610+614"
+  ],
+  "jp": "ルーン、？？－０２－１",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_000CC",
+  "ptr": [
+   "658+65C"
+  ],
+  "jp": "ルーン、？？－０２－２",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1534_6014_000E4",
+  "ptr": [
+   "6A0+6A4"
+  ],
+  "jp": "ルーン、？？－０２－３",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "debug",
+  "status": "todo",
+  "notes": ""
+ }
+]

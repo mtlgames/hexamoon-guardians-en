@@ -1,0 +1,327 @@
+[
+ {
+  "id": "1545_7005_00004",
+  "ptr": [
+   "370+374"
+  ],
+  "jp": "ＴＡＬＫ０７００５",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1545_7005_00018",
+  "ptr": [
+   "558+55C"
+  ],
+  "jp": "７００５、ディアナと、１回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00038",
+  "ptr": [
+   "5A8+5AC"
+  ],
+  "jp": "７００５、アルテミスと、１回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00058",
+  "ptr": [
+   "5F8+5FC"
+  ],
+  "jp": "７００５、ルーンと、１回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00074",
+  "ptr": [
+   "648+64C"
+  ],
+  "jp": "ミューズちゃん？ここには来てないけど？",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_0009C",
+  "ptr": [
+   "670+674"
+  ],
+  "jp": "そうっすか……わかりました。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_000BC",
+  "ptr": [
+   "688+68C"
+  ],
+  "jp": "おい、セレン次行くぞ！",
+  "en": "",
+  "max": 22,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_000D4",
+  "ptr": [
+   "6B0+6B4"
+  ],
+  "jp": "これは何の薬かしら？",
+  "en": "",
+  "max": 20,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_000EC",
+  "ptr": [
+   "6D8+6DC"
+  ],
+  "jp": "セレ～ン！",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_000F8",
+  "ptr": [
+   "700+704"
+  ],
+  "jp": "あ、ご、ごめんね、新しい物を見るとつい……",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00124",
+  "ptr": [
+   "728+72C"
+  ],
+  "jp": "薬棚なんか見ておもしろいの？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00144",
+  "ptr": [
+   "740+744"
+  ],
+  "jp": "変わった子ね～。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00158",
+  "ptr": [
+   "768+76C"
+  ],
+  "jp": "ったく、しっかり頼むぜセレン。",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00178",
+  "ptr": [
+   "790+794"
+  ],
+  "jp": "ごめんね～、トライアースには珍しい物が",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_001A0",
+  "ptr": [
+   "7A8+7AC"
+  ],
+  "jp": "多くてさ……つい好奇心を刺激されちゃうの。",
+  "en": "",
+  "max": 42,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_001CC",
+  "ptr": [
+   "7D0+7D4"
+  ],
+  "jp": "やれやれ……ん？",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_001E0",
+  "ptr": [
+   "7F8+7FC"
+  ],
+  "jp": "ミュ、ミュー……！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_001F4",
+  "ptr": [
+   "820+824"
+  ],
+  "jp": "ミューズ？",
+  "en": "",
+  "max": 10,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00200",
+  "ptr": [
+   "848+84C"
+  ],
+  "jp": "あ、おい！待てよ！ミューズ……！？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00224",
+  "ptr": [
+   "870+874"
+  ],
+  "jp": "ミューズの奴……何で逃げるんだ？",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00248",
+  "ptr": [
+   "898+89C"
+  ],
+  "jp": "手に何か持ってたみたいだけど、何かしら？",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00274",
+  "ptr": [
+   "9AC+9B0"
+  ],
+  "jp": "７００５、ディアナと、２回目",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_00294",
+  "ptr": [
+   "9FC+A00"
+  ],
+  "jp": "７００５、アルテミスと、２回目",
+  "en": "",
+  "max": 30,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_002B4",
+  "ptr": [
+   "A4C+A50"
+  ],
+  "jp": "７００５、ルーンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1545_7005_002D0",
+  "ptr": [
+   "A9C+AA0"
+  ],
+  "jp": "７００５、セレンと、２回目",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "dialogue",
+  "status": "todo",
+  "notes": ""
+ }
+]

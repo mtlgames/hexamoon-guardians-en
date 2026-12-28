@@ -1,0 +1,237 @@
+[
+ {
+  "id": "1503_21000_00004",
+  "ptr": [
+   "244+248"
+  ],
+  "jp": "ｔａｌｋ２１０００",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "diagnostic",
+  "status": "todo",
+  "notes": "Overlay error label."
+ },
+ {
+  "id": "1503_21000_00018",
+  "ptr": [
+   "320+324"
+  ],
+  "jp": "{N14}",
+  "en": "",
+  "max": 3,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1503_21000_0001C",
+  "ptr": [
+   "330+334"
+  ],
+  "jp": "{T1}このような所で死ぬわけにはいかない……",
+  "en": "",
+  "max": 40,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_00048",
+  "ptr": [
+   "340+344"
+  ],
+  "jp": "退かせてもらう！！",
+  "en": "",
+  "max": 18,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_0005C",
+  "ptr": [
+   "3E0+3E4"
+  ],
+  "jp": "ｔｔＢｅｔＢａｔｔｌｅ０５",
+  "en": "",
+  "max": 26,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_00078",
+  "ptr": [
+   "448+44C",
+   "5A8+5AC"
+  ],
+  "jp": "{RA0}{GA0}{BB0}",
+  "en": "",
+  "max": 9,
+  "fixed": false,
+  "box": "data",
+  "status": "data",
+  "notes": "Parser commands only."
+ },
+ {
+  "id": "1503_21000_00084",
+  "ptr": [
+   "604+608"
+  ],
+  "jp": "へへ、やりすぎだぜ、セレン？",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_000A4",
+  "ptr": [
+   "638+63C"
+  ],
+  "jp": "ちょっと出力調整を間違えたかしら？",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_000C8",
+  "ptr": [
+   "66C+670"
+  ],
+  "jp": "……損傷軽微。いい準備運動になったわ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_000F0",
+  "ptr": [
+   "6A0+6A4"
+  ],
+  "jp": "ルー、もうちょっと暴れたい気分だなぁ。",
+  "en": "",
+  "max": 38,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_00118",
+  "ptr": [
+   "6D4+6D8"
+  ],
+  "jp": "……すさまじいぜ、こいつぁ。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_00138",
+  "ptr": [
+   "6EC+6F0"
+  ],
+  "jp": "歯ごたえなくって物足りねぇくらいだ。",
+  "en": "",
+  "max": 36,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_00160",
+  "ptr": [
+   "704+708"
+  ],
+  "jp": "早く合体しちまや良かったのによ。",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_00184",
+  "ptr": [
+   "738+73C"
+  ],
+  "jp": "すみません……",
+  "en": "",
+  "max": 14,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_00194",
+  "ptr": [
+   "750+754"
+  ],
+  "jp": "鉄鋼合体については記録が少なくて、",
+  "en": "",
+  "max": 34,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_001B8",
+  "ptr": [
+   "768+76C"
+  ],
+  "jp": "ほとんど未知数だったんです。",
+  "en": "",
+  "max": 28,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_001D8",
+  "ptr": [
+   "79C+7A0"
+  ],
+  "jp": "……予想以上ね。",
+  "en": "",
+  "max": 16,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "1503_21000_001EC",
+  "ptr": [
+   "7B4+7B8"
+  ],
+  "jp": "私もこれほどとは思わなかった……",
+  "en": "",
+  "max": 32,
+  "fixed": false,
+  "box": "battle",
+  "status": "todo",
+  "notes": ""
+ }
+]
