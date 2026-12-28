@@ -5,11 +5,11 @@
    "33A0+33A4"
   ],
   "jp": "ＴＡＬＫ１００１０",
-  "en": "",
+  "en": "TALK10010",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -616,11 +616,11 @@
    "AD5C+AD60"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2151,11 +2151,11 @@
    "6144+6148"
   ],
   "jp": "……！",
-  "en": "",
+  "en": "...!",
   "max": 6,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3425,11 +3425,11 @@
    "75EC+75F0"
   ],
   "jp": "……！！",
-  "en": "",
+  "en": "...!!",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4127,11 +4127,11 @@
    "8780+8784"
   ],
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "max": 4,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4972,11 +4972,11 @@
    "9544+9548"
   ],
   "jp": "……？",
-  "en": "",
+  "en": "...?",
   "max": 6,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

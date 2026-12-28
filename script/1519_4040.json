@@ -5,11 +5,11 @@
    "27A4+27A8"
   ],
   "jp": "ＴＡＬＫ０４０４０",
-  "en": "",
+  "en": "TALK04040",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -584,11 +584,11 @@
    "8AD0+8AD4"
   ],
   "jp": "まだ無い。ＢＹ頁",
-  "en": "",
+  "en": "Not made yet. - Page",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1839,11 +1839,11 @@
    "9504+9508"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2229,11 +2229,11 @@
    "5A84+5A88"
   ],
   "jp": "うなれ龍の右腕！吹きすさべ鉄鋼烈風！",
-  "en": "",
+  "en": "Roar, right arm of the dragon! Rage, Steel Gale!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2255,11 +2255,11 @@
    "5BF0+5BF4"
   ],
   "jp": "光れ龍の白刃……舞い踊れ鉄鋼剣士……",
-  "en": "",
+  "en": "Shine, white blade of the dragon...{br}Dance, Steel Swordsman...",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2320,11 +2320,11 @@
    "5E68+5E6C"
   ],
   "jp": "遠き地……",
-  "en": "",
+  "en": "From a distant land...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2333,11 +2333,11 @@
    "5E80+5E84"
   ],
   "jp": "遙けき彼方より来たりし龍の心臓よ！",
-  "en": "",
+  "en": "From beyond the far horizon, O heart of the dragon!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2346,11 +2346,11 @@
    "5EB4+5EB8"
   ],
   "jp": "今こそ帰り来て、",
-  "en": "",
+  "en": "Return to us now,",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,11 +2359,11 @@
    "5ECC+5ED0"
   ],
   "jp": "その姿と力を我が前に顕し示せ！",
-  "en": "",
+  "en": "and show me your form and your power!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2372,11 +2372,11 @@
    "5F00+5F04"
   ],
   "jp": "ヘキサムーンのプリンセスが命ずる！",
-  "en": "",
+  "en": "A princess of Hexamoon commands you!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2671,11 +2671,11 @@
    "647C+6480"
   ],
   "jp": "ＯＫ！",
-  "en": "",
+  "en": "OK!",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

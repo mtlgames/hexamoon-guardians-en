@@ -265,11 +265,11 @@
    "18D4+18D8"
   ],
   "jp": "０１２３４５６７８９",
-  "en": "",
+  "en": "0123456789",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

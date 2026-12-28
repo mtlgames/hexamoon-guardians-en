@@ -5,11 +5,11 @@
    "D48+D4C"
   ],
   "jp": "ＴＡＬＫ０８０３０",
-  "en": "",
+  "en": "TALK08030",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -491,11 +491,11 @@
    "20DC+20E0"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -998,11 +998,11 @@
    "1E94+1E98"
   ],
   "jp": "……？",
-  "en": "",
+  "en": "...?",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

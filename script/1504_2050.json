@@ -5,11 +5,11 @@
    "2070+2074"
   ],
   "jp": "ＴＡＬＫ０２０５０",
-  "en": "",
+  "en": "TALK02050",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -343,11 +343,11 @@
    "27CC+27D0"
   ],
   "jp": "……………！",
-  "en": "",
+  "en": "...!",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1192,11 +1192,11 @@
    "3E40+3E44"
   ],
   "jp": "遠き地……",
-  "en": "",
+  "en": "From a distant land...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1205,11 +1205,11 @@
    "3E58+3E5C"
   ],
   "jp": "遙けき彼方より来たりし龍の心臓よ！",
-  "en": "",
+  "en": "From beyond the far horizon, O heart of the dragon!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1218,11 +1218,11 @@
    "3E8C+3E90"
   ],
   "jp": "今こそ帰り来て、",
-  "en": "",
+  "en": "Return to us now,",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,11 +1231,11 @@
    "3EA4+3EA8"
   ],
   "jp": "その姿と力を我が前に顕し示せ！",
-  "en": "",
+  "en": "and show me your form and your power!",
   "max": 30,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1244,11 +1244,11 @@
    "3ED8+3EDC"
   ],
   "jp": "ヘキサムーンのプリンセスが命ずる！",
-  "en": "",
+  "en": "A princess of Hexamoon commands you!",
   "max": 34,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1910,11 +1910,11 @@
    "5464+5468"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

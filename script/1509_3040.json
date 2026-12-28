@@ -5,11 +5,11 @@
    "33DC+33E0"
   ],
   "jp": "ＴＡＬＫ０３０４０",
-  "en": "",
+  "en": "TALK03040",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -3909,11 +3909,11 @@
    "948C+9490"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

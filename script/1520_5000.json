@@ -5,11 +5,11 @@
    "3048+304C"
   ],
   "jp": "ＴＡＬＫ０５０００",
-  "en": "",
+  "en": "TALK05000",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -207,11 +207,11 @@
    "7534+7538"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,11 +259,11 @@
    "352C+3530"
   ],
   "jp": "……！！",
-  "en": "",
+  "en": "...!!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -376,11 +376,11 @@
    "39F4+39F8"
   ],
   "jp": "……？",
-  "en": "",
+  "en": "...?",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -390,11 +390,11 @@
    "59D8+59DC"
   ],
   "jp": "……！",
-  "en": "",
+  "en": "...!",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1088,11 +1088,11 @@
    "B894+B898"
   ],
   "jp": "まだ無い。ＢＹ頁",
-  "en": "",
+  "en": "Not made yet. - Page",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

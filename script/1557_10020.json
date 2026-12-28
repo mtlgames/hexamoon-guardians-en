@@ -5,11 +5,11 @@
    "1998+199C"
   ],
   "jp": "ＴＡＬＫ１００２０",
-  "en": "",
+  "en": "TALK10020",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -640,11 +640,11 @@
    "3378+337C"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1356,11 +1356,11 @@
    "30C8+30CC"
   ],
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "max": 4,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1473,11 +1473,11 @@
    "33E0+33E4"
   ],
   "jp": "……！？",
-  "en": "",
+  "en": "...!?",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1486,11 +1486,11 @@
    "34C8+34CC"
   ],
   "jp": "お目覚め？",
-  "en": "",
+  "en": "Sleep well?",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

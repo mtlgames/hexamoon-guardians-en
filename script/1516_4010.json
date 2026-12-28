@@ -5,11 +5,11 @@
    "23D4+23D8"
   ],
   "jp": "ＴＡＬＫ０４０１０",
-  "en": "",
+  "en": "TALK04010",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -871,11 +871,11 @@
    "57FC+5800"
   ],
   "jp": "まだ無い。ＢＹ頁",
-  "en": "",
+  "en": "Not made yet. - Page",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,11 +2263,11 @@
    "5C98+5C9C"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2291,11 +2291,11 @@
    "5DF0+5DF4"
   ],
   "jp": "……",
-  "en": "",
+  "en": "...",
   "max": 4,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

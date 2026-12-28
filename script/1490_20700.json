@@ -5,11 +5,11 @@
    "210+214"
   ],
   "jp": "ｔａｌｋ２０７００",
-  "en": "",
+  "en": "talk20700",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -140,11 +140,11 @@
    "5EC+5F0"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -231,11 +231,11 @@
    "9D4+9D8"
   ],
   "jp": "ｌｉｎｅ２０７００",
-  "en": "",
+  "en": "line20700",
   "max": 18,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

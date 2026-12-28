@@ -5,11 +5,11 @@
    "2E00+2E04"
   ],
   "jp": "ＴＡＬＫ０２０１０",
-  "en": "",
+  "en": "TALK02010",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -1510,11 +1510,11 @@
    "8AC4+8AC8"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2186,11 +2186,11 @@
    "5B0C+5B10"
   ],
   "jp": "……………？",
-  "en": "",
+  "en": "...?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

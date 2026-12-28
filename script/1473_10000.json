@@ -5,11 +5,11 @@
    "41EC+41F0"
   ],
   "jp": "ＴＡＬＫ１００００",
-  "en": "",
+  "en": "TALK10000",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -44,11 +44,11 @@
    "4474+4478"
   ],
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "max": 4,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1076,11 +1076,11 @@
    "D700+D704"
   ],
   "jp": "……！！",
-  "en": "",
+  "en": "...!!",
   "max": 8,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1216,11 +1216,11 @@
    "C188+C18C"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,11 +1711,11 @@
    "BCD0+BCD4"
   ],
   "jp": "……？",
-  "en": "",
+  "en": "...?",
   "max": 6,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3662,11 +3662,11 @@
    "99CC+99D0"
   ],
   "jp": "……",
-  "en": "",
+  "en": "...",
   "max": 4,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -5,11 +5,11 @@
    "2380+2384"
   ],
   "jp": "ＴＡＬＫ０３０３０",
-  "en": "",
+  "en": "TALK03030",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -3394,11 +3394,11 @@
    "59B8+59BC"
   ],
   "jp": "……！！",
-  "en": "",
+  "en": "...!!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

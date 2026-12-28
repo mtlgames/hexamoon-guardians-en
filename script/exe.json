@@ -20,11 +20,11 @@
    "B010+B018"
   ],
   "jp": "ＰＲＥＡＤ",
-  "en": "",
+  "en": "PREAD",
   "max": 10,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,11 +33,11 @@
    "B708+B710"
   ],
   "jp": "ＶＰＲＥＡＤ",
-  "en": "",
+  "en": "VPREAD",
   "max": 12,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,11 +50,11 @@
    "6D00+6D64"
   ],
   "jp": "ｔｋＰｕｔＢＵ",
-  "en": "",
+  "en": "tkPutBU",
   "max": 14,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -66,11 +66,11 @@
    "61E4+61EC"
   ],
   "jp": "ｔｋＯｆｆＢＵ",
-  "en": "",
+  "en": "tkOffBU",
   "max": 14,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -80,11 +80,11 @@
    "5C40+5C68"
   ],
   "jp": "ｔｋＯｆｆＢＵ１",
-  "en": "",
+  "en": "tkOffBU1",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,11 +94,11 @@
    "5C9C+5CC4"
   ],
   "jp": "ｔｋＯｆｆＢＵ２",
-  "en": "",
+  "en": "tkOffBU2",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,11 +107,11 @@
    "6290+6298"
   ],
   "jp": "ｔｔＣｈｒＯｆｆ",
-  "en": "",
+  "en": "ttChrOff",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,11 +120,11 @@
    "64A4+64AC"
   ],
   "jp": "ｔｋＢｅｆｏｒｅＣＨＲ",
-  "en": "",
+  "en": "tkBeforeCHR",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -133,11 +133,11 @@
    "B768+B770"
   ],
   "jp": "ＭＶＲＥＡＤ",
-  "en": "",
+  "en": "MVREAD",
   "max": 12,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,11 +149,11 @@
    "75E8+7628"
   ],
   "jp": "ｔｔＣｈｒＭｏｖ（ｌｒ）",
-  "en": "",
+  "en": "ttChrMov(lr)",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,11 +162,11 @@
    "749C+74BC"
   ],
   "jp": "ＣＨＲＭＶ（ｋｎｏ）",
-  "en": "",
+  "en": "CHRMV(kno)",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,11 +175,11 @@
    "7644+7664"
   ],
   "jp": "ｔｔＣｈｒＭｏｖ（ｋｎｏ）",
-  "en": "",
+  "en": "ttChrMov(kno)",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,11 +201,11 @@
    "7918+7920"
   ],
   "jp": "ＶＩＳＦ",
-  "en": "",
+  "en": "VISF",
   "max": 8,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -227,11 +227,11 @@
    "7AE0+7AE8"
   ],
   "jp": "ＶＩＳＳ（ａｂｒ）",
-  "en": "",
+  "en": "VISS(abr)",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -240,11 +240,11 @@
    "7AF8+7B00"
   ],
   "jp": "ＶＩＳＳ（ｐｒｉ）",
-  "en": "",
+  "en": "VISS(pri)",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -253,11 +253,11 @@
    "7B10+7B18"
   ],
   "jp": "ＶＩＳＳ",
-  "en": "",
+  "en": "VISS",
   "max": 8,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -279,11 +279,11 @@
    "B084+B08C"
   ],
   "jp": "ＯＦＦ＿ＶＩＳ",
-  "en": "",
+  "en": "OFF_VIS",
   "max": 14,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,11 +292,11 @@
    "7CE8+7CF0"
   ],
   "jp": "ＰＡＮＸ",
-  "en": "",
+  "en": "PANX",
   "max": 8,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,11 +306,11 @@
    "7EEC+7F98"
   ],
   "jp": "ＰＡＮＸ（ｄｉｒ）",
-  "en": "",
+  "en": "PANX(dir)",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,11 +320,11 @@
    "B840+B848"
   ],
   "jp": "ＢＯＯＫＰＡＮＸ＿ＲＥＡＤ",
-  "en": "",
+  "en": "BOOKPANX_READ",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,11 +333,11 @@
    "8094+80D4"
   ],
   "jp": "ｔｋＢｏｏｋＰａｎＸ２",
-  "en": "",
+  "en": "tkBookPanX2",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,11 +346,11 @@
    "B2BC+B2C4"
   ],
   "jp": "ＢＯＯＫＰＡＮ１Ｘ",
-  "en": "",
+  "en": "BOOKPAN1X",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,11 +359,11 @@
    "84E0+84E8"
   ],
   "jp": "ＢＯＯＫＰＡＮ２Ｘ",
-  "en": "",
+  "en": "BOOKPAN2X",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,11 +373,11 @@
    "89E4+8A8C"
   ],
   "jp": "ＰＡＮＹ（ｄｉｒ）",
-  "en": "",
+  "en": "PANY(dir)",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,11 +387,11 @@
    "B930+B950"
   ],
   "jp": "ＢＯＯＫＰＡＮＹ＿ＲＥＡＤ",
-  "en": "",
+  "en": "BOOKPANY_READ",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,11 +400,11 @@
    "8CCC+8CD4"
   ],
   "jp": "ｔｔｔＡｄｄＰａｎ３Ｙ２Ｖｉｓ",
-  "en": "",
+  "en": "tttAddPan3Y2Vis",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -414,11 +414,11 @@
    "8D68+8DCC"
   ],
   "jp": "ｔｔｔＢｏｏｋＰａｎ３Ｙ２",
-  "en": "",
+  "en": "tttBookPan3Y2",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,11 +427,11 @@
    "B4C8+B4D0"
   ],
   "jp": "ＢＯＯＫＰＡＮ１Ｙ",
-  "en": "",
+  "en": "BOOKPAN1Y",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -440,11 +440,11 @@
    "91A8+91B0"
   ],
   "jp": "ＢＯＯＫＰＡＮ２Ｙ",
-  "en": "",
+  "en": "BOOKPAN2Y",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -453,11 +453,11 @@
    "94C4+94CC"
   ],
   "jp": "ＢＯＯＫＰＡＮ３Ｙ",
-  "en": "",
+  "en": "BOOKPAN3Y",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,11 +466,11 @@
    "9794+979C"
   ],
   "jp": "ＶＩＳＸ（ｖｐ）",
-  "en": "",
+  "en": "VISX(vp)",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,11 +479,11 @@
    "BA10+BA18"
   ],
   "jp": "ＰＵＴ＿ＮＯＷ＿ＬＯＡＤＩＮＧ",
-  "en": "",
+  "en": "PUT_NOW_LOADING",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -507,11 +507,11 @@
    "BB60+BB64"
   ],
   "jp": "ＦＡＤＥ（ＣＯＬ）",
-  "en": "",
+  "en": "FADE(COL)",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,11 +520,11 @@
    "BE84+BE88"
   ],
   "jp": "ＦＡＤＥ（ＦＬＧ）",
-  "en": "",
+  "en": "FADE(FLG)",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -546,11 +546,11 @@
    "D568+D570"
   ],
   "jp": "ｈｄＦｉｌｅＳｅａｒｃｈ",
-  "en": "",
+  "en": "hdFileSearch",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,11 +559,11 @@
    "D6C8+D6D0"
   ],
   "jp": "チェック中",
-  "en": "",
+  "en": "Checking...",
   "max": 10,
   "fixed": false,
   "box": "disc",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -572,11 +572,11 @@
    "DB08+DB20"
   ],
   "jp": "ＤＩＳＣ{space}１をセットして下さい。",
-  "en": "",
+  "en": "Please insert{space} DISC 1.",
   "max": 31,
   "fixed": false,
   "box": "disc",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -585,11 +585,11 @@
    "DB58+DB60"
   ],
   "jp": "ＤＩＳＣ{space}２をセットして下さい。",
-  "en": "",
+  "en": "Please insert{space} DISC 2.",
   "max": 31,
   "fixed": false,
   "box": "disc",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,11 +598,11 @@
    "DB10+DBAC"
   ],
   "jp": "ｈｄＤｉｓｋＣｈａｎｇｅ",
-  "en": "",
+  "en": "hdDiskChange",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,11 +611,11 @@
    "DD48+DD50"
   ],
   "jp": "ディスクが認識できません。",
-  "en": "",
+  "en": "The disc cannot be recognized.",
   "max": 26,
   "fixed": false,
   "box": "disc",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,11 +624,11 @@
    "DD88+DD90"
   ],
   "jp": "ディスクが違います。",
-  "en": "",
+  "en": "This is the wrong disc.",
   "max": 20,
   "fixed": false,
   "box": "disc",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -637,11 +637,11 @@
    "DDA4+DDAC"
   ],
   "jp": "入れ替えＯＫ。{br}○ボタンを押して下さい。",
-  "en": "",
+  "en": "Disc change complete.{br}Please press the ○ button.",
   "max": 39,
   "fixed": false,
   "box": "disc",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -650,11 +650,11 @@
    "E838+E858"
   ],
   "jp": "ｈｄＩｎｉｔＷｉｎｄｏｗＩＤ",
-  "en": "",
+  "en": "hdInitWindowID",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,11 +676,11 @@
    "F0C0+F0C4"
   ],
   "jp": "ヘキサムーン・ガーディアンズ",
-  "en": "",
+  "en": "Hexamoon Guardians",
   "max": 28,
   "fixed": true,
   "box": "card-title",
-  "status": "todo",
+  "status": "done",
   "notes": "BIOS title, copied as 29 bytes including NUL. Keep Shift-JIS."
  },
  {
@@ -692,11 +692,11 @@
    "F6A8+F6B0"
   ],
   "jp": "ｈｄＣａｔＦｕｌｌＮｏ",
-  "en": "",
+  "en": "hdCatFullNo",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -705,11 +705,11 @@
    "F860+F868"
   ],
   "jp": "１話戦闘",
-  "en": "",
+  "en": "Battle 1",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -718,11 +718,11 @@
    "F880+F888"
   ],
   "jp": "２話戦闘",
-  "en": "",
+  "en": "Battle 2",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -731,11 +731,11 @@
    "F898+F8A0"
   ],
   "jp": "３話戦闘",
-  "en": "",
+  "en": "Battle 3",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -744,11 +744,11 @@
    "F8B8+F8C0"
   ],
   "jp": "４話戦闘",
-  "en": "",
+  "en": "Battle 4",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -757,11 +757,11 @@
    "F8D8+F8E0"
   ],
   "jp": "５話戦闘",
-  "en": "",
+  "en": "Battle 5",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -770,11 +770,11 @@
    "F8F0+F8F8"
   ],
   "jp": "６話戦闘",
-  "en": "",
+  "en": "Battle 6",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -783,11 +783,11 @@
    "F910+F918"
   ],
   "jp": "７話戦闘",
-  "en": "",
+  "en": "Battle 7",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -796,11 +796,11 @@
    "F94C+F954"
   ],
   "jp": "９話戦闘１",
-  "en": "",
+  "en": "Battle 9-1",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,11 +809,11 @@
    "F958+F960"
   ],
   "jp": "９話戦闘２",
-  "en": "",
+  "en": "Battle 9-2",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,11 +822,11 @@
    "F968+F970"
   ],
   "jp": "９話戦闘３",
-  "en": "",
+  "en": "Battle 9-3",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,11 +835,11 @@
    "F974+F97C"
   ],
   "jp": "９話戦闘４",
-  "en": "",
+  "en": "Battle 9-4",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -848,11 +848,11 @@
    "F984+F98C"
   ],
   "jp": "９話戦闘５",
-  "en": "",
+  "en": "Battle 9-5",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -861,11 +861,11 @@
    "F99C+F9A4"
   ],
   "jp": "１０話戦闘",
-  "en": "",
+  "en": "Battle 10",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -874,11 +874,11 @@
    "F9AC+F9B4"
   ],
   "jp": "最終決戦",
-  "en": "",
+  "en": "Final Battle",
   "max": 8,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -887,11 +887,11 @@
    "F9B8+F9C0"
   ],
   "jp": "エピローグ",
-  "en": "",
+  "en": "Epilogue",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -909,11 +909,11 @@
    "F858+F9C4"
   ],
   "jp": "？？？？？",
-  "en": "",
+  "en": "?????",
   "max": 10,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -923,11 +923,11 @@
    "FCC8+FCDC"
   ],
   "jp": "？？：？？　？？？？？",
-  "en": "",
+  "en": "??:?? ?????",
   "max": 22,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -936,11 +936,11 @@
    "FA30+FA38"
   ],
   "jp": "保存個所を選んでください",
-  "en": "",
+  "en": "Select where to save.",
   "max": 24,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -949,11 +949,11 @@
    "FB70+FB74"
   ],
   "jp": "上書きしますか？",
-  "en": "",
+  "en": "Overwrite this data?",
   "max": 16,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -962,11 +962,11 @@
    "FC84+FC88"
   ],
   "jp": "読み込むデータを選んでください",
-  "en": "",
+  "en": "Select the data to load.",
   "max": 30,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -975,11 +975,11 @@
    "FD7C+FD84"
   ],
   "jp": "タイトル画面に戻る",
-  "en": "",
+  "en": "Return to the title screen",
   "max": 18,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -995,11 +995,11 @@
    "11AE4+11AEC"
   ],
   "jp": "メモリーカードがメモリーカード差込口に差されていません。",
-  "en": "",
+  "en": "There is no memory card in the memory card slot.",
   "max": 56,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,11 +1015,11 @@
    "11AF0+11AF8"
   ],
   "jp": "メモリーカード差込口１にメモリーカードを差し、",
-  "en": "",
+  "en": "Insert a memory card into memory card slot 1,",
   "max": 46,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1054,11 +1054,11 @@
    "11D04+11D0C"
   ],
   "jp": "何かボタンを押して下さい。",
-  "en": "",
+  "en": "then press any button.",
   "max": 26,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1083,11 +1083,11 @@
    "FF8C+10DA0"
   ],
   "jp": "×ボタンを押すとゲームに戻ります。",
-  "en": "",
+  "en": "Press the × button to return to the game.",
   "max": 34,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1098,11 +1098,11 @@
    "11B78+11B80"
   ],
   "jp": "メモリーカード差込口１に差されているメモリーカードが不良カードです。",
-  "en": "",
+  "en": "The memory card in memory card slot 1 is faulty.",
   "max": 68,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1115,11 +1115,11 @@
    "11B84+11B8C"
   ],
   "jp": "メモリーカード差込口１に別のメモリーカードを差し、",
-  "en": "",
+  "en": "Insert another memory card into memory card slot 1,",
   "max": 50,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1133,11 +1133,11 @@
    "11740+11748"
   ],
   "jp": "メモリーカードが交換されました。",
-  "en": "",
+  "en": "The memory card has been changed.",
   "max": 32,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,11 +1146,11 @@
    "10350+10358"
   ],
   "jp": "フォーマットが完了しました。",
-  "en": "",
+  "en": "Formatting complete.",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,11 +1159,11 @@
    "1034C+1035C"
   ],
   "jp": "フォーマットに失敗しました。",
-  "en": "",
+  "en": "Formatting failed.",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1172,11 +1172,11 @@
    "10180+10184"
   ],
   "jp": "メモリーカードがフォーマットされていません。{br}フォーマットしますか？",
-  "en": "",
+  "en": "The memory card is not formatted.{br}Format it now?",
   "max": 67,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1185,11 +1185,11 @@
    "103E4+103EC"
   ],
   "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：１",
-  "en": "",
+  "en": "ERROR: lfSave: 1",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1199,11 +1199,11 @@
    "1084C+10854"
   ],
   "jp": "ファイルの作成に失敗しました。",
-  "en": "",
+  "en": "The file could not be created.",
   "max": 30,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1212,11 +1212,11 @@
    "1073C+10744"
   ],
   "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：２",
-  "en": "",
+  "en": "ERROR: lfSave: 2",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1226,11 +1226,11 @@
    "10E2C+10E34"
   ],
   "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：３",
-  "en": "",
+  "en": "ERROR: lfSave: 3",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1239,11 +1239,11 @@
    "104C4+104C8"
   ],
   "jp": "ヘキサムーンのデータがありません。{br}作成しますか？（１ブロック使用）",
-  "en": "",
+  "en": "There is no Hexamoon data.{br}Create it now? (Uses 1 block)",
   "max": 67,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1253,11 +1253,11 @@
    "11CEC+11CF4"
   ],
   "jp": "空きブロックがありません。",
-  "en": "",
+  "en": "There are no free blocks.",
   "max": 26,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,11 +1267,11 @@
    "11CF8+11D00"
   ],
   "jp": "メモリーカード差込口１に空きブロックが１ブロック以上あるメモリーカードを差し、",
-  "en": "",
+  "en": "Insert a card with 1 or more free blocks into slot 1,",
   "max": 78,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1281,11 +1281,11 @@
    "116C0+116C8"
   ],
   "jp": "ファイル情報の取得に失敗しました。",
-  "en": "",
+  "en": "The file information could not be read.",
   "max": 34,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1294,11 +1294,11 @@
    "10BEC+10BF4"
   ],
   "jp": "ＥＲＲＯＲ：ｌｆＳａｖｅ：４",
-  "en": "",
+  "en": "ERROR: lfSave: 4",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1307,11 +1307,11 @@
    "10D08+10D10"
   ],
   "jp": "セーブに失敗しました。",
-  "en": "",
+  "en": "Saving failed.",
   "max": 22,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1320,11 +1320,11 @@
    "10E38+10E44"
   ],
   "jp": "セーブＯＫ。何かボタンを押して下さい。",
-  "en": "",
+  "en": "Save complete. Please press any button.",
   "max": 38,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1333,11 +1333,11 @@
    "10FCC+10FD0"
   ],
   "jp": "ここまでの内容を保存しますか？",
-  "en": "",
+  "en": "Save your progress up to this point?",
   "max": 30,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1346,11 +1346,11 @@
    "110B0+110B8"
   ],
   "jp": "保存済みです。ゲームを続けてプレイしますか？",
-  "en": "",
+  "en": "Your game has been saved. Continue playing?",
   "max": 44,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1359,11 +1359,11 @@
    "110BC+110C0"
   ],
   "jp": "保存しないでゲームを続けますか？",
-  "en": "",
+  "en": "Continue without saving?",
   "max": 32,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1378,11 +1378,11 @@
    "11220+11758"
   ],
   "jp": "×ボタンを押すとタイトル画面に戻ります。",
-  "en": "",
+  "en": "Press the × button to return to the title screen.",
   "max": 40,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1391,11 +1391,11 @@
    "1141C+11424"
   ],
   "jp": "メモリーカードがフォーマットされていません。",
-  "en": "",
+  "en": "The memory card is not formatted.",
   "max": 44,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1404,11 +1404,11 @@
    "114B0+114B8"
   ],
   "jp": "ＥＲＲＯＲ：ｌｆＬｏａｄ：１",
-  "en": "",
+  "en": "ERROR: lfLoad: 1",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1417,11 +1417,11 @@
    "11530+11538"
   ],
   "jp": "ヘキサムーンガーディアンズのセーブデータがありません。",
-  "en": "",
+  "en": "There is no save data for Hexamoon Guardians.",
   "max": 54,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1430,11 +1430,11 @@
    "117E4+117EC"
   ],
   "jp": "ＥＲＲＯＲ：ｌｆＬｏａｄ：２",
-  "en": "",
+  "en": "ERROR: lfLoad: 2",
   "max": 28,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1445,11 +1445,11 @@
    "11D10+11D18"
   ],
   "jp": "×ボタンを押すとゲームを開始します。",
-  "en": "",
+  "en": "Press the × button to start the game.",
   "max": 36,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1458,11 +1458,11 @@
    "11C14+11C1C"
   ],
   "jp": "ｈｄＣａｒｄＣｈｅｃｋ",
-  "en": "",
+  "en": "hdCardCheck",
   "max": 22,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,11 +1471,11 @@
    "11E50+11E54"
   ],
   "jp": "このままゲームを開始すると、{br}データを保存できない可能性があります。{br}よろしいですか？",
-  "en": "",
+  "en": "If you start the game now,{br}you may be unable to save your data.{br}Is that all right?",
   "max": 84,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1484,11 +1484,11 @@
    "131D0+131D8"
   ],
   "jp": "ｈｄＦａｄｅＢｇｍＯｕｔ",
-  "en": "",
+  "en": "hdFadeBgmOut",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1497,11 +1497,11 @@
    "13234+1323C"
   ],
   "jp": "ｈｄＦａｄｅＢｇｍＩｎ",
-  "en": "",
+  "en": "hdFadeBgmIn",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1578,11 +1578,11 @@
    "12DC0+12DF4"
   ],
   "jp": "ｌｆＧｅｔＳｅｐＩＤ",
-  "en": "",
+  "en": "lfGetSepID",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,11 +1594,11 @@
    "12F30+12F64"
   ],
   "jp": "ｌｆＧｅｔＶａｂＩＤ",
-  "en": "",
+  "en": "lfGetVabID",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1607,11 +1607,11 @@
    "1337C+13384"
   ],
   "jp": "ｈｄＳｅｔＸａＩｎｆｏ",
-  "en": "",
+  "en": "hdSetXaInfo",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1621,11 +1621,11 @@
    "13AE8+13B10"
   ],
   "jp": "ｈｄＧｅｔＵｎｉｔＳｃａｌｅＢｙＷｅｉｇｈｔ",
-  "en": "",
+  "en": "hdGetUnitScaleByWeight",
   "max": 44,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1635,11 +1635,11 @@
    "15874+15E5C"
   ],
   "jp": "ｈｄＳｅｔＭｍｄ",
-  "en": "",
+  "en": "hdSetMmd",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1649,11 +1649,11 @@
    "15F48+164C8"
   ],
   "jp": "ｈｄＳｅｔＣｕｒＭｍｄ",
-  "en": "",
+  "en": "hdSetCurMmd",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1663,11 +1663,11 @@
    "17314+178E8"
   ],
   "jp": "ｈｄＡｄｄＣｕｒｓｏｒ",
-  "en": "",
+  "en": "hdAddCursor",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1679,11 +1679,11 @@
    "18ED0+19548"
   ],
   "jp": "ｈｄＡｄｄＭｍｄ",
-  "en": "",
+  "en": "hdAddMmd",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1692,11 +1692,11 @@
    "1983C+19844"
   ],
   "jp": "ｈｄＴｈｕｎｄｅｒ",
-  "en": "",
+  "en": "hdThunder",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,11 +1705,11 @@
    "1B48C+1B494"
   ],
   "jp": "ｈｄＰａｎＸＭｏｖＶｒａｍ",
-  "en": "",
+  "en": "hdPanXMovVram",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1720,11 +1720,11 @@
    "1C5A8+1C5B0"
   ],
   "jp": "ｍｏｖ＿ｖｒａｍ",
-  "en": "",
+  "en": "mov_vram",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1734,11 +1734,11 @@
    "1B6AC+1B6B4"
   ],
   "jp": "ｈｄＢｏｏｋＰａｎＸＭｏｖＶｒａｍ",
-  "en": "",
+  "en": "hdBookPanXMovVram",
   "max": 34,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1750,11 +1750,11 @@
    "1BDA0+1BDA8"
   ],
   "jp": "ｈｄＰａｎＹＭｏｖＶｒａｍ",
-  "en": "",
+  "en": "hdPanYMovVram",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1764,11 +1764,11 @@
    "1BC64+1BC98"
   ],
   "jp": "ｈｄｔｔＰａｎＹＭｏｖＶｒａｍ",
-  "en": "",
+  "en": "hdttPanYMovVram",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1777,11 +1777,11 @@
    "1C15C+1C164"
   ],
   "jp": "ＶＲＥＡＤ：ｖｐｎｏ",
-  "en": "",
+  "en": "VREAD:vpno",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1816,11 +1816,11 @@
    "1D334+1D344"
   ],
   "jp": "ｍａｋｅ＿ｃｌｕｔ＿１ｃｏｌ",
-  "en": "",
+  "en": "make_clut_1col",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1832,11 +1832,11 @@
    "1CC78+1CC80"
   ],
   "jp": "ｌｆＣａｓｈＣｈｋ",
-  "en": "",
+  "en": "lfCashChk",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1846,11 +1846,11 @@
    "1CB4C+1CB54"
   ],
   "jp": "ｈｄＭｏｖｅＶｒａｍＣｈｒＭｏｖｅ",
-  "en": "",
+  "en": "hdMoveVramChrMove",
   "max": 34,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1859,11 +1859,11 @@
    "1D6C4+1D6CC"
   ],
   "jp": "ｈｄＭｏｖｅＢｔｌＶｉｓ",
-  "en": "",
+  "en": "hdMoveBtlVis",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,11 +1872,11 @@
    "1E330+1E338"
   ],
   "jp": "ｔｋＰｕｔＡｓｃｉｉＫａｚｕ",
-  "en": "",
+  "en": "tkPutAsciiKazu",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1940,11 +1940,11 @@
    "201FC+20224"
   ],
   "jp": "ｂｔＣｈｇＴｅｘＤｉｒ",
-  "en": "",
+  "en": "btChgTexDir",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1953,11 +1953,11 @@
    "20318+20350"
   ],
   "jp": "ｂｔＣｈａｎｇｅＰｈａｓｅ",
-  "en": "",
+  "en": "btChangePhase",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1966,11 +1966,11 @@
    "2229C+222B0"
   ],
   "jp": "ｂｔＰｈａｓｅＥｎｄ",
-  "en": "",
+  "en": "btPhaseEnd",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1980,11 +1980,11 @@
    "205C4+20628"
   ],
   "jp": "ｂｔＲｏｔａｔｅＶｉｅｗＶ",
-  "en": "",
+  "en": "btRotateViewV",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1994,11 +1994,11 @@
    "20C08+20D18"
   ],
   "jp": "ｂｔＺｏｏｍＶｉｅｗ",
-  "en": "",
+  "en": "btZoomView",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2064,11 +2064,11 @@
    "2D93C+2D944"
   ],
   "jp": "ｂｔＣａｓｈＣｈｋ＿１",
-  "en": "",
+  "en": "btCashChk_1",
   "max": 22,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2103,11 +2103,11 @@
    "2BB90+2BBB8"
   ],
   "jp": "ｂｔＲｅａｄＤａｍａｇｅ",
-  "en": "",
+  "en": "btReadDamage",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2118,11 +2118,11 @@
    "24CBC+24CC4"
   ],
   "jp": "ｂｔＧｅｔＭｏｖｅＶｅｃｔｏｒ",
-  "en": "",
+  "en": "btGetMoveVector",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2131,11 +2131,11 @@
    "250B0+250B8"
   ],
   "jp": "ｂｔＭｏｖｅＵｎｉｔ",
-  "en": "",
+  "en": "btMoveUnit",
   "max": 20,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2145,11 +2145,11 @@
    "26594+26638"
   ],
   "jp": "ｌｆＢｒｅａｋＢｕｉｌｄｉｎｇ：１",
-  "en": "",
+  "en": "lfBreakBuilding:1",
   "max": 34,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2158,11 +2158,11 @@
    "2663C+26640"
   ],
   "jp": "ｌｆＢｒｅａｋＢｕｉｌｄｉｎｇ：２",
-  "en": "",
+  "en": "lfBreakBuilding:2",
   "max": 34,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2172,11 +2172,11 @@
    "26724+26764"
   ],
   "jp": "ｂｔＡｎｉｍＥｆｆＳａｎｄ",
-  "en": "",
+  "en": "btAnimEffSand",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2185,11 +2185,11 @@
    "26BA8+26BCC"
   ],
   "jp": "ｂｔＢｅｆＡｎｉｍＡｔｔａｃｋ",
-  "en": "",
+  "en": "btBefAnimAttack",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2201,11 +2201,11 @@
    "2DA5C+2DA64"
   ],
   "jp": "ｂｔＧｅｔＤｉｒ",
-  "en": "",
+  "en": "btGetDir",
   "max": 16,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2241,11 +2241,11 @@
    "2A324+2A384"
   ],
   "jp": "ＡｔｔａｃｋＥｖｅｎｔ：ＭＡＰ３",
-  "en": "",
+  "en": "AttackEvent:MAP3",
   "max": 32,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2358,11 +2358,11 @@
    "2A60C+2A634"
   ],
   "jp": "ＡｔｔａｃｋＥｖｅｎｔ：ＭＡＰ５",
-  "en": "",
+  "en": "AttackEvent:MAP5",
   "max": 32,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2386,11 +2386,11 @@
    "2A7BC+2A7C4"
   ],
   "jp": "{N05}……………",
-  "en": "",
+  "en": "{N05}...",
   "max": 13,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2464,11 +2464,11 @@
    "2A8DC+2A8E4"
   ],
   "jp": "{N01}{T2}！？",
-  "en": "",
+  "en": "{N01}{T2}!?",
   "max": 9,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2633,11 +2633,11 @@
    "2DB60+2DB68"
   ],
   "jp": "ｂｔｔＳｅｔＴａｒｇｅｔＦｌａｇＢｕｉｌｄｉｎｇ",
-  "en": "",
+  "en": "bttSetTargetFlagBuilding",
   "max": 48,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2646,11 +2646,11 @@
    "2DC08+2DC10"
   ],
   "jp": "ｂｔｔＭｏｖｅＵｎｉｔＡｕｔｏ",
-  "en": "",
+  "en": "bttMoveUnitAuto",
   "max": 30,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2659,11 +2659,11 @@
    "2DCD4+2DCDC"
   ],
   "jp": "ｔｔＰｒｉｎｔＮｏ",
-  "en": "",
+  "en": "ttPrintNo",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2672,11 +2672,11 @@
    "2DE14+2DED4"
   ],
   "jp": "ｂｔＰｒｉｎｔＮｏ",
-  "en": "",
+  "en": "btPrintNo",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2685,11 +2685,11 @@
    "2E34C+2E3A4"
   ],
   "jp": "ｂｔＰｕｔＵｎｉｔＤａｔａ",
-  "en": "",
+  "en": "btPutUnitData",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,11 +2698,11 @@
    "2E7D0+2E7D8"
   ],
   "jp": "ｂｔＩｎＵｎｉｔＤａｔａ",
-  "en": "",
+  "en": "btInUnitData",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2711,11 +2711,11 @@
    "2EA04+2EA0C"
   ],
   "jp": "ｂｔＯｕｔＵｎｉｔＤａｔａ",
-  "en": "",
+  "en": "btOutUnitData",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2724,11 +2724,11 @@
    "2EB70+2EB78"
   ],
   "jp": "ｌｆＰｕｔＵＤａｔａＳＯｎｅ",
-  "en": "",
+  "en": "lfPutUDataSOne",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2738,11 +2738,11 @@
    "30038+30164"
   ],
   "jp": "ｌｆＰｕｔＡｔｔａｃｋＭｅｎｕＯｎｅ",
-  "en": "",
+  "en": "lfPutAttackMenuOne",
   "max": 36,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2751,11 +2751,11 @@
    "308D0+308D8"
   ],
   "jp": "ｂｔＰｕｔＡｔｔａｃｋＳｔｔ：ａｔ＿ｎｏ",
-  "en": "",
+  "en": "btPutAttackStt:at_no",
   "max": 40,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2764,11 +2764,11 @@
    "31698+31754"
   ],
   "jp": "ｂｔＰｕｔＨｅｌｐ",
-  "en": "",
+  "en": "btPutHelp",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2778,11 +2778,11 @@
    "31E3C+31ECC"
   ],
   "jp": "ｂｔＧｅｔＬｏｓｓＭｏｖｅＶａｌ",
-  "en": "",
+  "en": "btGetLossMoveVal",
   "max": 32,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2795,11 +2795,11 @@
    "336F0+336F8"
   ],
   "jp": "ｂｔＧｅｔＲａｎｇｅＮｏ",
-  "en": "",
+  "en": "btGetRangeNo",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2808,11 +2808,11 @@
    "327E8+327F0"
   ],
   "jp": "ｂｔＳｅｔＲａｎｇｅ１Ｂｉｔ",
-  "en": "",
+  "en": "btSetRange1Bit",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2821,11 +2821,11 @@
    "32A08+32A10"
   ],
   "jp": "ｂｔＳｅｔＲａｎｇｅ２Ｂｉｔ",
-  "en": "",
+  "en": "btSetRange2Bit",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2837,11 +2837,11 @@
    "33230+33238"
   ],
   "jp": "ｂｔＧｅｔＲａｎｇｅＳｉｒｃｌｅＮｏ",
-  "en": "",
+  "en": "btGetRangeSircleNo",
   "max": 36,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2850,11 +2850,11 @@
    "333FC+33418"
   ],
   "jp": "ｂｔＳｅｔＲａｎｇｅＳＢｉｔＳｐｅｃｉａｌ",
-  "en": "",
+  "en": "btSetRangeSBitSpecial",
   "max": 42,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,11 +2863,11 @@
    "33768+33770"
   ],
   "jp": "ｂｔＳｅｔＲａｎｇｅＳＢｉｔ",
-  "en": "",
+  "en": "btSetRangeSBit",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2876,11 +2876,11 @@
    "33C40+33C48"
   ],
   "jp": "ｔｔＰｌａｙｅｒＡｔｔａｃｋＵｎｉｔ",
-  "en": "",
+  "en": "ttPlayerAttackUnit",
   "max": 36,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2889,11 +2889,11 @@
    "341CC+341D4"
   ],
   "jp": "ｔｔＡｔｔａｃｋＭｅｎｕ",
-  "en": "",
+  "en": "ttAttackMenu",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3074,11 +3074,11 @@
    "34FA0+34FC8"
   ],
   "jp": "ｌｆＳｅｔＵｎｉｔＤｉｒ２",
-  "en": "",
+  "en": "lfSetUnitDir2",
   "max": 26,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3088,11 +3088,11 @@
    "36C74+36C7C"
   ],
   "jp": "ｂｔＧｅｔＡｃｔＭｅｎｕＩｎｆｏ",
-  "en": "",
+  "en": "btGetActMenuInfo",
   "max": 32,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3101,11 +3101,11 @@
    "355B4+355BC"
   ],
   "jp": "ｌｆＡｃｔＭｅｎｕ",
-  "en": "",
+  "en": "lfActMenu",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3114,11 +3114,11 @@
    "360E8+360F0"
   ],
   "jp": "バイブレーション　ＯＮ／ＯＦＦ",
-  "en": "",
+  "en": "Vibration ON/OFF",
   "max": 30,
   "fixed": false,
   "box": "options",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3127,11 +3127,11 @@
    "360F4+360FC"
   ],
   "jp": "技ムービー　　　　ＯＮ／ＯＦＦ",
-  "en": "",
+  "en": "Attack Movies  ON/OFF",
   "max": 30,
   "fixed": false,
   "box": "options",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3140,11 +3140,11 @@
    "36100+36108"
   ],
   "jp": "ＥＸＩＴ",
-  "en": "",
+  "en": "EXIT",
   "max": 8,
   "fixed": false,
   "box": "options",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3153,11 +3153,11 @@
    "363E0+363F4"
   ],
   "jp": "ｔｔＳｅａｒｃｈＵｎｉｔ",
-  "en": "",
+  "en": "ttSearchUnit",
   "max": 24,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3167,11 +3167,11 @@
    "377F4+377FC"
   ],
   "jp": "ｌｆＭｏｖｅＮｅａｒｅｓｔＰｏｓＳｈｏｗ",
-  "en": "",
+  "en": "lfMoveNearestPosShow",
   "max": 40,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3183,22 +3183,22 @@
    "371E4+37250"
   ],
   "jp": "ｂｔＣｏｍｐＣｈａｎｇｅＶｉｅｗ",
-  "en": "",
+  "en": "btCompChangeView",
   "max": 32,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
   "id": "exe_04524",
   "ptr": [],
   "jp": "ｂｔＣｏｍｐＺｏｏｍＶｉｅｗ",
-  "en": "",
+  "en": "btCompZoomView",
   "max": 28,
   "fixed": true,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "No direct pointer found. Keep in place until proven relocatable."
  },
  {
@@ -3207,11 +3207,11 @@
    "37314+3731C"
   ],
   "jp": "ｂｔＳｅｌｅｃｔＴａｒｇｅｔ",
-  "en": "",
+  "en": "btSelectTarget",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3220,11 +3220,11 @@
    "3823C+38260"
   ],
   "jp": "ｌｆＣｏｍｐＰｅｎ",
-  "en": "",
+  "en": "lfCompPen",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3246,11 +3246,11 @@
    "382A4+382AC"
   ],
   "jp": "ｂｔＣｏｍｐＭａｉｎ：ＤＯＲ",
-  "en": "",
+  "en": "btCompMain:DOR",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3259,11 +3259,11 @@
    "382B0+382B8"
   ],
   "jp": "ｂｔＣｏｍｐＭａｉｎ：ＤＲＡ",
-  "en": "",
+  "en": "btCompMain:DRA",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3272,11 +3272,11 @@
    "382BC+382C0"
   ],
   "jp": "ｂｔＣｏｍｐＭａｉｎ：？？？",
-  "en": "",
+  "en": "btCompMain:???",
   "max": 28,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3285,11 +3285,11 @@
    "7780+7788"
   ],
   "jp": "ＶＩＳ",
-  "en": "",
+  "en": "VIS",
   "max": 6,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3332,11 +3332,11 @@
    "11E60+11E68"
   ],
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3350,11 +3350,11 @@
    "11E6C+11E74"
   ],
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": 6,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3366,11 +3366,11 @@
    "F630+F638"
   ],
   "jp": "０",
-  "en": "",
+  "en": "0",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3382,11 +3382,11 @@
    "F63C+F644"
   ],
   "jp": "１",
-  "en": "",
+  "en": "1",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3398,11 +3398,11 @@
    "F648+F650"
   ],
   "jp": "２",
-  "en": "",
+  "en": "2",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3414,11 +3414,11 @@
    "F654+F65C"
   ],
   "jp": "３",
-  "en": "",
+  "en": "3",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3430,11 +3430,11 @@
    "F660+F668"
   ],
   "jp": "４",
-  "en": "",
+  "en": "4",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3446,11 +3446,11 @@
    "F66C+F674"
   ],
   "jp": "５",
-  "en": "",
+  "en": "5",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3462,11 +3462,11 @@
    "F678+F680"
   ],
   "jp": "６",
-  "en": "",
+  "en": "6",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3478,11 +3478,11 @@
    "F684+F68C"
   ],
   "jp": "７",
-  "en": "",
+  "en": "7",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3494,11 +3494,11 @@
    "F690+F698"
   ],
   "jp": "８",
-  "en": "",
+  "en": "8",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3510,11 +3510,11 @@
    "F69C+F6A4"
   ],
   "jp": "９",
-  "en": "",
+  "en": "9",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3523,11 +3523,11 @@
    "F4FC+F504"
   ],
   "jp": "：",
-  "en": "",
+  "en": ":",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3536,11 +3536,11 @@
    "F6C4+F6CC"
   ],
   "jp": "　",
-  "en": "",
+  "en": " ",
   "max": 2,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3549,11 +3549,11 @@
    "F870+F878"
   ],
   "jp": "２話",
-  "en": "",
+  "en": "Episode 2",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3562,11 +3562,11 @@
    "F88C+F894"
   ],
   "jp": "３話",
-  "en": "",
+  "en": "Episode 3",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3575,11 +3575,11 @@
    "F8A8+F8B0"
   ],
   "jp": "４話",
-  "en": "",
+  "en": "Episode 4",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3588,11 +3588,11 @@
    "F8C8+F8D0"
   ],
   "jp": "５話",
-  "en": "",
+  "en": "Episode 5",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3601,11 +3601,11 @@
    "F8E4+F8EC"
   ],
   "jp": "６話",
-  "en": "",
+  "en": "Episode 6",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3614,11 +3614,11 @@
    "F900+F908"
   ],
   "jp": "７話",
-  "en": "",
+  "en": "Episode 7",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3627,11 +3627,11 @@
    "F920+F928"
   ],
   "jp": "８話",
-  "en": "",
+  "en": "Episode 8",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3640,11 +3640,11 @@
    "F92C+F934"
   ],
   "jp": "体育祭",
-  "en": "",
+  "en": "Sports Festival",
   "max": 6,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3653,11 +3653,11 @@
    "F93C+F944"
   ],
   "jp": "９話",
-  "en": "",
+  "en": "Episode 9",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3666,11 +3666,11 @@
    "F990+F998"
   ],
   "jp": "１０話",
-  "en": "",
+  "en": "Episode 10",
   "max": 6,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3680,11 +3680,11 @@
    "FCA8+FCD0"
   ],
   "jp": "なし",
-  "en": "",
+  "en": "Empty",
   "max": 4,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3693,11 +3693,11 @@
    "FAEC+FAF4"
   ],
   "jp": "やめる",
-  "en": "",
+  "en": "Cancel",
   "max": 6,
   "fixed": false,
   "box": "card",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

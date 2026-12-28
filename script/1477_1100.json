@@ -5,11 +5,11 @@
    "1678+167C"
   ],
   "jp": "ＴＡＬＫ０１１００",
-  "en": "",
+  "en": "TALK01100",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -1349,11 +1349,11 @@
    "41F4+41F8"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

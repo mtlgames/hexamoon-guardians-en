@@ -5,11 +5,11 @@
    "3230+3234"
   ],
   "jp": "ＴＡＬＫ０３０００",
-  "en": "",
+  "en": "TALK03000",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -135,11 +135,11 @@
    "34A4+34A8"
   ],
   "jp": "……………！？",
-  "en": "",
+  "en": "...!?",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,11 +190,11 @@
    "BCC8+BCCC"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,11 +229,11 @@
    "369C+36A0"
   ],
   "jp": "……………！",
-  "en": "",
+  "en": "...!",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

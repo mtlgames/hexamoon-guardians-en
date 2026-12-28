@@ -5,11 +5,11 @@
    "480+484"
   ],
   "jp": "ｔａｌｋ２１５００",
-  "en": "",
+  "en": "talk21500",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -32,11 +32,11 @@
    "D94+D98"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

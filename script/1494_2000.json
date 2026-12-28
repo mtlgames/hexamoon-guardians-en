@@ -5,11 +5,11 @@
    "3EDC+3EE0"
   ],
   "jp": "ＴＡＬＫ０２０００",
-  "en": "",
+  "en": "TALK02000",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -299,11 +299,11 @@
    "BD1C+BD20"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5005,11 +5005,11 @@
    "A0A0+A0A4"
   ],
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "max": 4,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5057,11 +5057,11 @@
    "A1A0+A1A4"
   ],
   "jp": "……………？",
-  "en": "",
+  "en": "...?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6933,11 +6933,11 @@
    "CC68"
   ],
   "jp": "　　ヘキサムーンとは？",
-  "en": "",
+  "en": "      What is Hexamoon?",
   "max": 22,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6946,11 +6946,11 @@
    "CC6C"
   ],
   "jp": "　　ミューズの素性を聞く。",
-  "en": "",
+  "en": "      Ask Muse who she is.",
   "max": 26,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6959,11 +6959,11 @@
    "CC70"
   ],
   "jp": "　　６人のプリンセスとは？",
-  "en": "",
+  "en": "      Who are the six princesses?",
   "max": 26,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6972,11 +6972,11 @@
    "CC74"
   ],
   "jp": "　　クロスロード鉄鋼兵団とは？",
-  "en": "",
+  "en": "      What is the Crossroads Steel Corps?",
   "max": 30,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6985,11 +6985,11 @@
    "CC78"
   ],
   "jp": "　　ドラグーンとは？",
-  "en": "",
+  "en": "      What is a Dragoon?",
   "max": 20,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6998,11 +6998,11 @@
    "CC7C"
   ],
   "jp": "　　ドルガイヤーとは？",
-  "en": "",
+  "en": "      What is Dolgaiyar?",
   "max": 22,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7011,11 +7011,11 @@
    "CC80"
   ],
   "jp": "　　アコレイドとは？",
-  "en": "",
+  "en": "      What is the Accolade?",
   "max": 20,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7024,11 +7024,11 @@
    "CC84"
   ],
   "jp": "　　あえて聞かない。",
-  "en": "",
+  "en": "      Better not to ask.",
   "max": 20,
   "fixed": false,
   "box": "choice",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

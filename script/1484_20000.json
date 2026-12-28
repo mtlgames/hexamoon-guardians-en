@@ -5,11 +5,11 @@
    "330+334"
   ],
   "jp": "ｔａｌｋ２００００",
-  "en": "",
+  "en": "talk20000",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -74,11 +74,11 @@
    "76C+770"
   ],
   "jp": "ＭａｐＮｏ：{R40}{G40}{Bff}{H0}",
-  "en": "",
+  "en": "MapNo:{R40}{G40}{Bff}{H0}",
   "max": 23,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -165,11 +165,11 @@
    "8B4+8B8"
   ],
   "jp": "ＭＡＰ０５　　　　　　　ＭＡＰ１７",
-  "en": "",
+  "en": "MAP05       MAP17",
   "max": 34,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -178,11 +178,11 @@
    "8C4+8C8"
   ],
   "jp": "ＭＡＰ０６　　　　　　　ＭＡＰ１８",
-  "en": "",
+  "en": "MAP06       MAP18",
   "max": 34,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -230,11 +230,11 @@
    "904+908"
   ],
   "jp": "ＭＡＰ１０　　　　　　　ＭＡＰ２２",
-  "en": "",
+  "en": "MAP10       MAP22",
   "max": 34,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

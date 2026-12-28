@@ -5,11 +5,11 @@
    "1F5C+1F60"
   ],
   "jp": "ＴＡＬＫ０３０７０",
-  "en": "",
+  "en": "TALK03070",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -3481,11 +3481,11 @@
    "6390+6394"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

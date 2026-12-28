@@ -5,11 +5,11 @@
    "D74+D78"
   ],
   "jp": "ｔａｌｋ２０５００",
-  "en": "",
+  "en": "talk20500",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -31,11 +31,11 @@
    "1154+1158"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -757,11 +757,11 @@
    "3548+354C"
   ],
   "jp": "ｔ[61]ｋ２０５００",
-  "en": "",
+  "en": "t[61]k20500",
   "max": 15,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Malformed overlay error label. The original contains a single ASCII a."
  },
  {
@@ -1179,11 +1179,11 @@
    "3294+3298"
   ],
   "jp": "{T1}……………",
-  "en": "",
+  "en": "{T1}...",
   "max": 12,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

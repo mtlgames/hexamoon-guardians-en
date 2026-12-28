@@ -5,11 +5,11 @@
    "B38+B3C"
   ],
   "jp": "ｔａｌｋ２０９００",
-  "en": "",
+  "en": "talk20900",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -580,11 +580,11 @@
    "2350+2354"
   ],
   "jp": "ｔｔＢｅｔＢａｔｔｌｅ０９",
-  "en": "",
+  "en": "ttBetBattle09",
   "max": 26,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,11 +970,11 @@
    "3A14+3A18"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

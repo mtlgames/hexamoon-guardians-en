@@ -5,11 +5,11 @@
    "380C+3810"
   ],
   "jp": "ＴＡＬＫ０２０３０",
-  "en": "",
+  "en": "TALK02030",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -1788,11 +1788,11 @@
    "6A34+6A38"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5568,11 +5568,11 @@
    "A088+A08C"
   ],
   "jp": "……………！！",
-  "en": "",
+  "en": "...!!",
   "max": 14,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

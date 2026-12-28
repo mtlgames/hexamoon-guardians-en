@@ -5,11 +5,11 @@
    "A0C+A10"
   ],
   "jp": "ＴＡＬＫ０３０７１",
-  "en": "",
+  "en": "TALK03071",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -358,11 +358,11 @@
    "11A4+11A8"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,11 +371,11 @@
    "1210+1214"
   ],
   "jp": "……………？",
-  "en": "",
+  "en": "...?",
   "max": 12,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -5,11 +5,11 @@
    "B88+B8C"
   ],
   "jp": "ｍｋＭＪ",
-  "en": "",
+  "en": "mkMJ",
   "max": 8,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,11 +85,11 @@
    "1108+110C"
   ],
   "jp": "ＭａｐＮｏ：{R40}{G40}{Bff}{H100}",
-  "en": "",
+  "en": "MapNo:{R40}{G40}{Bff}{H100}",
   "max": 25,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,11 +176,11 @@
    "11C8+11CC"
   ],
   "jp": "ＸａＮｏ：{R40}{G40}{Bff}{H0}",
-  "en": "",
+  "en": "XaNo:{R40}{G40}{Bff}{H0}",
   "max": 21,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,11 +605,11 @@
    "23B8+23BC"
   ],
   "jp": "０１２３４５６７８９",
-  "en": "",
+  "en": "0123456789",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -646,11 +646,11 @@
    "27AC+27B0"
   ],
   "jp": "ＭｏｖｉｅＮｏ：{R40}{G40}{Bff}{H0}",
-  "en": "",
+  "en": "MovieNo:{R40}{G40}{Bff}{H0}",
   "max": 27,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -701,11 +701,11 @@
    "28C0+28C4"
   ],
   "jp": "Ｒ１Ｌ１：ＳＥＰ：{H1}",
-  "en": "",
+  "en": "R1L1:SEP:{H1}",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,11 +714,11 @@
    "28D0+28D4"
   ],
   "jp": "Ｒ２Ｌ２：ＰＮＯ：{H2}",
-  "en": "",
+  "en": "R2L2:PNO:{H2}",
   "max": 20,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -779,11 +779,11 @@
    "2E00+2E04"
   ],
   "jp": "ＯＫ",
-  "en": "",
+  "en": "OK",
   "max": 4,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,11 +858,11 @@
    "2EF0+2EF4"
   ],
   "jp": "ＳＥＱ０：ＯＮ　",
-  "en": "",
+  "en": "SEQ0:ON ",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,11 +871,11 @@
    "2F00+2F04"
   ],
   "jp": "ＳＥＱ０：ＯＦＦ",
-  "en": "",
+  "en": "SEQ0:OFF",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -884,11 +884,11 @@
    "2F30+2F34"
   ],
   "jp": "ＳＥＱ１：ＯＮ　",
-  "en": "",
+  "en": "SEQ1:ON ",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,11 +897,11 @@
    "2F40+2F44"
   ],
   "jp": "ＳＥＱ１：ＯＦＦ",
-  "en": "",
+  "en": "SEQ1:OFF",
   "max": 16,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,11 +910,11 @@
    "2F6C+2F70"
   ],
   "jp": "ＰＮＯ０：ＯＮ　{continue}",
-  "en": "",
+  "en": "PNO0:ON {continue}",
   "max": 17,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -923,11 +923,11 @@
    "2F7C+2F80"
   ],
   "jp": "ＰＮＯ０：ＯＦＦ{continue}",
-  "en": "",
+  "en": "PNO0:OFF{continue}",
   "max": 17,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -949,11 +949,11 @@
    "2FBC+2FC0"
   ],
   "jp": "ＰＮＯ１：ＯＮ　{continue}",
-  "en": "",
+  "en": "PNO1:ON {continue}",
   "max": 17,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -962,11 +962,11 @@
    "2FCC+2FD0"
   ],
   "jp": "ＰＮＯ１：ＯＦＦ{continue}",
-  "en": "",
+  "en": "PNO1:OFF{continue}",
   "max": 17,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,11 +1040,11 @@
    "30A0+30A4"
   ],
   "jp": "ＩＤ{continue}",
-  "en": "",
+  "en": "ID{continue}",
   "max": 5,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1093,11 +1093,11 @@
    "3D5C+3D60"
   ],
   "jp": "ＢＧＭ　：{H0}",
-  "en": "",
+  "en": "BGM :{H0}",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1249,11 +1249,11 @@
    "3D6C+3D70"
   ],
   "jp": "ＳＥ　　：{H1}",
-  "en": "",
+  "en": "SE  :{H1}",
   "max": 12,
   "fixed": false,
   "box": "debug",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

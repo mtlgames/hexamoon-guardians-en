@@ -5,11 +5,11 @@
    "1A90+1A94"
   ],
   "jp": "ＴＡＬＫ０３０８０",
-  "en": "",
+  "en": "TALK03080",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -887,11 +887,11 @@
    "2F68+2F6C"
   ],
   "jp": "うなれ龍の右腕！吹きすさべ鉄鋼烈風！",
-  "en": "",
+  "en": "Roar, right arm of the dragon! Rage, Steel Gale!",
   "max": 36,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1004,11 +1004,11 @@
    "33D4+33D8"
   ],
   "jp": "ＯＫ！",
-  "en": "",
+  "en": "OK!",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1630,11 +1630,11 @@
    "564C+5650"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

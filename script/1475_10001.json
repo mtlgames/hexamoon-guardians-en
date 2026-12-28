@@ -5,11 +5,11 @@
    "1240+1244"
   ],
   "jp": "ＴＡＬＫ１０００１",
-  "en": "",
+  "en": "TALK10001",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -84,11 +84,11 @@
    "183C+1840"
   ],
   "jp": "うなれ龍の右腕！吹きすさべ鉄鋼烈風！",
-  "en": "",
+  "en": "Roar, right arm of the dragon! Rage, Steel Gale!",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -97,11 +97,11 @@
    "18EC+18F0"
   ],
   "jp": "光れ龍の白刃……舞い踊れ鉄鋼剣士……",
-  "en": "",
+  "en": "Shine, white blade of the dragon...{br}Dance, Steel Swordsman...",
   "max": 36,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,11 +110,11 @@
    "199C+19A0"
   ],
   "jp": "響け龍の咆哮！駆け巡れ鉄鋼獣王！",
-  "en": "",
+  "en": "Resound, howl of the dragon!{br}Run wild, Steel Beast King!",
   "max": 32,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -123,11 +123,11 @@
    "1A4C+1A50"
   ],
   "jp": "轟け龍の駒爪！打ち鳴らせ鉄鋼羅漢！",
-  "en": "",
+  "en": "Thunder, claws of the dragon!{br}Strike, Steel Arhat!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,11 +136,11 @@
    "1AFC+1B00"
   ],
   "jp": "滾れ龍の逆鱗……天を摩せ鉄鋼聖殿！",
-  "en": "",
+  "en": "Seethe, wrath of the dragon...{br}Pierce the heavens, Steel Sanctuary!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,11 +149,11 @@
    "1BE8+1BEC"
   ],
   "jp": "遠き地……",
-  "en": "",
+  "en": "From a distant land...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -162,11 +162,11 @@
    "1C00+1C04"
   ],
   "jp": "遙けき彼方より来たりし龍の心臓よ！",
-  "en": "",
+  "en": "From beyond the far horizon, O heart of the dragon!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,11 +175,11 @@
    "1C34+1C38"
   ],
   "jp": "今こそ帰り来て、",
-  "en": "",
+  "en": "Return to us now,",
   "max": 16,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -188,11 +188,11 @@
    "1C4C+1C50"
   ],
   "jp": "その姿と力を我が前に顕し示せ！",
-  "en": "",
+  "en": "and show me your form and your power!",
   "max": 30,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -201,11 +201,11 @@
    "1C80+1C84"
   ],
   "jp": "ヘキサムーンのプリンセスが命ずる！",
-  "en": "",
+  "en": "A princess of Hexamoon commands you!",
   "max": 34,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,11 +505,11 @@
    "2F04+2F08"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

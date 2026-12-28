@@ -5,11 +5,11 @@
    "33B4+33B8"
   ],
   "jp": "ＴＡＬＫ０６０１０",
-  "en": "",
+  "en": "TALK06010",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -1786,11 +1786,11 @@
    "7F78+7F7C"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2787,11 +2787,11 @@
    "7EA8+7EAC"
   ],
   "jp": "！！",
-  "en": "",
+  "en": "!!",
   "max": 4,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

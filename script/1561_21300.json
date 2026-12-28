@@ -5,11 +5,11 @@
    "604+608"
   ],
   "jp": "ｔａｌｋ２１３００",
-  "en": "",
+  "en": "talk21300",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -595,11 +595,11 @@
    "1804+1808"
   ],
   "jp": "ｔｔＺｏｅｎＥｖｅｎｔ",
-  "en": "",
+  "en": "ttZoenEvent",
   "max": 22,
   "fixed": false,
   "box": "battle",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

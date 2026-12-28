@@ -5,11 +5,11 @@
    "14D8+14DC"
   ],
   "jp": "ＴＡＬＫ０１０１０",
-  "en": "",
+  "en": "TALK01010",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -24,11 +24,11 @@
    "4300+4304"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -183,11 +183,11 @@
    "1994+1998"
   ],
   "jp": "お目覚め？",
-  "en": "",
+  "en": "Sleep well?",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

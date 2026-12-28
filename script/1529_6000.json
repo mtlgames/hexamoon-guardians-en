@@ -5,11 +5,11 @@
    "12C8+12CC"
   ],
   "jp": "ＴＡＬＫ０６０００",
-  "en": "",
+  "en": "TALK06000",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -255,11 +255,11 @@
    "4AE4+4AE8"
   ],
   "jp": "まだ無い。ＢＹ頁",
-  "en": "",
+  "en": "Not made yet. - Page",
   "max": 16,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

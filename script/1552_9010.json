@@ -5,11 +5,11 @@
    "2958+295C"
   ],
   "jp": "ＴＡＬＫ０９０１０",
-  "en": "",
+  "en": "TALK09010",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -179,11 +179,11 @@
    "5D00+5D04"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,11 +233,11 @@
    "79C0+79C4"
   ],
   "jp": "！",
-  "en": "",
+  "en": "!",
   "max": 2,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -442,11 +442,11 @@
    "56F8+56FC"
   ],
   "jp": "……？",
-  "en": "",
+  "en": "...?",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,11 +677,11 @@
    "3800+3804"
   ],
   "jp": "！？",
-  "en": "",
+  "en": "!?",
   "max": 4,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1810,11 +1810,11 @@
    "4EA8+4EAC"
   ],
   "jp": "………！？",
-  "en": "",
+  "en": "...!?",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3231,11 +3231,11 @@
    "6E24+6E28"
   ],
   "jp": "……！！",
-  "en": "",
+  "en": "...!!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3778,11 +3778,11 @@
    "7B4C+7B50"
   ],
   "jp": "………！",
-  "en": "",
+  "en": "...!",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

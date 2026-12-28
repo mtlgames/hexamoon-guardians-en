@@ -5,11 +5,11 @@
    "4ED0+4ED4"
   ],
   "jp": "ＴＡＬＫ０２０２０",
-  "en": "",
+  "en": "TALK02020",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -4361,11 +4361,11 @@
    "CA70+CA74"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

@@ -5,11 +5,11 @@
    "3B30+3B34"
   ],
   "jp": "ＴＡＬＫ０８０１０",
-  "en": "",
+  "en": "TALK08010",
   "max": 18,
   "fixed": false,
   "box": "diagnostic",
-  "status": "todo",
+  "status": "done",
   "notes": "Overlay error label."
  },
  {
@@ -489,11 +489,11 @@
    "EC18+EC1C"
   ],
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "max": 10,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2395,11 +2395,11 @@
    "80B0+80B4"
   ],
   "jp": "……？",
-  "en": "",
+  "en": "...?",
   "max": 6,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4976,11 +4976,11 @@
    "C874+C878"
   ],
   "jp": "………？",
-  "en": "",
+  "en": "...?",
   "max": 8,
   "fixed": false,
   "box": "dialogue",
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
