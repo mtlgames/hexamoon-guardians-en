@@ -12,3 +12,8 @@ test-menu field holds (`batches.py fix` refuses those). From the harness's revie
   later change is reviewed as an excerpt of its own. No player sees it.
 - [x] gfx-outside - `tools/gfx_outside.py` compares every redraw of `gfx/*.json` with the original; the 21 places where
   English lettering runs past a clear area were looked at and are listed in `gfx/exceptions.tsv`.
+
+From the visual QA of phase 8:
+
+- [x] 30001-menu - waived: the programmers' test menu of scene 30001 loses its first seven rows (416 letters; the
+  text layer holds 256). No player reaches it, and the longest real screen has about 210.

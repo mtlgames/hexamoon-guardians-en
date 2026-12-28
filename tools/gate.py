@@ -420,6 +420,10 @@ def banks():
         if record == "exe":
             writes += code
             text.append((TABLE[0] - BASE, SCRATCH - BASE))
+        for at, was, now in insert.plate_writes(record, base):
+            writes.append((at, was, now, f"name plate call {base + at:08X}"))
+            if new[at:at + 4] != now:
+                bad.append(f"{record}: the name plate call at {base + at:08X} is not the corrected one")
         if rows or old != new:
             bad += [f"{record}: {e[:200]}" for e in romdiff.check(old, new, [], writes)[0][:10]]
         log += [f"{record}\t{at:X}\t{a.hex()}\t{b.hex()}\t{by}" for at, a, b, by in sorted(writes)]

@@ -40,12 +40,18 @@ rows of this table with the specs. Also seen while drawing: 334's speech bubble 
 | 348 | 祭 | festival booth sign | Festival |
 | 545 | 更(衣室) | changing booth sign | Changing Room |
 | 960, 1044 | ホータイ · ガンマへ あばよ | bandage roll label, note tied to a bat | Bandage · So long, Gamma |
+| 355 | (寮)内…新婚… | headline of the extra edition, sideways and cut off by the edge (found in phase 8; the words are in 4040's script) | NEWLYWEDS!? |
+| 1036 | グニ… (uncertain) | orange sound effect beside a headlock (found in phase 8) | SQUISH |
+| 233 | 月乃葉學園 | the gate nameplate, small, behind the crowd (found in phase 8; one line fits) | TSUKINOHA |
 | 577, 803 | 男 | Daichi's calligraphy poster (his "I'm a man!") | MAN |
 | 615, 623 | 月光… | half-visible calligraphy scroll | kept |
 | 641, 646, 651, 659 | ド (uncertain) | red mark in a gag cel | kept |
 
 Background lettering too small to read (classroom notice boards 154, 234, 252, 253, 432, 433, 770; ice-cream
-shop menu 466; bus plate 588; banners 1038; booklet 1113): no legible Japanese to translate.
+shop menu 466; bus plate 588; banners 1038; booklet 1113; shop fronts 332, 334, 335, 661): no legible Japanese to translate.
+
+Second reading, phase 8: codex listed every cell with Japanese on the survey's sheets, by itself. Everything it named is in
+the table or was looked at up close and holds no letters; rows 233, 355 and 1036 came out of that and of the QA tour.
 
 English already (leave): NOW LOADING (100, 272), GAME OVER (1192), logos, sound-effect "Z" and "Fua", shop and
 arcade signs, DIARY, W・C.

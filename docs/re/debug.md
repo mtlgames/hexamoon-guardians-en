@@ -22,10 +22,9 @@
         --script tools/debug/warp.lua --var "SCENE='3000'" --var MASHN=90 --frames 8000 --debugger --sheet
 Options are listed at the top of `warp.lua` (`AFTER`, `MASHN`, `HOLD`, `FILES`, `VIEW`, `VIEWDIR`).
 
-String viewer: `--var "VIEW='2000:800DE4A4,9000:800DE4B0'"` shows those strings (overlay id : RAM address) in
-turn, in the host scene's own dialogue box, one shot `view_<id>_<address>.png` each. Add `--var MASHN=200` to
-page on (the shot is taken 150 frames after the line starts, so a shorter interval shoots the next line). Phase 4
-gives each string an id; until then an id is overlay id : address.
+One string by hand: `--var "VIEW='2000:800DE4A4,9000:800DE4B0'"` shows those strings (overlay id : RAM address) in
+turn, in the host scene's own dialogue box, one shot `view_<id>_<address>.png` each (`VIEWDIR='work/en'` with the
+addresses of `work/en/addresses.tsv` for the English). All of them: `tools/view.py`, below.
 
 Check of all of it: `python -X utf8 tools/debug_check.py` (regen of the whole list plus the viewer).
 
@@ -33,18 +32,39 @@ Check of all of it: `python -X utf8 tools/debug_check.py` (regen of the whole li
 `--var "MOVIE=101"` without `SCENE` plays that movie in place of the intro's two, with a shot every `SHOTN` frames for
 `SHOTFOR` (`movie_NNNNN.png`). Disc 2 movies need the disc 2 cue.
 
+## Phase 8 runners (all write their sheets under `work/qa/tour/`, their logs under `work/qa/cover/`)
+| Runner | What it shows |
+|---|---|
+| `tools/view.py` | every string of the build in the game's own window, with its rows' neighbours and plate: `view/<bank>_sNN`, 22 windows each; `view/index.tsv` gives a window's ids. Lua: `view.lua` |
+| `tools/tour.py [--jp]` | the story played from scene to scene, and every battle twice: `_won` steps through its events and goes on into the ending scenes, `_play` fights with random keys. One tile per new picture. `credits` is scene 25000. Lua: `tour.lua` |
+| `tools/movie_tour.py` | two shots of every subtitle: `movies/<movie>`. Lua: `movie.lua` |
+| `tools/menus.py [--jp]` | title, options, save, load, ten full slots, disc change, a lost battle, test menus: `menus/<case>_sNN`. Lua: `saves.lua`, `tour.lua` |
+| `tools/qa_init.py` | registers the sheets for `qa_gate.py`, after any of the above |
+
+What they rely on:
+- A window is complete when the script calls `80048D14` (on a battle map `80031470`), which waits for circle.
+- A battle script calls the player's phase `800478F8` and the enemies' `80045E78` until one returns non-zero; the reason
+  is the u16 at `8007B04A`. 1 is won, other numbers are events of that battle, a number it does not know is the red
+  `ttBetBattleNN` error screen. 21300 fights on while the byte `8007B8AE` is set.
+- Units on a battle map: 32 slots of 32 bytes from `800736A0`, side at +2, hit points at +0x14.
+- The save menu is `800206E4(next scene, part)`; a card's directory is at `*(gp+0x64) + 0x200`, twelve bytes a slot:
+  u32 frames played, u32 next scene, two u16.
+- The disc prompt is `8001D260(disc)`. After its lid was open the emulated drive fails every read, with the original
+  discs too, so `saves.lua` changes the image with the lid shut and answers the drive's status checks itself; the search
+  for the other disc's file and all reads after it are real.
+- Disc 2 asks for disc 1 at NEW GAME. `DISC2=1` of `warp.lua` skips that prompt, so later scenes play from their own
+  disc: on disc 1 a missing movie stops the scene.
+
 ## Not in the scene list
 | Ids | Why |
 |---|---|
 | 5011, 5013, 6011-6016, 7001-7006 | stubs holding only test strings; they jump straight to 5010, 6010 or 7000 |
 | 1200, 8999, 20000, 20800, 21400, 21700, 22000, 22100 | no dialogue (empty, debug-print or test-map stubs) |
-| 2, 3, 1, 30000-30102, 25000 | programmers' test programs |
+| 2, 3, 1, 30000-30102 | programmers' test programs (`tools/menus.py` shows them) |
 
 ## Limits
-- The ending: `9010` runs up to the final battle's flame picture (about 320 lines) and mashing Circle does not get
-  past it. The ending and credits after it are movies, checked as files (`tools/movie_sheets.py`), not by warp.
-- A disc 2 cold boot asks for disc 1, so all warps run on disc 1. The archive and the program are the same on
-  both discs; only the movies and `HEXAMOON.XA` differ.
+- Warps start with the story's variables unset. `tour.lua` follows one path through the choices; the other lines are seen
+  in the viewer.
 - The save menu is the `save` scene (end of episode 1, through `0x800206E4`); `load` is the title's CONTINUE with
   an empty card.
 

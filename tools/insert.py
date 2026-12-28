@@ -28,8 +28,17 @@ GFX = ROOT / "build/gfx"
 FONT = 89
 RAW = {"br": "@", "space": " ", "reset": "*", "continue": ";", "hash00": "#00", "hash10": "#10"}
 TITLE = "ＨＥＸＡＭＯＯＮ"      # the memory card manager's title: 28 bytes of Shift-JIS, D18
-ON_AT, OFF_AT = 108, 144      # px from the start of an options row to the highlights of ON and OFF
+ON_BOX, OFF_BOX = (108, 134), (144, 182)      # px from the start of an options row: the highlights of ON and OFF
 SCRATCH_BYTES = 0x800_1277C - 0x800_12580
+# Name plate calls the original has wrong, {record: [(address, wrong name function, the speaker's)]}: the voice and the
+# words are Mutsumi's under Daichi's plate (1506_3010_000D8), and Diana's under Muse's (1513_3071_00758).
+PLATES = {1506: [(0x800E0BF4, 0x80048F50, 0x80048F84)], 1513: [(0x800DFFAC, 0x80049054, 0x80049088)]}
+
+
+def plate_writes(record, base):
+    """[(offset, original bytes, new bytes)] of the corrected name plate calls of a bank."""
+    return [(at - base, *(struct.pack("<I", 3 << 26 | (f & 0xFFFFFFF) >> 2) for f in calls))
+            for at, *calls in PLATES.get(record, [])]
 
 
 def encode(en):
@@ -52,10 +61,14 @@ def pad(px):
 
 
 def options(en):
-    """Put ON and OFF of an options row under their highlights."""
-    label = re.fullmatch(r"(.*?) +ON ?/ ?OFF", en)[1]
-    gap = OFF_AT - ON_AT - latin.width("ON") - latin.width("/")
-    return label + pad(ON_AT - latin.width(label)) + "ON" + pad(gap // 2) + "/" + pad(gap - gap // 2) + "OFF"
+    """Centre ON and OFF of an options row in their highlights, and the slash between those."""
+    row = re.fullmatch(r"(.*?) +ON ?/ ?OFF", en)[1]
+    at = latin.width(row)
+    for word, start, end in (("ON", *ON_BOX), ("/", ON_BOX[1], OFF_BOX[0]), ("OFF", *OFF_BOX)):
+        gap = (start + end - latin.width(word) - 1) // 2 - at  # the ink sits 1 to 2 px right of this on screen
+        row += pad(gap) + word
+        at += gap - gap % 2 + latin.width(word)
+    return row
 
 
 def shown(r):
@@ -288,6 +301,9 @@ def prepare():
         base = extract.EXE if main else extract.OVERLAY
         record = "exe" if main else i
         data = place(raw, base, [(r, packed[r["id"]]) for r in rows], extract.sites(record, raw))
+        for at, old, new in plate_writes(record, base):
+            assert data[at:at + 4] == old, f"{record}: no such name plate call at {base + at:08X}"
+            data[at:at + 4] = new
         for r in rows:
             moved += r["at"] != marker.offset(r)
             addresses.append(f"{r['id']}\t{base + r['at']:08X}\t{len(packed[r['id']])}")

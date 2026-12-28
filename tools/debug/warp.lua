@@ -2,6 +2,7 @@
 -- the scene id the script loader is about to load. Needs emu.py --debugger.
 --   emu.py CUE --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='1100'" --frames 6000 --debugger
 --   SCENE        a story/system overlay id (the table at 0x8006A994), or a name in NAMES below
+--   DISC2=1      the CUE is disc 2
 --   MASHN=N      after the warp, press MASHKEY (default circle) every N frames
 --   AFTER="f btn;..."  a route played after the warp, in place of / before mashing
 --   VIEW="1010:800DE4A4,1473:800E0000"  string viewer: every string the game draws from the loaded overlay is
@@ -63,6 +64,22 @@ for frames, btn in tostring(AFTER or ""):gmatch("(%d+)%s+([%w%+%-]+)") do after[
 
 local function set_id(id) -- the loader reads a u32 (the narration is id 80000)
   for i = 0, 3 do mem[off(ID) + i] = math.floor(id / 256 ^ i) % 256 end
+end
+
+-- DISC2=1: the image is disc 2, whose NEW GAME asks for disc 1 (8001D260). The prompt becomes "jr ra; nop" until the
+-- warp, so a scene of disc 2 plays with its own movies.
+if DISC2 then
+  local asked = {}
+  L.on_frame(function(n)
+    if n == 1500 then
+      for i, b in ipairs({ 0x08, 0x00, 0xe0, 0x03, 0, 0, 0, 0 }) do asked[i], mem[0x1d260 + i - 1] = mem[0x1d260 + i - 1], b end
+      PCSX.invalidateCache()
+    elseif warped and asked[1] then
+      for i, b in ipairs(asked) do mem[0x1d260 + i - 1] = b end
+      asked = {}
+      PCSX.invalidateCache()
+    end
+  end)
 end
 
 L.on_exec(0x8001AE40, function() -- the loader, just before it reads the scene id

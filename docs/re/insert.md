@@ -29,7 +29,13 @@ into the pixels. `subtitles.py` draws each line of `script/movies.tsv` as a 2-bi
   `80123000`; the module reads the movie's lines to `80123800` (up to nine sectors). Both sit between the two buffers.
   The only address the code builds in that range is a byte of the temporary unpack buffer at `8011C000`.
 - `0x80048164` also records the frame number of the sector header; the blit shows the cue that holds it.
-- Seen on screen: movies 101, 0 and 1001, sync good to the eye. Not yet seen: a movie inside a battle.
+- Seen on screen: every subtitle (`tools/movie_tour.py`), and movies played inside a battle with the battle going on
+  after them (`tools/tour.py`). The garbled first frame of a movie is the original's: it is shown before the mode switch.
+
+## Corrected name plates (`insert.PLATES`)
+Two scenes of the original call the wrong name routine; `insert.plate_writes` changes the call and `tools/gate.py` checks
+it. The other rows under a doubtful plate (`speakers.tsv`: 1497_2030_035CC, exe_04270, exe_04284) share their window with
+another speaker's words in the original too, and stay.
 
 ## Checks
 `tools/gate.py` is the gate of both the pre-commit check (`tools/check.py`) and `tools/phase7_check.py`:
@@ -56,7 +62,7 @@ The list of copies (`work/nested/index.json`, minutes to make) is read only with
   second a picture and is cached in work/nested/packed.
 - The credits redraw is larger than the Japanese on four cards. Record 3579 is an index of (number, offset) pairs and
   then the cards, 4-byte aligned; `insert.repack` lays them out again inside the record's old length. No card offset is
-  hardcoded in the program or an overlay. **Not yet seen on screen** (phase 8).
+  hardcoded in the program or an overlay. Seen on screen, every card (`tools/tour.py credits`).
 - Portraits (256x256, 996) and sprite frames (256x176, about 7,000, one in 48 viewed) hold no lettering apart from nine
   developers' stand-ins (D19). The 214 other pictures were all viewed; the rest are map tiles and sprites.
 - Seen on screen (scene 1100's battle): attack names, unit plate, damage marks, command menu, stat panels.

@@ -47,9 +47,13 @@ def test_pad_and_options_land_on_the_highlights():
     for px in range(8, 130):
         blank = insert.pad(px)
         assert 4 * blank.count(" ") + 6 * blank.count("{space}") == px - px % 2
-    row = insert.options("Vibration ON/OFF")
-    left = row[:row.index("ON")]
-    assert abs(latin.width(left.replace("{space}", "")) + 6 * left.count("{space}") - insert.ON_AT) <= 1
+    for label in ("Vibration", "Attack Movies"):
+        row = insert.options(label + " ON/OFF")
+        for word, (start, end) in (("ON", insert.ON_BOX), ("OFF", insert.OFF_BOX)):
+            left = row[:row.index(word)]
+            at = latin.width(left.replace("{space}", "")) + 6 * left.count("{space}")
+            # left minus right margin; the 3 is measured on screen (tools/centred.py): the ink sits that much further right
+            assert abs(2 * at + latin.width(word) + 3 - start - end) <= 2
 
 
 def test_place_merges_neighbouring_slots_and_moves_the_pointer():

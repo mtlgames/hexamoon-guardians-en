@@ -28,3 +28,8 @@
 - graphics.md (Parallel redraws): a redraw inside a container must fit its old length; an optimal LZ parse was 6% smaller than the game's own packer where a greedy one was 5% larger.
 - translation.md (Voiced FMV): check a doubtful heard word against the game's drawn art (attack names): it settled a line both speech models misheard.
 - graphics.md (Survey): the game's own Latin lettering in art is an official spelling source; read it before fixing a romanisation in the glossary.
+- emulator-qa.md: a shot 2 to 3 frames after the "window complete" call can hit the one blank frame of the text switch; wait 6, and compare "blank here, text there" against the original's tour by return address before calling it a lost line.
+- emulator-qa.md: after an emulated lid-open PCSX-Redux fails every later disc read (the original too); change the image with the lid shut and answer the status checks yourself.
+- platform-ps1.md: a one-byte font can overflow a text layer the Japanese never filled; find the layer's letter count and compare it with the longest screen.
+- emulator-qa.md: a viewer that draws many banks in one session carries colours set by one string into the next; draw banks that set colours last.
+- graphics.md (Survey): sideways and tilted lettering (a newspaper held on its side, a sound effect along the edge) was missed by one reader; have a second reader list the cells with Japanese from the same sheets.

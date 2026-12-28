@@ -18,7 +18,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `graphics.md` | text drawn as an image or in a movie, pictures inside records too | every row redrawn or kept with a reason |
 | `insert.md` | the English build: packing, placement, pictures and how nested ones are written | text and battle interface verified on screen |
 | `movies.tsv` | every movie: discs, speech, spoken lines, where scenes play it (`tools/movies.py`) | places verified in code; speech by two speech models |
-| `debug.md` | scene warp and string viewer: how the game picks a scene, what the warp can't reach | verified |
+| `debug.md` | scene warp, string viewer and the phase 8 screenshot runs: how the game picks a scene, what the warp can't reach | verified |
 | `speakers.md` | who says each line, which lines share a window, name plates | verified, 610 lines unknown |
 | `marker.md` | English encoding, font, relocation, proof shots and box limits | verified by the phase 5 marker check |
 

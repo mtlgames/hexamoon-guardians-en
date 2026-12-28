@@ -15,29 +15,23 @@ from skill import SKILL
 
 SCRIPTS = Path(SKILL) / "scripts"
 ROM = "build/hexamoon_en_disc1.cue"
-# host scene 3000, strings of overlays 1010 and 1100 (record id : RAM address)
-VIEW = [(1010, 0x800DE4A4), (1100, None)]
+# shown over host scene 3000: "...Who's there...? Who's callin' me...?" and "...A girl...? Out of that crystal...?"
+VIEW = ["1478_1010_00024", "1477_1100_00028"]
 
 
 def py(*args):
     return subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT).returncode
 
 
-def first_string(overlay):
-    """RAM address of the overlay's first line of dialogue (the first full-width ellipsis or kana string)."""
-    blob = next((ROOT / "work" / "unpacked").glob(f"1[45]??_{overlay}.bin")).read_bytes()
-    for at in range(36, len(blob), 4):
-        if blob[at] in (0x81, 0x82) and blob[at - 1] == 0:
-            return 0x800DE480 + at
-    raise SystemExit(f"no dialogue in overlay {overlay}")
-
-
 def viewer():
-    strings = [(o, a or first_string(o)) for o, a in VIEW]
+    rows = (line.split("\t") for line in (ROOT / "work/en/addresses.tsv").read_text(encoding="utf-8").splitlines()[1:])
+    at = {r[0]: int(r[1], 16) for r in rows}
+    strings = [(int(i.split("_")[1]), at[i]) for i in VIEW]
     out = ROOT / "work" / "qa" / "viewer"
     spec = ",".join(f"{o}:{a:08X}" for o, a in strings)
     code = py(str(SCRIPTS / "emu.py"), ROM, "--out", str(out), "--script", "tools/debug/warp.lua",
-              "--var", "SCENE='3000'", "--var", f"VIEW='{spec}'", "--var", "MASHN=200", "--frames", "4500",
+              "--var", "SCENE='3000'", "--var", f"VIEW='{spec}'", "--var", "VIEWDIR='work/en'",
+              "--var", "MASHN=200", "--frames", "4500",
               "--debugger")
     missing = [f"view_{o}_{a:08X}.png" for o, a in strings if not (out / f"view_{o}_{a:08X}.png").exists()]
     print("viewer:", "FAIL " + " ".join(missing) if code or missing else "ok")
@@ -45,9 +39,7 @@ def viewer():
 
 
 def main():
-    if not (ROOT / ROM).exists() and py("build.py"):
-        return 1
-    if not (ROOT / "work" / "unpacked").exists() and py("tools/hexa_archive.py", "work/unpacked"):
+    if not ((ROOT / ROM).exists() and (ROOT / "work/en/addresses.tsv").exists()) and py("build.py"):
         return 1
     regen = [str(SCRIPTS / "scene_states.py"), "regen", "tools/debug/scenes.tsv", "--rom", ROM,
              "--warp", "tools/debug/warp.lua", "--out", "work/states/scenes", "--jobs", "3", "--frames", "8000",
