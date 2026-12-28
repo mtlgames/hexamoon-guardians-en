@@ -15,5 +15,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `archive.md` | `HEXAMOON.BIN` index and the "ike" compression | verified |
 | `text.md` | text locations, overlays and pointers, control codes, font, drawing | mostly verified; several control codes undecoded |
 | `graphics.md` | every text drawn as an image or in a movie | surveyed; movie speech not yet listed |
+| `debug.md` | scene warp and string viewer: how the game picks a scene, what the warp can't reach | verified |
 
 `tools/recon_check.py` checks the main claims against the disc.

@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/hexamoon_en_disc1.cue, build/hexamoon_en_disc2.cue (checks the dumps against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (dump hashes + tests + lint; the pre-commit hook runs this; needs `pip install pytest`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hexamoon_en_disc1.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (and disc 2; the originals: `python -X utf8 tools/doctor_check.py`)
+- Debug:    `python -X utf8 tools/debug_check.py` (warp to every scene, string viewer; `--fresh` redoes all; one scene: `docs/re/debug.md`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`, then the skill's `scripts/fetch_emu.py` for each of `pcsx psx-bios mkpsxiso armips xdelta3`
