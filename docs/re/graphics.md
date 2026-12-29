@@ -95,6 +95,11 @@ and wordless shouts only. "ご視聴ありがとうございました", "お疲�
 doubtful lines were heard again on five crops each by both models (`tools/transcribe.py cues`): eight are sure now
 ("Mutsumi!" in MOV00103 had been placed 12 s early). Two rows are "likely", with their evidence: "Boson Charge!", an attack
 name the script never spells, and a garbled shout of "Daichi!" at 18 s in MOV00103, which had been marked sure.
+Start and end are measured on the voice parted from the music (`tools/voice_times.py`), to about 0.1 s; the shouts and
+music next to a line were told apart by hearing short crops and by the mouths on screen. The speech models' own times,
+used before, were rounded to seconds or to the start of a window: 40 of the 60 lines came up more than 0.25 s early, one
+by 6.9 s. A line stays 0.2 to 0.4 s after the voice, at least 1 s, and leaves before the movie's last three frames, which are
+black on screen. The movies need no offset: 10 sectors a frame from the first sector on, voice and picture in one stream.
 Putting the subtitles on screen is phase 7 (`docs/status.md`).
 
 The executable holds no TIM images.

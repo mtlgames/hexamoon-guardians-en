@@ -1,61 +1,61 @@
 id	movie	start	end	speaker	heard	jp	en	basis
-ADV_MOV00101-01	ADV/MOV00101	0.0	3.8	Daichi	sure	何だ、あれ？何だ？	What is that...? What the hell is that!?	-
-ADV_MOV00101-02	ADV/MOV00101	3.8	4.8	Mutsumi	sure	待って……	Wait...	-
-ADV_MOV00101-03	ADV/MOV00101	4.8	6.8	Daichi	sure	こっちに来るぞ！	It's comin' this way!	-
-ADV_MOV00101-04	ADV/MOV00101	7.0	8.4	Mutsumi	sure	ええっ！？	Whaaat!?	-
-ADV_MOV00101-05	ADV/MOV00101	12.0	13.6	Ashiura	sure	はい。	Yes, sir.	-
-ADV_MOV00101-06	ADV/MOV00101	20.0	23.0	Mutsumi	sure	大地……大地！	Daichi... Daichi!	-
-ADV_MOV00101-07	ADV/MOV00101	36.0	39.8	Ashiura	sure	フェイズ１、フェイズ２、共にクリア。	Phase one and phase two, both clear.	-
-ADV_MOV00101-08	ADV/MOV00101	40.0	43.3	Ashiura	sure	ディストーションフィールド・ディフレクター、ロード確認。	Distortion field deflector, load confirmed.	-
-ADV_MOV00101-09	ADV/MOV00101	43.4	46.2	Ashiura	sure	リミットまで６秒６６、順調です。	6.66 seconds to limit. All is going smoothly.	-
-ADV_MOV00101-10	ADV/MOV00101	47.0	49.9	Daiba	sure	ぶつかるな、このままでは。	At this rate, it will hit them.	-
-ADV_MOV00101-11	ADV/MOV00101	51.5	53.5	Daichi	sure	や、やばっ！	C-Crap!	-
-ADV_MOV00101-12	ADV/MOV00101	60.0	65.0	Ashiura	sure	タッチダウン確認。フェイズ４クリア。	Touchdown confirmed. Phase four, clear.	-
-ADV_MOV00101-13	ADV/MOV00101	66.0	70.8	Ashiura	sure	全プロシージャーをクローズ。ミッションスタッフからアンロードします。	Closing all procedures. Standing down from the mission.	-
-ADV_MOV00101-14	ADV/MOV00101	75.0	77.5	Daichi	sure	水晶の……柱……？	A crystal... pillar...?	both speech models, without a hint, on several crops around it: kotoba 水晶の柱, turbo 水晶の足ら (hashira)
-ADV_MOV00102-01	ADV/MOV00102	7.0	8.5	Daichi	sure	何だ？	What the...?	-
-ADV_MOV00103-01	ADV/MOV00103	18.2	20.0	Mutsumi	likely	大地！	Daichi!	the shout is there but both models garble it; she is reaching out for him in the picture
-ADV_MOV00103-02	ADV/MOV00103	22.8	24.0	Mutsumi	sure	大地！	Daichi!	both speech models, without a hint, on several crops around it: 大地 / ダンチ at 23.1 s; her mouth is open
-ADV_MOV00103-03	ADV/MOV00103	24.0	26.0	Daichi	sure	睦ー！	Mutsumi!	both speech models, without a hint, on several crops around it: 結び (musubi) at 24.2 s; his mouth is open
-ADV_MOV00103-04	ADV/MOV00103	29.5	31.3	Daichi	sure	な、何だ？	Wh-What's this?	-
-ADV_MOV00103-05	ADV/MOV00103	31.9	34.2	Muse	sure	アコレイドは成立しました。	The Accolade is complete.	-
-ADV_MOV00103-06	ADV/MOV00103	34.4	36.2	Daichi	sure	アコレイド？	Accolade?	-
-ADV_MOV00103-07	ADV/MOV00103	41.5	43.0	Mutsumi	sure	大地ー！	Daichiii!	both speech models, without a hint, on several crops around it: near-sounds of 大地 (バイディ, ファインディ)
-ADV_MOV00103-08	ADV/MOV00103	52.3	53.8	Mutsumi	sure	大地ー！	Daichiii!	both speech models, without a hint, on several crops around it: 大地！
-ADV_MOV00103-09	ADV/MOV00103	82.9	86.0	Daichi	sure	ドルガイヤー！！	Dolgaiyar!!	-
-ADV_MOV00200-01	ADV/MOV00200	0.0	1.8	Muse	sure	遠き地、	From a distant land...	-
-ADV_MOV00200-02	ADV/MOV00200	1.8	6.0	Muse	sure	遥けき彼方より来たりし龍の心臓よ！	From beyond the far horizon, O heart of the dragon!	-
-ADV_MOV00200-03	ADV/MOV00200	7.0	8.4	Muse	sure	今こそ帰り来て、	Return to us now,	-
-ADV_MOV00200-04	ADV/MOV00200	8.4	12.8	Muse	sure	その姿と力を我が前に表し示せ！	and show me your form and your power!	-
-ADV_MOV00200-05	ADV/MOV00200	24.0	26.9	Muse	sure	ヘキサムーンのプリンセスが命ずる！	A princess of Hexamoon commands you!	-
-ADV_MOV00200-06	ADV/MOV00200	27.0	31.2	Daichi	sure	トライアースのドラグーンが命ずる！	The Dragoon of Tri-Earth commands you!	-
-ADV_MOV00200-07	ADV/MOV00200	32.0	35.5	Muse, Daichi	sure	目覚めよ、ドルガイヤー！	Awaken, Dolgaiyar!	-
-ADV_MOV00200-08	ADV/MOV00200	57.0	59.6	Daichi	sure	ドルガイヤー！	Dolgaiyar!	-
-ADV_MOV00300-01	ADV/MOV00300	0.0	2.5	Diana	sure	目覚めよ、ザグレウス！	Awaken, Zagreus!	-
-ADV_MOV00301-01	ADV/MOV00301	0.0	3.0	Daichi	sure	トライアースのドラグーンが命ずる！	The Dragoon of Tri-Earth commands you!	-
-ADV_MOV00301-02	ADV/MOV00301	5.0	7.3	Muse, Daichi	sure	目覚めよ、ドルガイヤー！	Awaken, Dolgaiyar!	-
-ADV_MOV00301-03	ADV/MOV00301	28.0	30.8	Daichi	sure	ドルガイヤー！	Dolgaiyar!	both speech models, without a hint, on several crops around it: トルカイヤー
-ADV_MOV00400-01	ADV/MOV00400	0.0	2.5	Diana	sure	目覚めよ、ザグレウス！	Awaken, Zagreus!	-
-ADV_MOV00401-01	ADV/MOV00401	0.0	5.0	Artemis	sure	目覚めよ、オシリウス！	Awaken, Osirius!	-
-ADV_MOV00500-01	ADV/MOV00500	0.0	2.9	Lune	sure	目覚めよ、オルフェウス！	Awaken, Orpheus!	-
-ADV_MOV00700-01	ADV/MOV00700	6.5	9.0	Daichi	sure	ドルガイヤー！	Dolgaiyar!	-
-ADV_MOV00800-01	ADV/MOV00800	0.0	2.4	Selene	sure	目覚めよ、ペンテウス！	Awaken, Pentheus!	-
-ADV_MOV00801-01	ADV/MOV00801	0.0	2.4	Kaguya	sure	目覚めよ、アクタイオン！	Awaken, Actaeon!	-
-ADV_MOV00900-01	ADV/MOV00900	30.0	32.2	Daichi	sure	ドラゴンガイヤー！	Dragongaiyar!	-
-ADV_MOV01000-01	ADV/MOV01000	0.0	3.0	Daichi	sure	トライアースのドラグーンが命ずる！	The Dragoon of Tri-Earth commands you!	-
-ADV_MOV01000-02	ADV/MOV01000	8.0	10.8	Mutsumi	sure	えっ、あたしも？	Huh? Me, too?	-
-ADV_MOV01000-03	ADV/MOV01000	15.0	18.0	Daichi, Muse, Mutsumi	sure	目覚めよ、ドルガイヤー！	Awaken, Dolgaiyar!	-
-ADV_MOV01001-01	ADV/MOV01001	12.0	16.5	Mutsumi	sure	何？何、これは……	What...? What is all this...?	both speech models, without a hint, on several crops around it: 何？何、ことは
-ADV_MOV01001-02	ADV/MOV01001	36.0	41.0	Mutsumi	sure	な、何、ミューズ！？	Wh-What is it, Muse!?	-
-ADV_MOV01001-03	ADV/MOV01001	41.5	43.8	Mutsumi	sure	一体、何が起こってんの？	What on earth is happening!?	-
-ADV_MOV01001-04	ADV/MOV01001	44.0	46.0	Mutsumi	sure	な、な、何これ？	Wh-Wh-What is this!?	-
-ADV_MOV01001-05	ADV/MOV01001	47.0	50.0	Mutsumi	sure	大地ー！	Daichiii!	-
-ADV_MOV01001-06	ADV/MOV01001	80.0	83.0	Mutsumi	sure	何これ？	What is this...?	kotoba on five crops, turbo on the 8 s crop: 何これ
-BTL1_MOV00000-01	BTL1/MOV00000	0.0	4.4	Daichi	likely	フォイゾンチャージ！	Foyson Charge!	both speech models hear ポイゾンチャージ on every crop; the attack-name art prints フォイゾンチャージ
+ADV_MOV00101-01	ADV/MOV00101	0.8	3.3	Daichi	sure	何だ、あれ？何だ？	What is that...? What the hell is that!?	-
+ADV_MOV00101-02	ADV/MOV00101	3.75	5.2	Mutsumi	sure	待って……	Wait...	-
+ADV_MOV00101-03	ADV/MOV00101	5.35	6.95	Daichi	sure	こっちに来るぞ！	It's comin' this way!	-
+ADV_MOV00101-04	ADV/MOV00101	7.0	8.3	Mutsumi	sure	ええっ！？	Whaaat!?	-
+ADV_MOV00101-05	ADV/MOV00101	12.0	13.3	Ashiura	sure	はい。	Yes, sir.	-
+ADV_MOV00101-06	ADV/MOV00101	19.75	22.8	Mutsumi	sure	大地……大地！	Daichi... Daichi!	-
+ADV_MOV00101-07	ADV/MOV00101	36.2	40.7	Ashiura	sure	フェイズ１、フェイズ２、共にクリア。	Phase one and phase two, both clear.	-
+ADV_MOV00101-08	ADV/MOV00101	40.8	43.6	Ashiura	sure	ディストーションフィールド・ディフレクター、ロード確認。	Distortion field deflector, load confirmed.	-
+ADV_MOV00101-09	ADV/MOV00101	43.8	46.6	Ashiura	sure	リミットまで６秒６６、順調です。	6.66 seconds to limit. All is going smoothly.	-
+ADV_MOV00101-10	ADV/MOV00101	47.75	50.8	Daiba	sure	ぶつかるな、このままでは。	At this rate, it will hit them.	-
+ADV_MOV00101-11	ADV/MOV00101	52.2	53.8	Daichi	sure	や、やばっ！	C-Crap!	-
+ADV_MOV00101-12	ADV/MOV00101	63.9	67.2	Ashiura	sure	タッチダウン確認。フェイズ４クリア。	Touchdown confirmed. Phase four, clear.	-
+ADV_MOV00101-13	ADV/MOV00101	67.45	70.9	Ashiura	sure	全プロシージャーをクローズ。ミッションスタッフからアンロードします。	Closing all procedures. Standing down from the mission.	-
+ADV_MOV00101-14	ADV/MOV00101	75.15	77.5	Daichi	sure	水晶の……柱……？	A crystal... pillar...?	both speech models, without a hint, on several crops around it: kotoba 水晶の柱, turbo 水晶の足ら (hashira)
+ADV_MOV00102-01	ADV/MOV00102	7.5	8.8	Daichi	sure	何だ？	What the...?	-
+ADV_MOV00103-01	ADV/MOV00103	18.25	19.6	Mutsumi	likely	大地！	Daichi!	the shout is there but both models garble it; she is reaching out for him in the picture
+ADV_MOV00103-02	ADV/MOV00103	22.95	24.1	Mutsumi	sure	大地！	Daichi!	both speech models, without a hint, on several crops around it: 大地 / ダンチ at 23.1 s; her mouth is open
+ADV_MOV00103-03	ADV/MOV00103	24.2	26.2	Daichi	sure	睦ー！	Mutsumi!	both speech models, without a hint, on several crops around it: 結び (musubi) at 24.2 s; his mouth is open
+ADV_MOV00103-04	ADV/MOV00103	29.55	31.1	Daichi	sure	な、何だ？	Wh-What's this?	-
+ADV_MOV00103-05	ADV/MOV00103	32.0	34.3	Muse	sure	アコレイドは成立しました。	The Accolade is complete.	-
+ADV_MOV00103-06	ADV/MOV00103	34.45	36.0	Daichi	sure	アコレイド？	Accolade?	-
+ADV_MOV00103-07	ADV/MOV00103	41.9	43.1	Mutsumi	sure	大地ー！	Daichiii!	both speech models, without a hint, on several crops around it: near-sounds of 大地 (バイディ, ファインディ)
+ADV_MOV00103-08	ADV/MOV00103	52.55	53.8	Mutsumi	sure	大地ー！	Daichiii!	both speech models, without a hint, on several crops around it: 大地！
+ADV_MOV00103-09	ADV/MOV00103	83.0	86.2	Daichi	sure	ドルガイヤー！！	Dolgaiyar!!	-
+ADV_MOV00200-01	ADV/MOV00200	1.2	2.35	Muse	sure	遠き地、	From a distant land...	-
+ADV_MOV00200-02	ADV/MOV00200	2.4	5.6	Muse	sure	遥けき彼方より来たりし龍の心臓よ！	From beyond the far horizon, O heart of the dragon!	-
+ADV_MOV00200-03	ADV/MOV00200	7.1	8.6	Muse	sure	今こそ帰り来て、	Return to us now,	-
+ADV_MOV00200-04	ADV/MOV00200	8.8	13.0	Muse	sure	その姿と力を我が前に表し示せ！	and show me your form and your power!	-
+ADV_MOV00200-05	ADV/MOV00200	24.05	26.5	Muse	sure	ヘキサムーンのプリンセスが命ずる！	A princess of Hexamoon commands you!	-
+ADV_MOV00200-06	ADV/MOV00200	28.8	31.7	Daichi	sure	トライアースのドラグーンが命ずる！	The Dragoon of Tri-Earth commands you!	-
+ADV_MOV00200-07	ADV/MOV00200	33.5	36.5	Muse, Daichi	sure	目覚めよ、ドルガイヤー！	Awaken, Dolgaiyar!	-
+ADV_MOV00200-08	ADV/MOV00200	57.6	59.8	Daichi	sure	ドルガイヤー！	Dolgaiyar!	-
+ADV_MOV00300-01	ADV/MOV00300	0.35	2.7	Diana	sure	目覚めよ、ザグレウス！	Awaken, Zagreus!	-
+ADV_MOV00301-01	ADV/MOV00301	0.8	3.4	Daichi	sure	トライアースのドラグーンが命ずる！	The Dragoon of Tri-Earth commands you!	-
+ADV_MOV00301-02	ADV/MOV00301	5.3	7.6	Muse, Daichi	sure	目覚めよ、ドルガイヤー！	Awaken, Dolgaiyar!	-
+ADV_MOV00301-03	ADV/MOV00301	29.45	31.3	Daichi	sure	ドルガイヤー！	Dolgaiyar!	both speech models, without a hint, on several crops around it: トルカイヤー
+ADV_MOV00400-01	ADV/MOV00400	0.5	2.8	Diana	sure	目覚めよ、ザグレウス！	Awaken, Zagreus!	-
+ADV_MOV00401-01	ADV/MOV00401	4.4	6.6	Artemis	sure	目覚めよ、オシリウス！	Awaken, Osirius!	-
+ADV_MOV00500-01	ADV/MOV00500	0.5	3.1	Lune	sure	目覚めよ、オルフェウス！	Awaken, Orpheus!	-
+ADV_MOV00700-01	ADV/MOV00700	7.2	9.6	Daichi	sure	ドルガイヤー！	Dolgaiyar!	-
+ADV_MOV00800-01	ADV/MOV00800	0.55	2.6	Selene	sure	目覚めよ、ペンテウス！	Awaken, Pentheus!	-
+ADV_MOV00801-01	ADV/MOV00801	0.3	2.3	Kaguya	sure	目覚めよ、アクタイオン！	Awaken, Actaeon!	-
+ADV_MOV00900-01	ADV/MOV00900	29.55	32.4	Daichi	sure	ドラゴンガイヤー！	Dragongaiyar!	-
+ADV_MOV01000-01	ADV/MOV01000	0.8	3.4	Daichi	sure	トライアースのドラグーンが命ずる！	The Dragoon of Tri-Earth commands you!	-
+ADV_MOV01000-02	ADV/MOV01000	8.9	10.9	Mutsumi	sure	えっ、あたしも？	Huh? Me, too?	-
+ADV_MOV01000-03	ADV/MOV01000	15.3	19.0	Daichi, Muse, Mutsumi	sure	目覚めよ、ドルガイヤー！	Awaken, Dolgaiyar!	-
+ADV_MOV01001-01	ADV/MOV01001	14.15	16.4	Mutsumi	sure	何？何、これは……	What...? What is all this...?	both speech models, without a hint, on several crops around it: 何？何、ことは
+ADV_MOV01001-02	ADV/MOV01001	40.1	41.8	Mutsumi	sure	な、何、ミューズ！？	Wh-What is it, Muse!?	-
+ADV_MOV01001-03	ADV/MOV01001	41.9	43.9	Mutsumi	sure	一体、何が起こってんの？	What on earth is happening!?	-
+ADV_MOV01001-04	ADV/MOV01001	45.4	46.9	Mutsumi	sure	な、な、何これ？	Wh-Wh-What is this!?	-
+ADV_MOV01001-05	ADV/MOV01001	48.25	51.0	Mutsumi	sure	大地ー！	Daichiii!	-
+ADV_MOV01001-06	ADV/MOV01001	82.05	83.4	Mutsumi	sure	何これ？	What is this...?	kotoba on five crops, turbo on the 8 s crop: 何これ
+BTL1_MOV00000-01	BTL1/MOV00000	2.7	5.0	Daichi	likely	フォイゾンチャージ！	Foyson Charge!	both speech models hear ポイゾンチャージ on every crop; the attack-name art prints フォイゾンチャージ
 BTL1_MOV00001-01	BTL1/MOV00001	0.0	2.0	Daichi	sure	マグナムアンカー！	Magnum Anchor!	-
-BTL1_MOV00002-01	BTL1/MOV00002	0.0	4.0	Daichi	sure	プラズマブレイザー！	Plasma Blazer!	-
-BTL1_MOV00003-01	BTL1/MOV00003	1.0	6.0	Daichi	sure	ジャイアントストローブ！	Giant Strobe!	both models hear ジャイアント, turbo ジャイアントソロン; 1556_10010 names the attack ジャイアントストローブ
-BTL2_MOV00020-01	BTL2/MOV00020	12.0	17.0	Daichi	sure	ジオメトロ……	Geometro...	-
-BTL2_MOV00020-02	BTL2/MOV00020	19.0	21.0	Daichi	sure	ブラスター！	Blaster!	-
-BTL2_MOV00021-01	BTL2/MOV00021	31.5	33.8	Daichi	sure	絶闘魔戦……	Final Demon Battle...	-
-BTL2_MOV00021-02	BTL2/MOV00021	33.8	36.5	Daichi	sure	龍神斬！	Dragon God Slash!	-
+BTL1_MOV00002-01	BTL1/MOV00002	6.85	9.6	Daichi	sure	プラズマブレイザー！	Plasma Blazer!	-
+BTL1_MOV00003-01	BTL1/MOV00003	5.45	8.5	Daichi	sure	ジャイアントストローブ！	Giant Strobe!	both models hear ジャイアント, turbo ジャイアントソロン; 1556_10010 names the attack ジャイアントストローブ
+BTL2_MOV00020-01	BTL2/MOV00020	15.35	17.8	Daichi	sure	ジオメトロ……	Geometro...	-
+BTL2_MOV00020-02	BTL2/MOV00020	19.65	21.8	Daichi	sure	ブラスター！	Blaster!	-
+BTL2_MOV00021-01	BTL2/MOV00021	30.9	33.85	Daichi	sure	絶闘魔戦……	Final Demon Battle...	-
+BTL2_MOV00021-02	BTL2/MOV00021	34.0	36.0	Daichi	sure	龍神斬！	Dragon God Slash!	-

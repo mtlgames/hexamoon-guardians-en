@@ -36,3 +36,4 @@
 - emulator-qa.md: a tour's own idle key press can land on the frame a line is ready and dismiss it, which looks like a lost line. Rerun that spot by frame number with the keys stopped before it.
 - vqa.py: with --jp the pairs are made one at a time (about 7 s a sheet on a busy machine) before the first review starts; split a big chunk over a few processes.
 - pipeline.md (Release): `qa_gate.py scope` reports stale scenes on stdout and returns 0 even when it lists scenes. Check both its status and stdout. The count is on stderr.
+- translation.md (Voiced FMV): never use Whisper's segment times as subtitle times: they are rounded to seconds or snapped to the window's start (40 of 60 lines early here, up to 7 s), and shots of each subtitle pass QA all the same. Measure the onset on an HTDemucs voice track (`tools/voice_times.py`), then check the mouths in the shots.

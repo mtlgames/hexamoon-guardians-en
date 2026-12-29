@@ -4,8 +4,9 @@ An unofficial English fan translation of **Hexamoon Guardians** (PlayStation, In
 Daichi Godo has remedial classes to get through. Then a princess falls out of the sky,
 and he has to learn to pilot a giant robot, too.
 
-**To play**, you need your own dumps of both Japanese discs. Version 1.0 is packaged as
-two xdelta patches and a README. No pre-patched disc images are distributed.
+**To play**, you need your own dumps of both Japanese discs. Get the ZIP from the
+[latest release](../../releases/latest): two xdelta patches and a README with the steps.
+No pre-patched disc images are distributed.
 See the build instructions below if you are starting from this repository.
 
 ![Title](docs/screenshots/01-title.png) ![Classroom dialogue](docs/screenshots/02-dialogue.png)
@@ -35,7 +36,7 @@ Use single-track BIN/CUE dumps of the [Japanese release](https://psxdatacenter.c
 | Hexamoon Guardians (Japan) (Disc 1).bin | 682,675,056 | CD20101F | `0c0d3d8fb27d7e8c3d7ffe0052a42ff6` | `fd970c8b15fa2d19b5d32833c6fe1c2cd2e5aa9f` |
 | Hexamoon Guardians (Japan) (Disc 2).bin | 714,445,872 | A12A8EB4 | `88b4cebccd2aa6b31bec5e811aa92886` | `d2a924d99c9c4faf201f8e2bb445ba92564945ae` |
 
-The patched BINs for version 1.0 have CRC32 `04DC939F` (disc 1) and `0B4304E3` (disc 2).
+The patched BINs for version 1.0 have CRC32 `BA91ECB8` (disc 1) and `DBC8B165` (disc 2).
 Cold boot the disc 1 CUE and use memory card saves. Old emulator states can restore
 Japanese text or code. Use the emulator's change-disc command when prompted.
 
